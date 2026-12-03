@@ -1,0 +1,9 @@
+Paper: Physics-Informed Neural Operator for Learning Partial Differential Equations
+Authors: Li, Zongyi, Zheng, Hongkai, Kovachki, Nikola, Jin, David, Chen, Haoxuan, Liu, Burigede, Azizzadenesheli, Kamyar, Anandkumar, Anima
+Source version: 2111.03794v4
+Archive: https://arxiv.org/src/2111.03794v4
+Member: fig/pino-arch7.png
+Original SHA256: ab9379bd64fadcb44dadf1c863fd2232296b0d6415fcaca6b59b7920a0fbf9af
+Declared article license: https://arxiv.org/licenses/nonexclusive-distrib/1.0/
+所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。
+Author originals retain their exact source bytes. No redrawing or generated replacement art.

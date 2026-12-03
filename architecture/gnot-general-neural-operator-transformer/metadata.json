@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "id": "gnot-general-neural-operator-transformer",
+  "title": "GNOT · 异构多输入归一化注意力与几何门控算子架构",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "neural-operator",
+    "pde",
+    "transformer",
+    "attention",
+    "multi-input",
+    "pdf",
+    "svg"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "以查询点云为主通道、下方独立编码框汇入向量/几何形状/函数/图边等异构多模态条件（K_i, V_i），在 ×N 注意力块中依次经异构归一化交叉注意力、几何门控多专家 FFN 与归一化自注意力输出目标场特征。",
+  "publication": {
+    "title": "GNOT: A General Neural Operator Transformer for Operator Learning",
+    "venue": "ICML",
+    "year": 2023,
+    "presentation": "conference-paper",
+    "article_type": "research",
+    "evidence_url": "https://proceedings.mlr.press/v202/hao23c.html",
+    "source_version": "2302.14376v3",
+    "checked_date": "2026-12-03",
+    "source_version_note": "The figure is from the fixed arXiv source version (2302.14376v3); venue and year describe the verified ICML 2023 PMLR proceedings publication."
+  },
+  "curation": {
+    "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+    "panel_layout": {
+      "summary": "主干加底部异构输入面板：上行展示查询点编码与 ×N 堆叠注意力块，左下角圆角框并排编码多种物理输入条件并向上汇入 Cross-Attention。",
+      "panel_groups": 2,
+      "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+    },
+    "why_selected": "Transformer 类神经算子处理异构多条件输入（参数向量、几何边界、源函数、网格边）与 MoE 几何门控的标准架构表达。",
+    "what_to_borrow": [
+      "将异构输入模态（Vector / Shape / Functions / Edges）收束在左下独立圆角框内，再以统一 K/V 总线接入交叉注意力，结构井然。",
+      "用顶部贯穿的门控信号线（Gating）连接多专家叠层 FFN，直观呈现软区域分解机制。"
+    ],
+    "reference_neighbors": [
+      "survey-ai-pde-scope-map",
+      "survey-ai-pde-physics-data-paradigms"
+    ],
+    "version_notes": "作者原始 fig2.pdf 左侧与右侧保留较宽页面留白，且最左侧留有一处原始绘图杂点；本条按原字节保留未裁剪。",
+    "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+  },
+  "source": {
+    "project": "https://github.com/thu-ml/GNOT",
+    "authors": [
+      "Hao, Zhongkai",
+      "Wang, Zhengyi",
+      "Su, Hang",
+      "Ying, Chengyang",
+      "Dong, Yinpeng",
+      "Liu, Songming",
+      "Cheng, Ze",
+      "Song, Jian",
+      "Zhu, Jun"
+    ],
+    "urls": [
+      "https://github.com/thu-ml/GNOT",
+      "https://arxiv.org/abs/2302.14376v3",
+      "https://arxiv.org/pdf/2302.14376v3",
+      "https://arxiv.org/src/2302.14376v3",
+      "https://proceedings.mlr.press/v202/hao23c.html"
+    ],
+    "arxiv_id": "2302.14376v3",
+    "full_pdf_url": "https://arxiv.org/pdf/2302.14376v3",
+    "full_pdf_sha256": "6785f2ba128068de378fcd0eb263d1d051f40bd5effa41fae7cb132d689ebc81",
+    "full_pdf_bytes": 4343701,
+    "page_number": 4,
+    "figure_number": 2,
+    "original_sha256": "991ccceb0f83669d3a8ce938d75e327f1ddc0aa54620a19ec386053febcb3d70",
+    "original_bytes": 571355,
+    "native_origin": "author-tex-source-archive",
+    "archive_url": "https://arxiv.org/src/2302.14376v3",
+    "archive_sha256": "6d61aa4950ebba3420ad03ae29ec005414719263e6ec02594dfe5af8413fb818",
+    "archive_bytes": 3967975,
+    "archive_member": "fig2.pdf",
+    "inclusion_member": "main.tex",
+    "retrieved_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "作者保留权利 / 私有参考",
+    "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "native_format": "author independent PDF",
+    "vector_shapes": true,
+    "editable_text": false,
+    "editable_text_by_format": {
+      "pdf": "original vector shapes and text/outlines retained",
+      "svg": "PDF conversion via pdftocairo -svg, text outlined"
+    },
+    "embedded_raster_images": 508,
+    "svg_object_counts": {
+      "svg": 1,
+      "defs": 1,
+      "filter": 2,
+      "feColorMatrix": 2,
+      "g": 830,
+      "path": 520,
+      "image": 508,
+      "mask": 254,
+      "use": 699,
+      "clipPath": 54
+    },
+    "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+    "notes": [
+      "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 520 个 path、508 个嵌入位图对象（文字已转为轮廓）。",
+      "桌面 Illustrator 尚未逐项实测。"
+    ]
+  },
+  "changes": [
+    "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+    "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+    "按用途分类并与现有可复用元素互链；未重绘。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-03",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 754,
+      "sha256": "9b1423d4fd6a47a8502aaed1e0f7f6f4de05cb73632484031db697f10eead403"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 623,
+      "sha256": "7566b1ffe55dce8dcbc0e3fc325e2b1c40d537706905bbd654964ee6d9f26feb"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 571355,
+      "sha256": "991ccceb0f83669d3a8ce938d75e327f1ddc0aa54620a19ec386053febcb3d70"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 383323,
+      "sha256": "92a1bb2612911f9548bdd01c8f02ab7107af7fa2ecee3e61c2eb4068d9ea4f28"
+    },
+    {
+      "path": "source.svg",
+      "bytes": 1369588,
+      "sha256": "17f1960e2943d003fb45492fe98fa7b2d4cbfb3098062b78b225cbaaa90aa30e"
+    }
+  ]
+}

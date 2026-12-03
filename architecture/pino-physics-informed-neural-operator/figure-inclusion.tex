@@ -1,0 +1,6 @@
+\begin{figure}
+    \centering
+    \includegraphics[width=\textwidth]{fig/PINO-arch7.png}
+    \caption{PINO trains neural operator with both training data and PDE loss function. The figure shows the neural operator architecture with the lifting point-wise operator that receives input function $a$ and outputs function $v_0$ with a larger co-dimension. This operation is followed by $L$ blocks that compute linear integral operators followed by non-linearity, and the last layer of which outputs the function $v_L$. The pointwise projection operator projects $v_L$ to output function $u$. Both $v_L$ and $u$ are functions and all their derivatives ($\mathrm{D} v_{\mathrm{L}}$, $\mathrm{D}u$) can be computed in their exact forms at any query points $x$.}
+    \label{fig:diagram}
+\end{figure}

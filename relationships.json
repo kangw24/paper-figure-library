@@ -162,7 +162,8 @@
           "blip2-bridge-framework",
           "survey-agent-perception-brain-action",
           "survey-autonomous-agent-modules",
-          "survey-mllm-connector-framework"
+          "survey-mllm-connector-framework",
+          "pino-physics-informed-neural-operator"
         ]
       },
       {
@@ -183,7 +184,15 @@
           "llava-original-architecture",
           "blip2-qformer-architecture",
           "3detr-architecture",
-          "metaai-spatial-frequency-transformer"
+          "metaai-spatial-frequency-transformer",
+          "fno-fourier-neural-operator",
+          "deeponet-branch-trunk-architecture",
+          "ffno-factorized-fourier-layer",
+          "gnot-general-neural-operator-transformer",
+          "cno-convolutional-neural-operator",
+          "gino-geometry-informed-neural-operator",
+          "transolver-physics-attention-layer",
+          "transolver-pp-eidetic-physics-attention"
         ]
       },
       {
@@ -1297,6 +1306,73 @@
       "dit-patchify",
       "dit-self-attention",
       "dit-scale-shift"
+    ],
+    "fno-fourier-neural-operator": [
+      "tabler-wave-sine",
+      "tabler-math-function",
+      "task5-add",
+      "task5-fc-relu",
+      "bioicons-model-layers"
+    ],
+    "deeponet-branch-trunk-architecture": [
+      "tabler-function",
+      "tabler-math-function",
+      "task5-multiply",
+      "task5-fc-relu",
+      "bioicons-model-layers"
+    ],
+    "pino-physics-informed-neural-operator": [
+      "tabler-math-function",
+      "tabler-function",
+      "security-loss-calculation",
+      "task5-add",
+      "bioicons-model-layers"
+    ],
+    "ffno-factorized-fourier-layer": [
+      "tabler-wave-sine",
+      "dit-feed-forward",
+      "dit-residual-add",
+      "task5-add",
+      "isoflow-function-module"
+    ],
+    "gnot-general-neural-operator-transformer": [
+      "dit-self-attention",
+      "dit-feed-forward",
+      "dit-residual-add",
+      "rust-encoder",
+      "task5-multiply",
+      "tabler-grid-dots"
+    ],
+    "cno-convolutional-neural-operator": [
+      "task5-feature-pyramid",
+      "task5-concat",
+      "task5-upsample",
+      "bioicons-convolutional-network",
+      "bioicons-autoencoder"
+    ],
+    "gino-geometry-informed-neural-operator": [
+      "tabler-cube-3d-sphere",
+      "tabler-layout-grid",
+      "tabler-grid-dots",
+      "rust-encoder",
+      "rust-decoder",
+      "isoflow-cube"
+    ],
+    "transolver-physics-attention-layer": [
+      "dit-layer-norm",
+      "dit-self-attention",
+      "dit-feed-forward",
+      "dit-residual-add",
+      "dit-linear-reshape",
+      "isoflow-cube"
+    ],
+    "transolver-pp-eidetic-physics-attention": [
+      "dit-layer-norm",
+      "dit-self-attention",
+      "dit-feed-forward",
+      "dit-residual-add",
+      "tabler-cube-3d-sphere",
+      "isoflow-block"
     ]
   }
 }

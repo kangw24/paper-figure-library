@@ -2,7 +2,7 @@
   "schema_version": 2,
   "counts": {
     "teaser": 77,
-    "architecture": 70,
+    "architecture": 79,
     "multipanel": 58,
     "element": 392,
     "mechanism": 17,
@@ -13416,6 +13416,144 @@
     },
     {
       "schema_version": 1,
+      "id": "cno-convolutional-neural-operator",
+      "title": "CNO · 带限函数空间改进 U-Net 卷积神经算子架构",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "cnn",
+        "unet",
+        "multi-scale",
+        "png",
+        "raster-reference"
+      ],
+      "formats": [
+        "png"
+      ],
+      "primary_file": "original.png",
+      "preview": "preview.png",
+      "summary": "左中右三区布局：左侧以竖向刻度标识空间分辨率尺度，中间展示带升维 P、投影 Q、多尺度跳跃连接与不变残差块的改进 U-Net 主干，右侧图例统一定义 D/U/I/R/Σ 等带限连续算子原语。",
+      "publication": {
+        "title": "Convolutional Neural Operators for robust and accurate learning of PDEs",
+        "venue": "NeurIPS",
+        "year": 2023,
+        "presentation": "conference-paper",
+        "article_type": "research",
+        "evidence_url": "https://arxiv.org/abs/2302.01178v3",
+        "source_version": "2302.01178v3",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2302.01178v3); accepted at NeurIPS 2023."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "左刻度尺 + 中央多尺度 U-Net 主干 + 右侧算子原语图例栏的三栏结构，用矩形高宽直观编码分辨率与通道数。",
+          "panel_groups": 3,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "将多尺度 U-Net 几何直观与带限算子原语（上/下采样滤波、连续激活）严密对应的经典示意图，颜色与形状编码规则高度一致。",
+        "what_to_borrow": [
+          "用矩形高度表示空间分辨率、宽度表示通道数，并在左侧配独立 Scales 轴，一眼读懂多尺度层级。",
+          "把重复出现的卷积/滤波/激活原语抽取到右侧统一图例栏，避免主图被重复文字塞满。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/camlab-ethz/ConvolutionalNeuralOperator",
+        "authors": [
+          "Raonić, Bogdan",
+          "Molinaro, Roberto",
+          "De Ryck, Tim",
+          "Rohner, Tobias",
+          "Bartolucci, Francesca",
+          "Alaifari, Rima",
+          "Mishra, Siddhartha",
+          "de Bézenac, Emmanuel"
+        ],
+        "urls": [
+          "https://github.com/camlab-ethz/ConvolutionalNeuralOperator",
+          "https://arxiv.org/abs/2302.01178v3",
+          "https://arxiv.org/pdf/2302.01178v3",
+          "https://arxiv.org/src/2302.01178v3"
+        ],
+        "arxiv_id": "2302.01178v3",
+        "full_pdf_url": "https://arxiv.org/pdf/2302.01178v3",
+        "full_pdf_sha256": "64ca60420772c11919096c77f1fdd48c6b44ffefc3df66654e614271daab1695",
+        "full_pdf_bytes": 8892906,
+        "page_number": 3,
+        "figure_number": 1,
+        "original_sha256": "4ffa282c7aad7625f5c42992fdd9e2a118e3afa53ba31657c01465331f3fcf63",
+        "original_bytes": 334355,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2302.01178v3",
+        "archive_sha256": "1dbf7dc50782643c93966def7c13533323451208fa585629ae7450573a0afd8d",
+        "archive_bytes": 15919334,
+        "archive_member": "Figures/CNOP_1_new.png",
+        "inclusion_member": "ARXIV3/02CNO.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "作者保留权利 / 私有参考",
+        "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "raster-reference",
+        "native_format": "author PNG",
+        "vector_shapes": false,
+        "editable_text": false,
+        "notes": [
+          "作者 TeX 归档仅提供位图 PNG 原件，不提供矢量版式；本条明确标为整图位图构图参考，未转换为 SVG 或重绘。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的原始 PNG。",
+        "保留整图位图属性作为构图与模块组织参考，未伪造 SVG 或重绘。",
+        "按用途分类并与现有可复用元素互链。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 802,
+          "sha256": "abc1f729eb6f6611283cee1822fbfba179dece8accc2182e2349d6857cf4dcf2"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 484,
+          "sha256": "77bacb3a0cdf31c0aac2dde96667ac229c27015af98f7bd9767212e67e9e9058"
+        },
+        {
+          "path": "original.png",
+          "bytes": 334355,
+          "sha256": "4ffa282c7aad7625f5c42992fdd9e2a118e3afa53ba31657c01465331f3fcf63"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 334355,
+          "sha256": "4ffa282c7aad7625f5c42992fdd9e2a118e3afa53ba31657c01465331f3fcf63"
+        }
+      ],
+      "path": "architecture/cno-convolutional-neural-operator",
+      "metadata_path": "architecture/cno-convolutional-neural-operator/metadata.json",
+      "readme_path": "architecture/cno-convolutional-neural-operator/README.md",
+      "primary_path": "architecture/cno-convolutional-neural-operator/original.png",
+      "preview_path": "architecture/cno-convolutional-neural-operator/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "crag-evaluate-correct-generate",
       "title": "CRAG · 评估分流、知识纠正与三路生成",
       "category": "architecture",
@@ -15122,6 +15260,161 @@
     },
     {
       "schema_version": 1,
+      "id": "deeponet-branch-trunk-architecture",
+      "title": "DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "deeponet",
+        "branch-trunk",
+        "multi-panel",
+        "pdf",
+        "svg"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "A–D 四面板纯矢量图：上方以输入/输出函数与采样传感器说明算子学习设定，下方左右并置对比 Stacked 与 Unstacked DeepONet 的 Branch Net / Trunk Net 内积融合结构。",
+      "publication": {
+        "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+        "venue": "Nature Machine Intelligence",
+        "year": 2021,
+        "presentation": "journal-article",
+        "article_type": "research",
+        "evidence_url": "https://doi.org/10.1038/s42256-021-00302-5",
+        "source_version": "1910.03193v3",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (1910.03193v3); venue and year describe the published Nature Machine Intelligence article."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "2×2 四面板网格：A、B 交代函数采样与训练数据设定，C、D 并排对照两种 Branch-Trunk 网络拓扑。",
+          "panel_groups": 4,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "算子学习双分支范式（Branch-Trunk）的教科书级纯矢量原图，四面板从问题定义自然过渡到两种网络变体，排版极简、字号与符号高度统一。",
+        "what_to_borrow": [
+          "先用 A/B 两个概念面板固定输入函数传感器与查询坐标记号，再在 C/D 展开网络，显著降低读图门槛。",
+          "用并排对照（Stacked vs. Unstacked）突出结构简化与参数共享差异。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/lululxvi/deeponet",
+        "authors": [
+          "Lu, Lu",
+          "Jin, Pengzhan",
+          "Karniadakis, George Em"
+        ],
+        "urls": [
+          "https://github.com/lululxvi/deeponet",
+          "https://arxiv.org/abs/1910.03193v3",
+          "https://arxiv.org/pdf/1910.03193v3",
+          "https://arxiv.org/src/1910.03193v3",
+          "https://doi.org/10.1038/s42256-021-00302-5"
+        ],
+        "arxiv_id": "1910.03193v3",
+        "full_pdf_url": "https://arxiv.org/pdf/1910.03193v3",
+        "full_pdf_sha256": "4b0bea3d69cbcb044b4e6b754de87ad3dc6efe7e5f2606cb090bca0e00bbad4a",
+        "full_pdf_bytes": 757987,
+        "page_number": 2,
+        "figure_number": 1,
+        "original_sha256": "645a4f457e653e7a4a909e4cc71e9301d9ad54eb71a2b2e12df0f122533d81df",
+        "original_bytes": 84395,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/1910.03193v3",
+        "archive_sha256": "8da1a86f17e575f9f011d9f05af3dba99fb95142137b330f416f4c49f7aa7300",
+        "archive_bytes": 342657,
+        "archive_member": "figs/deeponet.pdf",
+        "inclusion_member": "main.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "license": {
+        "status": "cc-by-nc-sa-4.0",
+        "name": "CC BY-NC-SA 4.0（非商业署名相同方式共享）",
+        "note": "所收录 arXiv 版本声明 CC BY-NC-SA 4.0 许可；仅限非商业用途复用，须保留原作者署名并以相同许可共享衍生作品。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector",
+        "native_format": "author independent PDF",
+        "vector_shapes": true,
+        "editable_text": false,
+        "editable_text_by_format": {
+          "pdf": "original vector shapes and text/outlines retained",
+          "svg": "PDF conversion via pdftocairo -svg, text outlined"
+        },
+        "embedded_raster_images": 0,
+        "svg_object_counts": {
+          "svg": 1,
+          "defs": 1,
+          "g": 289,
+          "path": 190,
+          "clipPath": 4,
+          "use": 349
+        },
+        "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+        "notes": [
+          "作者独立纯矢量 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 190 个 path、0 个嵌入位图对象（文字已转为轮廓）。",
+          "桌面 Illustrator 尚未逐项实测。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+        "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+        "按用途分类并与现有可复用元素互链；未重绘。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 670,
+          "sha256": "b1b8155a308b1ecc9530058e16564afb52613083e3d8c583da62bc8662fb7dd1"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 807,
+          "sha256": "31f119df3933e6cb293e8283e5f51cbc845c22f31df5b8323cbe23d1dea067fa"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 84395,
+          "sha256": "645a4f457e653e7a4a909e4cc71e9301d9ad54eb71a2b2e12df0f122533d81df"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 106892,
+          "sha256": "1cd25cdfdc13bb8da7d724f2b31740529509cebd9cf42392f9bb35bc9e95190b"
+        },
+        {
+          "path": "source.svg",
+          "bytes": 125245,
+          "sha256": "e58514188b200d164033dffd58007da6673ca2ba574d2be23ab7c6fe5eb5d4f3"
+        }
+      ],
+      "path": "architecture/deeponet-branch-trunk-architecture",
+      "metadata_path": "architecture/deeponet-branch-trunk-architecture/metadata.json",
+      "readme_path": "architecture/deeponet-branch-trunk-architecture/README.md",
+      "primary_path": "architecture/deeponet-branch-trunk-architecture/original.pdf",
+      "preview_path": "architecture/deeponet-branch-trunk-architecture/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "dit-architecture",
       "title": "DiT · 整体主干与三种条件注入模块",
       "category": "architecture",
@@ -15566,6 +15859,167 @@
     },
     {
       "schema_version": 1,
+      "id": "ffno-factorized-fourier-layer",
+      "title": "F-FNO · 可分离轴向傅里叶算子层与变形映射架构",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "fourier",
+        "factorized",
+        "architecture",
+        "pdf",
+        "svg"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "顶行展示不规则网格变形映射 φ_a^-1、升维 P、L 层算子堆叠、投影 Q 与逆变形 φ_a；下方放大第 ℓ 层，将 x/y 轴独立 FFT→模态线性映射 R→IFFT 汇合后接空间域 Feedforward 与残差连接，并附符号图例框。",
+      "publication": {
+        "title": "Factorized Fourier Neural Operators",
+        "venue": "ICLR",
+        "year": 2023,
+        "presentation": "poster",
+        "article_type": "research",
+        "evidence_url": "https://openreview.net/forum?id=tmIiMPl4IPa",
+        "source_version": "2111.13802v4",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2111.13802v4); venue and year describe the verified ICLR 2023 publication."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "上下两层结构：顶行全链路端到端数据流并标出张量维度，下方虚线引出单层可分离频域—空间域混合块，右下角配虚线符号表。",
+          "panel_groups": 2,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "现代顶会神经算子架构图的高水准范例：张量维度标注完整、轴向波形示意直观、色块语义分层清晰，右下角符号表极大提升自包含可读性。",
+        "what_to_borrow": [
+          "在主链路箭头下方统一标注张量形状（如 ∈ R^{X×Y×H}），让每一阶段的维度变化一目了然。",
+          "在图底按功能阶段划分文字标注（Fourier factorization / Linear map in frequency domain / Non-linear map in spatial domain）并辅以右下角符号图例框。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/alasdairtran/fourierflow",
+        "authors": [
+          "Tran, Alasdair",
+          "Mathews, Alexander",
+          "Xie, Lexing",
+          "Ong, Cheng Soon"
+        ],
+        "urls": [
+          "https://github.com/alasdairtran/fourierflow",
+          "https://arxiv.org/abs/2111.13802v4",
+          "https://arxiv.org/pdf/2111.13802v4",
+          "https://arxiv.org/src/2111.13802v4",
+          "https://openreview.net/forum?id=tmIiMPl4IPa"
+        ],
+        "arxiv_id": "2111.13802v4",
+        "full_pdf_url": "https://arxiv.org/pdf/2111.13802v4",
+        "full_pdf_sha256": "3c2b0d0ea005c031417e32d1659cfc0ad71898927b71a8218572d99169b3aee8",
+        "full_pdf_bytes": 6002699,
+        "page_number": 4,
+        "figure_number": 2,
+        "original_sha256": "98848133cdd1a7455eab2713e17065b0b57a11fe17b26ec760e74d8798bd5298",
+        "original_bytes": 1212768,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2111.13802v4",
+        "archive_sha256": "83fde17c93d20cd8f3d7ea58981ad42c8db48470d4194a88f42b539388080747",
+        "archive_bytes": 3868512,
+        "archive_member": "figures/diagram.pdf",
+        "inclusion_member": "sections/4_model.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license": {
+        "status": "cc-by-4.0",
+        "name": "CC BY 4.0（保留署名）",
+        "note": "所收录 arXiv 版本声明 CC BY 4.0 许可；复用或改编时须保留原作者署名、来源链接并注明修改。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "native_format": "author independent PDF",
+        "vector_shapes": true,
+        "editable_text": false,
+        "editable_text_by_format": {
+          "pdf": "original vector shapes and text/outlines retained",
+          "svg": "PDF conversion via pdftocairo -svg, text outlined"
+        },
+        "embedded_raster_images": 1,
+        "svg_object_counts": {
+          "svg": 1,
+          "defs": 1,
+          "filter": 1,
+          "feColorMatrix": 1,
+          "clipPath": 1,
+          "path": 499,
+          "image": 1,
+          "mask": 1,
+          "g": 3,
+          "use": 1,
+          "rect": 1
+        },
+        "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+        "notes": [
+          "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 499 个 path、1 个嵌入位图对象（文字已转为轮廓）。",
+          "桌面 Illustrator 尚未逐项实测。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+        "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+        "按用途分类并与现有可复用元素互链；未重绘。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 597,
+          "sha256": "c6d73ff349e33feb1e370f859410252148553003c1a1080351b59b8bd43107f9"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 742,
+          "sha256": "cde4fb58369b594e15e99430c397207bc858123e3420c60cd60e779f2fa270ab"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 1212768,
+          "sha256": "98848133cdd1a7455eab2713e17065b0b57a11fe17b26ec760e74d8798bd5298"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 300187,
+          "sha256": "f2cc13974ace6c6bb1bab74ca66635d2b388f17e72776249c3ec48320c3e78fa"
+        },
+        {
+          "path": "source.svg",
+          "bytes": 1347796,
+          "sha256": "71a406228498dc3d19fd9b02fc0363d051db5f33cb93507b15d75e647f4e00d1"
+        }
+      ],
+      "path": "architecture/ffno-factorized-fourier-layer",
+      "metadata_path": "architecture/ffno-factorized-fourier-layer/metadata.json",
+      "readme_path": "architecture/ffno-factorized-fourier-layer/README.md",
+      "primary_path": "architecture/ffno-factorized-fourier-layer/original.pdf",
+      "preview_path": "architecture/ffno-factorized-fourier-layer/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "flashtrace-span-recursive-attribution",
       "title": "FlashTrace · 片段归因与多跳递归追踪",
       "category": "architecture",
@@ -15719,6 +16173,144 @@
       "readme_path": "architecture/flashtrace-span-recursive-attribution/README.md",
       "primary_path": "architecture/flashtrace-span-recursive-attribution/original.pdf",
       "preview_path": "architecture/flashtrace-span-recursive-attribution/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "fno-fourier-neural-operator",
+      "title": "FNO · 傅里叶神经算子整体架构与频域层展开",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "fourier",
+        "spectral",
+        "architecture",
+        "png",
+        "raster-reference"
+      ],
+      "formats": [
+        "png"
+      ],
+      "primary_file": "original.png",
+      "preview": "preview.png",
+      "summary": "上下两面板展开傅里叶神经算子：上行展示升维 P、多层傅里叶算子堆叠与投影 Q 的主干链路，下行局部放大单层内 FFT→低频线性变换 R→IFFT 与局部线性旁路 W 的并行残差结构。",
+      "publication": {
+        "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+        "venue": "ICLR",
+        "year": 2021,
+        "presentation": "poster",
+        "article_type": "research",
+        "evidence_url": "https://openreview.net/forum?id=c8P9NQVtmnO",
+        "source_version": "2010.08895v3",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version; venue and year describe the verified conference publication."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "上下两区主干加局部放大：上方横向流水线呈现整体算子映射，下方大圆角框展开单个 Fourier Layer 的双支路计算图。",
+          "panel_groups": 2,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "神经算子领域最具代表性的经典构图：以“上方全局主干 + 下方单层放大”的经典双层结构，清晰表达函数空间升维、频域积分核与空间域局部旁路的协同。",
+        "what_to_borrow": [
+          "用上下双层“全局流水线 + 单层放大框”同时交代整体深度与核心算子内部机制。",
+          "用波形曲线与频谱截断示意图直观区分频域支路（FFT-R-IFFT）与空间旁路（W）。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/neuraloperator/neuraloperator",
+        "authors": [
+          "Li, Zongyi",
+          "Kovachki, Nikola",
+          "Azizzadenesheli, Kamyar",
+          "Liu, Burigede",
+          "Bhattacharya, Kaushik",
+          "Stuart, Andrew",
+          "Anandkumar, Anima"
+        ],
+        "urls": [
+          "https://github.com/neuraloperator/neuraloperator",
+          "https://arxiv.org/abs/2010.08895v3",
+          "https://arxiv.org/pdf/2010.08895v3",
+          "https://arxiv.org/src/2010.08895v3",
+          "https://openreview.net/forum?id=c8P9NQVtmnO"
+        ],
+        "arxiv_id": "2010.08895v3",
+        "full_pdf_url": "https://arxiv.org/pdf/2010.08895v3",
+        "full_pdf_sha256": "6cd2645d4a50d1a61a261529b33747c674d78851bdbe6993b0961f81a17dc6f2",
+        "full_pdf_bytes": 2436198,
+        "page_number": 4,
+        "figure_number": 2,
+        "original_sha256": "a0bf6f56fe2c36c426fd37c40bc7602279e09d436331e645025b6038885f08b5",
+        "original_bytes": 205295,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2010.08895v3",
+        "archive_sha256": "b75cb5cdee96cdc1f64d24c0f4ed9d057f08c64277eb0c56732d310c2e79a281",
+        "archive_bytes": 2884835,
+        "archive_member": "figs/fourier_full_arch5.png",
+        "inclusion_member": "iclr2021_revision.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "作者保留权利 / 私有参考",
+        "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "raster-reference",
+        "native_format": "author PNG",
+        "vector_shapes": false,
+        "editable_text": false,
+        "notes": [
+          "作者 TeX 归档仅提供位图 PNG 原件，不提供矢量版式；本条明确标为整图位图构图参考，未转换为 SVG 或重绘。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的原始 PNG。",
+        "保留整图位图属性作为构图与模块组织参考，未伪造 SVG 或重绘。",
+        "按用途分类并与现有可复用元素互链。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 785,
+          "sha256": "4d52b27f34b50ecd8d053a0c26cb8e80fb2b09eca5efa36800df213b9646c216"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 832,
+          "sha256": "39a7ee7a3acb3497368e3cf1b1b0ad6b66a3fe885a7550a5204454b1a30f834a"
+        },
+        {
+          "path": "original.png",
+          "bytes": 205295,
+          "sha256": "a0bf6f56fe2c36c426fd37c40bc7602279e09d436331e645025b6038885f08b5"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 205295,
+          "sha256": "a0bf6f56fe2c36c426fd37c40bc7602279e09d436331e645025b6038885f08b5"
+        }
+      ],
+      "path": "architecture/fno-fourier-neural-operator",
+      "metadata_path": "architecture/fno-fourier-neural-operator/metadata.json",
+      "readme_path": "architecture/fno-fourier-neural-operator/README.md",
+      "primary_path": "architecture/fno-fourier-neural-operator/original.png",
+      "preview_path": "architecture/fno-fourier-neural-operator/preview.png"
     },
     {
       "schema_version": 1,
@@ -16170,6 +16762,337 @@
       "readme_path": "architecture/genie-architecture/README.md",
       "primary_path": "architecture/genie-architecture/source.png",
       "preview_path": "architecture/genie-architecture/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "gino-geometry-informed-neural-operator",
+      "title": "GINO · 不规则三维几何与规则潜网格混合算子架构",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "3d-geometry",
+        "graph-operator",
+        "fno",
+        "pdf",
+        "svg"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "上下双轨道对应呈现：上行以简洁方框链给出 Input Samples → GNO → FNO → GNO → Prediction 的抽象算子流，下行用真实三维汽车网格、球邻域点云编码、规则三维潜网格与表面压力场预测逐一具象化。",
+      "publication": {
+        "title": "Geometry-Informed Neural Operator for Large-Scale 3D PDEs",
+        "venue": "NeurIPS",
+        "year": 2023,
+        "presentation": "conference-paper",
+        "article_type": "research",
+        "evidence_url": "https://arxiv.org/abs/2309.00583v1",
+        "source_version": "2309.00583v1",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2309.00583v1); accepted at NeurIPS 2023."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "上下双行对齐架构：顶行抽象模块链与底行三维物理几何可视化一一竖向对应。",
+          "panel_groups": 2,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "三维复杂几何神经算子最具代表性的“抽象模块流 + 3D 几何/潜空间具象流”双轨对照构图，极好地传达了不规则点云与规则潜网格之间的编码—解码桥梁。",
+        "what_to_borrow": [
+          "用上下双轨对齐（顶行抽象模块名 + 底行真实 3D 网格/点云/潜网格渲染）同时兼顾形式严谨与物理直观。",
+          "在局部几何到潜网格的过渡处绘制球邻域聚合示意，直观交代离散无关映射机制。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/neuraloperator/neuraloperator",
+        "authors": [
+          "Li, Zongyi",
+          "Kovachki, Nikola Borislavov",
+          "Choy, Chris",
+          "Li, Boyi",
+          "Kossaifi, Jean",
+          "Otta, Shourya Prakash",
+          "Nabian, Mohammad Amin",
+          "Stadler, Maximilian",
+          "Hundt, Christian",
+          "Azizzadenesheli, Kamyar",
+          "Anandkumar, Anima"
+        ],
+        "urls": [
+          "https://github.com/neuraloperator/neuraloperator",
+          "https://arxiv.org/abs/2309.00583v1",
+          "https://arxiv.org/pdf/2309.00583v1",
+          "https://arxiv.org/src/2309.00583v1"
+        ],
+        "arxiv_id": "2309.00583v1",
+        "full_pdf_url": "https://arxiv.org/pdf/2309.00583v1",
+        "full_pdf_sha256": "d39234e06de75ca58b2e6f0f7069ae16305193c30173bb1c7a9b6aade5c7262a",
+        "full_pdf_bytes": 14892697,
+        "page_number": 2,
+        "figure_number": 1,
+        "original_sha256": "0ddcfe6f17789bad1f89909b65130f4fdbd2e46bb82ecb2e763fe7b4f9e1ff5a",
+        "original_bytes": 1441643,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2309.00583v1",
+        "archive_sha256": "3d62a226eebf816956cfa2032876a74b138c45f551ebe5e73e6562d6b440938a",
+        "archive_bytes": 15447361,
+        "archive_member": "Figs/main_fig.pdf",
+        "inclusion_member": "Sections/1-Introduction.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "作者保留权利 / 私有参考",
+        "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "native_format": "author independent PDF",
+        "vector_shapes": true,
+        "editable_text": false,
+        "editable_text_by_format": {
+          "pdf": "original vector shapes and text/outlines retained",
+          "svg": "PDF conversion via pdftocairo -svg, text outlined"
+        },
+        "embedded_raster_images": 14,
+        "svg_object_counts": {
+          "svg": 1,
+          "defs": 1,
+          "filter": 2,
+          "feColorMatrix": 2,
+          "g": 180,
+          "path": 71,
+          "clipPath": 11,
+          "image": 14,
+          "mask": 4,
+          "use": 162
+        },
+        "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+        "notes": [
+          "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 71 个 path、14 个嵌入位图对象（文字已转为轮廓）。",
+          "桌面 Illustrator 尚未逐项实测。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+        "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+        "按用途分类并与现有可复用元素互链；未重绘。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 844,
+          "sha256": "b36f7eec5a717987d7945a00512b2aa3ded745421c60978ff3daaf4fcdc6c751"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 736,
+          "sha256": "33d8f9fcd92295171512a88f360519f5d52454a811f04fbd2ed0f031006f3dff"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 1441643,
+          "sha256": "0ddcfe6f17789bad1f89909b65130f4fdbd2e46bb82ecb2e763fe7b4f9e1ff5a"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 576451,
+          "sha256": "99f139546d90cd2380bd9ddfcac6003ba5d38b5faa2dcbb0110d997741ec4181"
+        },
+        {
+          "path": "source.svg",
+          "bytes": 1545271,
+          "sha256": "803f97df9de832049950ddb5f7fa74c11a9eb7f138b4d90332d965280d66fd76"
+        }
+      ],
+      "path": "architecture/gino-geometry-informed-neural-operator",
+      "metadata_path": "architecture/gino-geometry-informed-neural-operator/metadata.json",
+      "readme_path": "architecture/gino-geometry-informed-neural-operator/README.md",
+      "primary_path": "architecture/gino-geometry-informed-neural-operator/original.pdf",
+      "preview_path": "architecture/gino-geometry-informed-neural-operator/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "gnot-general-neural-operator-transformer",
+      "title": "GNOT · 异构多输入归一化注意力与几何门控算子架构",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "transformer",
+        "attention",
+        "multi-input",
+        "pdf",
+        "svg"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "以查询点云为主通道、下方独立编码框汇入向量/几何形状/函数/图边等异构多模态条件（K_i, V_i），在 ×N 注意力块中依次经异构归一化交叉注意力、几何门控多专家 FFN 与归一化自注意力输出目标场特征。",
+      "publication": {
+        "title": "GNOT: A General Neural Operator Transformer for Operator Learning",
+        "venue": "ICML",
+        "year": 2023,
+        "presentation": "conference-paper",
+        "article_type": "research",
+        "evidence_url": "https://proceedings.mlr.press/v202/hao23c.html",
+        "source_version": "2302.14376v3",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2302.14376v3); venue and year describe the verified ICML 2023 PMLR proceedings publication."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "主干加底部异构输入面板：上行展示查询点编码与 ×N 堆叠注意力块，左下角圆角框并排编码多种物理输入条件并向上汇入 Cross-Attention。",
+          "panel_groups": 2,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "Transformer 类神经算子处理异构多条件输入（参数向量、几何边界、源函数、网格边）与 MoE 几何门控的标准架构表达。",
+        "what_to_borrow": [
+          "将异构输入模态（Vector / Shape / Functions / Edges）收束在左下独立圆角框内，再以统一 K/V 总线接入交叉注意力，结构井然。",
+          "用顶部贯穿的门控信号线（Gating）连接多专家叠层 FFN，直观呈现软区域分解机制。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "作者原始 fig2.pdf 左侧与右侧保留较宽页面留白，且最左侧留有一处原始绘图杂点；本条按原字节保留未裁剪。",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/thu-ml/GNOT",
+        "authors": [
+          "Hao, Zhongkai",
+          "Wang, Zhengyi",
+          "Su, Hang",
+          "Ying, Chengyang",
+          "Dong, Yinpeng",
+          "Liu, Songming",
+          "Cheng, Ze",
+          "Song, Jian",
+          "Zhu, Jun"
+        ],
+        "urls": [
+          "https://github.com/thu-ml/GNOT",
+          "https://arxiv.org/abs/2302.14376v3",
+          "https://arxiv.org/pdf/2302.14376v3",
+          "https://arxiv.org/src/2302.14376v3",
+          "https://proceedings.mlr.press/v202/hao23c.html"
+        ],
+        "arxiv_id": "2302.14376v3",
+        "full_pdf_url": "https://arxiv.org/pdf/2302.14376v3",
+        "full_pdf_sha256": "6785f2ba128068de378fcd0eb263d1d051f40bd5effa41fae7cb132d689ebc81",
+        "full_pdf_bytes": 4343701,
+        "page_number": 4,
+        "figure_number": 2,
+        "original_sha256": "991ccceb0f83669d3a8ce938d75e327f1ddc0aa54620a19ec386053febcb3d70",
+        "original_bytes": 571355,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2302.14376v3",
+        "archive_sha256": "6d61aa4950ebba3420ad03ae29ec005414719263e6ec02594dfe5af8413fb818",
+        "archive_bytes": 3967975,
+        "archive_member": "fig2.pdf",
+        "inclusion_member": "main.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "作者保留权利 / 私有参考",
+        "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "native_format": "author independent PDF",
+        "vector_shapes": true,
+        "editable_text": false,
+        "editable_text_by_format": {
+          "pdf": "original vector shapes and text/outlines retained",
+          "svg": "PDF conversion via pdftocairo -svg, text outlined"
+        },
+        "embedded_raster_images": 508,
+        "svg_object_counts": {
+          "svg": 1,
+          "defs": 1,
+          "filter": 2,
+          "feColorMatrix": 2,
+          "g": 830,
+          "path": 520,
+          "image": 508,
+          "mask": 254,
+          "use": 699,
+          "clipPath": 54
+        },
+        "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+        "notes": [
+          "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 520 个 path、508 个嵌入位图对象（文字已转为轮廓）。",
+          "桌面 Illustrator 尚未逐项实测。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+        "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+        "按用途分类并与现有可复用元素互链；未重绘。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 754,
+          "sha256": "9b1423d4fd6a47a8502aaed1e0f7f6f4de05cb73632484031db697f10eead403"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 623,
+          "sha256": "7566b1ffe55dce8dcbc0e3fc325e2b1c40d537706905bbd654964ee6d9f26feb"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 571355,
+          "sha256": "991ccceb0f83669d3a8ce938d75e327f1ddc0aa54620a19ec386053febcb3d70"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 383323,
+          "sha256": "92a1bb2612911f9548bdd01c8f02ab7107af7fa2ecee3e61c2eb4068d9ea4f28"
+        },
+        {
+          "path": "source.svg",
+          "bytes": 1369588,
+          "sha256": "17f1960e2943d003fb45492fe98fa7b2d4cbfb3098062b78b225cbaaa90aa30e"
+        }
+      ],
+      "path": "architecture/gnot-general-neural-operator-transformer",
+      "metadata_path": "architecture/gnot-general-neural-operator-transformer/metadata.json",
+      "readme_path": "architecture/gnot-general-neural-operator-transformer/README.md",
+      "primary_path": "architecture/gnot-general-neural-operator-transformer/original.pdf",
+      "preview_path": "architecture/gnot-general-neural-operator-transformer/preview.png"
     },
     {
       "schema_version": 1,
@@ -18845,6 +19768,144 @@
     },
     {
       "schema_version": 1,
+      "id": "pino-physics-informed-neural-operator",
+      "title": "PINO · 数据损失与偏微分方程残差联合训练架构",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "physics-informed",
+        "training-framework",
+        "png",
+        "raster-reference"
+      ],
+      "formats": [
+        "png"
+      ],
+      "primary_file": "original.png",
+      "preview": "preview.png",
+      "summary": "以横向主干串联升维算子 P、多层线性积分算子、查询点注入与投影算子 Q，并在右侧以双路损失同时引出数据拟合损失与基于链式法则导数（Dv_L→DQ→Du）的 PDE 方程损失。",
+      "publication": {
+        "title": "Physics-Informed Neural Operator for Learning Partial Differential Equations",
+        "venue": "ACM/IMS Journal of Data Science",
+        "year": 2024,
+        "presentation": "journal-article",
+        "article_type": "research",
+        "evidence_url": "https://doi.org/10.1145/3648506",
+        "source_version": "2111.03794v4",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2111.03794v4); venue and year describe the published ACM/IMS Journal of Data Science article."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "单区横向流程加右侧双路监督闭环：左侧前向算子主干输出函数 u，右侧并行展开数据损失与显式微分链式求导的方程损失。",
+          "panel_groups": 2,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "清晰演示如何把神经算子前向结构和物理方程微分约束画在同一张训练框架图中，直观呈现“数据驱动 + 物理方程残差”的双重监督路径。",
+        "what_to_borrow": [
+          "在输出端上下分叉引出 Data Loss 与 Equation Loss，明确区分监督信号来源。",
+          "将算子导数链式法则（Dv_L → DQ → Du）作为独立支路标出，避免物理约束沦为黑盒文字标签。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/neuraloperator/physics_informed",
+        "authors": [
+          "Li, Zongyi",
+          "Zheng, Hongkai",
+          "Kovachki, Nikola",
+          "Jin, David",
+          "Chen, Haoxuan",
+          "Liu, Burigede",
+          "Azizzadenesheli, Kamyar",
+          "Anandkumar, Anima"
+        ],
+        "urls": [
+          "https://github.com/neuraloperator/physics_informed",
+          "https://arxiv.org/abs/2111.03794v4",
+          "https://arxiv.org/pdf/2111.03794v4",
+          "https://arxiv.org/src/2111.03794v4",
+          "https://doi.org/10.1145/3648506"
+        ],
+        "arxiv_id": "2111.03794v4",
+        "full_pdf_url": "https://arxiv.org/pdf/2111.03794v4",
+        "full_pdf_sha256": "bc7fbaddfc6f87d5afeb8af7fe757d2224b30ff0d7e9e8f5be38495f46b9985d",
+        "full_pdf_bytes": 8382546,
+        "page_number": 3,
+        "figure_number": 2,
+        "original_sha256": "ab9379bd64fadcb44dadf1c863fd2232296b0d6415fcaca6b59b7920a0fbf9af",
+        "original_bytes": 1409979,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2111.03794v4",
+        "archive_sha256": "00f5bcf09b1084ea52d86a2279de9312629cd6565554adeb66278ac246bb6d59",
+        "archive_bytes": 34727882,
+        "archive_member": "fig/pino-arch7.png",
+        "inclusion_member": "sections/1-introduction.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "作者保留权利 / 私有参考",
+        "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "raster-reference",
+        "native_format": "author PNG",
+        "vector_shapes": false,
+        "editable_text": false,
+        "notes": [
+          "作者 TeX 归档仅提供位图 PNG 原件，不提供矢量版式；本条明确标为整图位图构图参考，未转换为 SVG 或重绘。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的原始 PNG。",
+        "保留整图位图属性作为构图与模块组织参考，未伪造 SVG 或重绘。",
+        "按用途分类并与现有可复用元素互链。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 787,
+          "sha256": "10b43e6dbe1890743af28ae6a2b9afff21e3426577bba935ddbe19b2fc62c119"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 798,
+          "sha256": "ce354a4968651e9772a459080e0dc4fd67d0c90b49ad466a0f1b7613475e18ca"
+        },
+        {
+          "path": "original.png",
+          "bytes": 1409979,
+          "sha256": "ab9379bd64fadcb44dadf1c863fd2232296b0d6415fcaca6b59b7920a0fbf9af"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 1409979,
+          "sha256": "ab9379bd64fadcb44dadf1c863fd2232296b0d6415fcaca6b59b7920a0fbf9af"
+        }
+      ],
+      "path": "architecture/pino-physics-informed-neural-operator",
+      "metadata_path": "architecture/pino-physics-informed-neural-operator/metadata.json",
+      "readme_path": "architecture/pino-physics-informed-neural-operator/README.md",
+      "primary_path": "architecture/pino-physics-informed-neural-operator/original.png",
+      "preview_path": "architecture/pino-physics-informed-neural-operator/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "pixelsplat-probabilistic-architecture",
       "title": "pixelSplat · 概率深度采样与像素对齐高斯",
       "category": "architecture",
@@ -20925,6 +21986,332 @@
       "readme_path": "architecture/tokengeist-refund-provenance-trace/README.md",
       "primary_path": "architecture/tokengeist-refund-provenance-trace/original.pdf",
       "preview_path": "architecture/tokengeist-refund-provenance-trace/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "transolver-physics-attention-layer",
+      "title": "Transolver · 物理感知切片注意力算子层架构",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "transformer",
+        "physics-attention",
+        "mesh",
+        "pdf",
+        "svg"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "左右两栏呈现 Physics-Attention：左栏以标准 Transformer 块引出多头内部 Slice→Attention for Tokens→Deslice 逻辑结构；右栏用等轴测立体图展开 N×C 网格点经软切片权重聚合为 M 个物理感知 Token、计算线性复杂度注意力后再广播还原的全过程。",
+      "publication": {
+        "title": "Transolver: A Fast Transformer Solver for PDEs on General Geometries",
+        "venue": "ICML",
+        "year": 2024,
+        "presentation": "conference-paper",
+        "article_type": "research",
+        "evidence_url": "https://proceedings.mlr.press/v235/wu24r.html",
+        "source_version": "2402.02366v2",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2402.02366v2); venue and year describe the verified ICML 2024 PMLR proceedings publication."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "左右分栏“二维模块逻辑图 + 三维张量数据流图”：左侧交代 Transformer 块内嵌关系，右侧以等轴测切片可视化物理状态聚类与还原。",
+          "panel_groups": 2,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "新一代线性复杂度神经 PDE 求解器的标杆架构图：将抽象的 Transformer 块定义与等轴测物理切片张量流完美并置，信息密度高而视觉层次分明。",
+        "what_to_borrow": [
+          "采用“左侧 2D 模块框图 + 右侧 3D 等轴测张量变换图”的双视图设计，同时满足工程复现与机理理解。",
+          "用跨顶部的弧形权重回传箭头（Slice Weights）连接 Slice 与 Deslice，清晰表达聚合与广播共享同一权重矩阵。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/thuml/Transolver",
+        "authors": [
+          "Wu, Haixu",
+          "Luo, Huakun",
+          "Wang, Haowen",
+          "Wang, Jianmin",
+          "Long, Mingsheng"
+        ],
+        "urls": [
+          "https://github.com/thuml/Transolver",
+          "https://arxiv.org/abs/2402.02366v2",
+          "https://arxiv.org/pdf/2402.02366v2",
+          "https://arxiv.org/src/2402.02366v2",
+          "https://proceedings.mlr.press/v235/wu24r.html"
+        ],
+        "arxiv_id": "2402.02366v2",
+        "full_pdf_url": "https://arxiv.org/pdf/2402.02366v2",
+        "full_pdf_sha256": "00110155267aa51ba7434449521006c49ccdcdeeb4ce345183e80e7fbf6066c6",
+        "full_pdf_bytes": 9964050,
+        "page_number": 4,
+        "figure_number": 3,
+        "original_sha256": "8ed4764a437f76b836ef25cc9a05a06d302f1870e5995029bd1480ce0978e2a0",
+        "original_bytes": 784555,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2402.02366v2",
+        "archive_sha256": "d2bde517a41730f15f0345f30c0bf48d07fb2b2cb2a5ba85ba43bb850aa2bc1b",
+        "archive_bytes": 7657372,
+        "archive_member": "pic/slice_attention_new_compress.pdf",
+        "inclusion_member": "example_paper.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license": {
+        "status": "cc-by-4.0",
+        "name": "CC BY 4.0（保留署名）",
+        "note": "所收录 arXiv 版本声明 CC BY 4.0 许可；复用或改编时须保留原作者署名、来源链接并注明修改。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "native_format": "author independent PDF",
+        "vector_shapes": true,
+        "editable_text": false,
+        "editable_text_by_format": {
+          "pdf": "original vector shapes and text/outlines retained",
+          "svg": "PDF conversion via pdftocairo -svg, text outlined"
+        },
+        "embedded_raster_images": 39,
+        "svg_object_counts": {
+          "svg": 1,
+          "defs": 1,
+          "filter": 2,
+          "feColorMatrix": 2,
+          "g": 367,
+          "path": 283,
+          "clipPath": 33,
+          "image": 39,
+          "mask": 20,
+          "use": 272,
+          "linearGradient": 18,
+          "stop": 3299
+        },
+        "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+        "notes": [
+          "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 283 个 path、39 个嵌入位图对象（文字已转为轮廓）。",
+          "桌面 Illustrator 尚未逐项实测。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+        "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+        "按用途分类并与现有可复用元素互链；未重绘。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 651,
+          "sha256": "81532e71e184a799e8185e6ea5dee6689e3d14730fcb8a77b4f9112c75499ea8"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 489,
+          "sha256": "d3f774b1b9986ef0cfbee8cd9ec27c3d6874fc2705869c6dceb8c30b37611b73"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 784555,
+          "sha256": "8ed4764a437f76b836ef25cc9a05a06d302f1870e5995029bd1480ce0978e2a0"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 1427481,
+          "sha256": "7f48e0d1e901fae21a9e2a231cccaab7a7c8f406c902f7135cb4374119b21e1d"
+        },
+        {
+          "path": "source.svg",
+          "bytes": 1332251,
+          "sha256": "d5c3ef94ee4919bf1910bc74956542cc4d090bb3e39f3b5bf11ba76ef3c788c9"
+        }
+      ],
+      "path": "architecture/transolver-physics-attention-layer",
+      "metadata_path": "architecture/transolver-physics-attention-layer/metadata.json",
+      "readme_path": "architecture/transolver-physics-attention-layer/README.md",
+      "primary_path": "architecture/transolver-physics-attention-layer/original.pdf",
+      "preview_path": "architecture/transolver-physics-attention-layer/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "transolver-pp-eidetic-physics-attention",
+      "title": "Transolver++ · 本征物理态自适应切片与三维流场可视化",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "neural-operator",
+        "pde",
+        "transformer",
+        "physics-attention",
+        "3d-geometry",
+        "multi-panel",
+        "pdf",
+        "svg"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "三面板联合展示架构改进与物理机理验证：(a) 以红框高亮 Eidetic Slice 内部的 Ada-Temp 与 Rep-Slice 增量改动，(b) 在三维整车上对比 Transolver 与 Transolver++ 切片权重分布，(c) 结合局部曲线插图对比慢变区与快变区的物理量变化率。",
+      "publication": {
+        "title": "Transolver++: An Accurate Neural Solver for PDEs on Million-Scale Geometries",
+        "venue": "ICML",
+        "year": 2025,
+        "presentation": "poster",
+        "article_type": "research",
+        "evidence_url": "https://arxiv.org/abs/2502.02414v2",
+        "source_version": "2502.02414v2",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2502.02414v2); accepted at ICML 2025."
+      },
+      "curation": {
+        "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+        "panel_layout": {
+          "summary": "左中右三面板：(a) 层级递进展开的架构改进框图，(b) 上下对比的 3D 切片权重网格，(c) 3D 表面热力图叠加双放大曲线插图。",
+          "panel_groups": 3,
+          "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+        },
+        "why_selected": "迭代改进型架构图的绝佳范本：用红色描边精准标出相对前代工作的新增模块，并在同一幅图中紧接 3D 物理态可视化与定量局部曲线验证改进动机。",
+        "what_to_borrow": [
+          "在已有架构上做增量创新时，统一用高亮红框/红箭头标出改动部件（Ada-Temp、Rep-Slice），一眼突出核心贡献。",
+          "将“架构改进 (a) + 中间表示对比 (b) + 物理机理诊断曲线 (c)”编排为横向三面板，形成完整叙事闭环。"
+        ],
+        "reference_neighbors": [
+          "survey-ai-pde-scope-map",
+          "survey-ai-pde-physics-data-paradigms"
+        ],
+        "version_notes": "",
+        "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+      },
+      "source": {
+        "project": "https://github.com/thuml/Transolver_plus",
+        "authors": [
+          "Luo, Huakun",
+          "Wu, Haixu",
+          "Zhou, Hang",
+          "Xing, Lanxiang",
+          "Di, Yichen",
+          "Wang, Jianmin",
+          "Long, Mingsheng"
+        ],
+        "urls": [
+          "https://github.com/thuml/Transolver_plus",
+          "https://arxiv.org/abs/2502.02414v2",
+          "https://arxiv.org/pdf/2502.02414v2",
+          "https://arxiv.org/src/2502.02414v2"
+        ],
+        "arxiv_id": "2502.02414v2",
+        "full_pdf_url": "https://arxiv.org/pdf/2502.02414v2",
+        "full_pdf_sha256": "f2282b3362ddc06eabf2ca30e6b8ee0e066e788c15c8a502fc5df900523c58a1",
+        "full_pdf_bytes": 21356563,
+        "page_number": 4,
+        "figure_number": 2,
+        "original_sha256": "5a68bcbfe1b60841bdf345a412348436b1ad85cd7029c4aaf6f49c107cbb6697",
+        "original_bytes": 1187252,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2502.02414v2",
+        "archive_sha256": "c97ee316bb212f21574c31d06fc21e5fc3697d569bac94a12ca75814bfc8b192",
+        "archive_bytes": 19667321,
+        "archive_member": "fig/eidetic_state.pdf",
+        "inclusion_member": "example_paper_arxiv.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license": {
+        "status": "cc-by-4.0",
+        "name": "CC BY 4.0（保留署名）",
+        "note": "所收录 arXiv 版本声明 CC BY 4.0 许可；复用或改编时须保留原作者署名、来源链接并注明修改。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "native_format": "author independent PDF",
+        "vector_shapes": true,
+        "editable_text": false,
+        "editable_text_by_format": {
+          "pdf": "original vector shapes and text/outlines retained",
+          "svg": "PDF conversion via pdftocairo -svg, text outlined"
+        },
+        "embedded_raster_images": 18,
+        "svg_object_counts": {
+          "svg": 1,
+          "defs": 1,
+          "filter": 2,
+          "feColorMatrix": 2,
+          "g": 546,
+          "path": 291,
+          "clipPath": 8,
+          "image": 18,
+          "mask": 7,
+          "use": 480
+        },
+        "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+        "notes": [
+          "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 291 个 path、18 个嵌入位图对象（文字已转为轮廓）。",
+          "桌面 Illustrator 尚未逐项实测。"
+        ]
+      },
+      "changes": [
+        "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+        "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+        "按用途分类并与现有可复用元素互链；未重绘。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-03",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 670,
+          "sha256": "5c5fc2f811ddbb09792792e87ac6e3b1d26ed4047c0b423cd4c60e64b56bb54f"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 616,
+          "sha256": "e645996195d5026727446890e20d2a2484ef7466a7e0c056f23a548bbb486aab"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 1187252,
+          "sha256": "5a68bcbfe1b60841bdf345a412348436b1ad85cd7029c4aaf6f49c107cbb6697"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 1982622,
+          "sha256": "bbee898639073f5ede9e6f082e9bb37be7c856c6cdee5a622097042a22ee10f6"
+        },
+        {
+          "path": "source.svg",
+          "bytes": 1485749,
+          "sha256": "9bda4eb3a924dd23c07f27deadc1bb8d29dd33602cc3c8be1481dc2d2671d9e5"
+        }
+      ],
+      "path": "architecture/transolver-pp-eidetic-physics-attention",
+      "metadata_path": "architecture/transolver-pp-eidetic-physics-attention/metadata.json",
+      "readme_path": "architecture/transolver-pp-eidetic-physics-attention/README.md",
+      "primary_path": "architecture/transolver-pp-eidetic-physics-attention/original.pdf",
+      "preview_path": "architecture/transolver-pp-eidetic-physics-attention/preview.png"
     },
     {
       "schema_version": 1,

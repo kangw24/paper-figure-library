@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "id": "deeponet-branch-trunk-architecture",
+  "title": "DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "neural-operator",
+    "pde",
+    "deeponet",
+    "branch-trunk",
+    "multi-panel",
+    "pdf",
+    "svg"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "A–D 四面板纯矢量图：上方以输入/输出函数与采样传感器说明算子学习设定，下方左右并置对比 Stacked 与 Unstacked DeepONet 的 Branch Net / Trunk Net 内积融合结构。",
+  "publication": {
+    "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+    "venue": "Nature Machine Intelligence",
+    "year": 2021,
+    "presentation": "journal-article",
+    "article_type": "research",
+    "evidence_url": "https://doi.org/10.1038/s42256-021-00302-5",
+    "source_version": "1910.03193v3",
+    "checked_date": "2026-12-03",
+    "source_version_note": "The figure is from the fixed arXiv source version (1910.03193v3); venue and year describe the published Nature Machine Intelligence article."
+  },
+  "curation": {
+    "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+    "panel_layout": {
+      "summary": "2×2 四面板网格：A、B 交代函数采样与训练数据设定，C、D 并排对照两种 Branch-Trunk 网络拓扑。",
+      "panel_groups": 4,
+      "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+    },
+    "why_selected": "算子学习双分支范式（Branch-Trunk）的教科书级纯矢量原图，四面板从问题定义自然过渡到两种网络变体，排版极简、字号与符号高度统一。",
+    "what_to_borrow": [
+      "先用 A/B 两个概念面板固定输入函数传感器与查询坐标记号，再在 C/D 展开网络，显著降低读图门槛。",
+      "用并排对照（Stacked vs. Unstacked）突出结构简化与参数共享差异。"
+    ],
+    "reference_neighbors": [
+      "survey-ai-pde-scope-map",
+      "survey-ai-pde-physics-data-paradigms"
+    ],
+    "version_notes": "",
+    "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+  },
+  "source": {
+    "project": "https://github.com/lululxvi/deeponet",
+    "authors": [
+      "Lu, Lu",
+      "Jin, Pengzhan",
+      "Karniadakis, George Em"
+    ],
+    "urls": [
+      "https://github.com/lululxvi/deeponet",
+      "https://arxiv.org/abs/1910.03193v3",
+      "https://arxiv.org/pdf/1910.03193v3",
+      "https://arxiv.org/src/1910.03193v3",
+      "https://doi.org/10.1038/s42256-021-00302-5"
+    ],
+    "arxiv_id": "1910.03193v3",
+    "full_pdf_url": "https://arxiv.org/pdf/1910.03193v3",
+    "full_pdf_sha256": "4b0bea3d69cbcb044b4e6b754de87ad3dc6efe7e5f2606cb090bca0e00bbad4a",
+    "full_pdf_bytes": 757987,
+    "page_number": 2,
+    "figure_number": 1,
+    "original_sha256": "645a4f457e653e7a4a909e4cc71e9301d9ad54eb71a2b2e12df0f122533d81df",
+    "original_bytes": 84395,
+    "native_origin": "author-tex-source-archive",
+    "archive_url": "https://arxiv.org/src/1910.03193v3",
+    "archive_sha256": "8da1a86f17e575f9f011d9f05af3dba99fb95142137b330f416f4c49f7aa7300",
+    "archive_bytes": 342657,
+    "archive_member": "figs/deeponet.pdf",
+    "inclusion_member": "main.tex",
+    "retrieved_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "license": {
+    "status": "cc-by-nc-sa-4.0",
+    "name": "CC BY-NC-SA 4.0（非商业署名相同方式共享）",
+    "note": "所收录 arXiv 版本声明 CC BY-NC-SA 4.0 许可；仅限非商业用途复用，须保留原作者署名并以相同许可共享衍生作品。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector",
+    "native_format": "author independent PDF",
+    "vector_shapes": true,
+    "editable_text": false,
+    "editable_text_by_format": {
+      "pdf": "original vector shapes and text/outlines retained",
+      "svg": "PDF conversion via pdftocairo -svg, text outlined"
+    },
+    "embedded_raster_images": 0,
+    "svg_object_counts": {
+      "svg": 1,
+      "defs": 1,
+      "g": 289,
+      "path": 190,
+      "clipPath": 4,
+      "use": 349
+    },
+    "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+    "notes": [
+      "作者独立纯矢量 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 190 个 path、0 个嵌入位图对象（文字已转为轮廓）。",
+      "桌面 Illustrator 尚未逐项实测。"
+    ]
+  },
+  "changes": [
+    "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+    "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+    "按用途分类并与现有可复用元素互链；未重绘。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-03",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 670,
+      "sha256": "b1b8155a308b1ecc9530058e16564afb52613083e3d8c583da62bc8662fb7dd1"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 807,
+      "sha256": "31f119df3933e6cb293e8283e5f51cbc845c22f31df5b8323cbe23d1dea067fa"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 84395,
+      "sha256": "645a4f457e653e7a4a909e4cc71e9301d9ad54eb71a2b2e12df0f122533d81df"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 106892,
+      "sha256": "1cd25cdfdc13bb8da7d724f2b31740529509cebd9cf42392f9bb35bc9e95190b"
+    },
+    {
+      "path": "source.svg",
+      "bytes": 125245,
+      "sha256": "e58514188b200d164033dffd58007da6673ca2ba574d2be23ab7c6fe5eb5d4f3"
+    }
+  ]
+}

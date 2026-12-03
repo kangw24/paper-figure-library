@@ -1,0 +1,10 @@
+\begin{figure}
+    \centering
+    \includegraphics[width=14cm]{figs/fourier_full_arch5.png}\\
+    \small{
+    {\bf (a) The full architecture of neural operator}: start from input $a$. 1. Lift to a higher dimension channel space by a neural network $P$. 2. Apply four layers of integral operators and activation functions. 3. Project back to the target dimension by a neural network $Q$. Output $u$.
+    {\bf (b) Fourier layers}: Start from input $v$. On top: apply the Fourier transform $\cG$; a linear transform $R$ on the lower Fourier modes and filters out the higher modes; then apply the inverse Fourier transform $\cG^{-1}$. On the bottom: apply a local linear transform $W$.
+    }
+    \caption{ {\bf top:} The architecture of the neural operators; \textbf{bottom:} Fourier layer.}
+    \label{fig:arch}
+\end{figure}

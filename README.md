@@ -4,7 +4,7 @@
 
 从读图目标、子图关系和黑白草图，到定稿与导出，见[通用论文绘图指南](docs/figure-design-guide.md)。
 
-**77 个 teaser · 70 个 architecture · 392 个独立 element · 58 幅大图**。
+**77 个 teaser · 79 个 architecture · 392 个独立 element · 58 幅大图**。
 
 | 分类 | 用来找什么 | 入口 |
 |---|---|---|
@@ -23,6 +23,8 @@ element/       独立可复用部件
 ```
 
 会议、期刊、年份、综述类型、Oral 与奖项保留为条目标签。
+
+神经算子架构范例（Architecture）：[FNO](architecture/fno-fourier-neural-operator/README.md)、[DeepONet](architecture/deeponet-branch-trunk-architecture/README.md)、[PINO](architecture/pino-physics-informed-neural-operator/README.md)、[F-FNO](architecture/ffno-factorized-fourier-layer/README.md)、[GNOT](architecture/gnot-general-neural-operator-transformer/README.md)、[CNO](architecture/cno-convolutional-neural-operator/README.md)、[GINO](architecture/gino-geometry-informed-neural-operator/README.md)、[Transolver](architecture/transolver-physics-attention-layer/README.md)、[Transolver++](architecture/transolver-pp-eidetic-physics-attention/README.md)。DeepONet、F-FNO、GNOT、GINO、Transolver、Transolver++ 提供作者独立 PDF 与 SVG 转换件；FNO、PINO、CNO 保留作者原始 PNG 作为构图参考。
 
 AI4PDE 综述图：[Fig.1：领域定位、方法与应用全景](teaser/survey-ai-pde-scope-map/README.md) · [Fig.2：物理／数据条件下的方法对照](teaser/survey-ai-pde-physics-data-paradigms/README.md)。两项均保留作者原始 PDF 和 SVG 转换件。
 
@@ -84,4 +86,4 @@ AI4PDE 综述图：[Fig.1：领域定位、方法与应用全景](teaser/survey-
     python scripts/build_catalog.py
     python scripts/validate_library.py
 
-[可编辑综述图收录记录](sources/survey-editable-2026-10-28.json) · [方法面板与优化图收录记录](sources/physics-overviews-3-2026-10-28.json) · [后续物理学习图收录记录](sources/physics-overviews-2-2026-10-27.json) · [物理与知识融合图收录记录](sources/physics-overviews-2026-10-27.json) · [AI4PDE 图收录记录](sources/ai-pde-review-2026-10-27.json) · [多子图综述收录记录](sources/survey-panels-2026-10-27.json) · [综述原图收录记录](sources/survey-figures-2026-10-27.json) · [领域全景扩充记录](sources/survey-rich-2026-10-27.json) · [论文原图收录记录](sources/top-conference-2026-10-27.json) · [元素下载记录](sources/expansion-2026-10-25.json) · [原始收录纠正记录](docs/curation-correction.md)
+[神经算子架构图收录记录](sources/neural-operator-architectures-2026-12-03.json) · [可编辑综述图收录记录](sources/survey-editable-2026-10-28.json) · [方法面板与优化图收录记录](sources/physics-overviews-3-2026-10-28.json) · [后续物理学习图收录记录](sources/physics-overviews-2-2026-10-27.json) · [物理与知识融合图收录记录](sources/physics-overviews-2026-10-27.json) · [AI4PDE 图收录记录](sources/ai-pde-review-2026-10-27.json) · [多子图综述收录记录](sources/survey-panels-2026-10-27.json) · [综述原图收录记录](sources/survey-figures-2026-10-27.json) · [领域全景扩充记录](sources/survey-rich-2026-10-27.json) · [论文原图收录记录](sources/top-conference-2026-10-27.json) · [元素下载记录](sources/expansion-2026-10-25.json) · [原始收录纠正记录](docs/curation-correction.md)

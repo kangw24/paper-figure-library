@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "fno-fourier-neural-operator",
+  "title": "FNO · 傅里叶神经算子整体架构与频域层展开",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "neural-operator",
+    "pde",
+    "fourier",
+    "spectral",
+    "architecture",
+    "png",
+    "raster-reference"
+  ],
+  "formats": [
+    "png"
+  ],
+  "primary_file": "original.png",
+  "preview": "preview.png",
+  "summary": "上下两面板展开傅里叶神经算子：上行展示升维 P、多层傅里叶算子堆叠与投影 Q 的主干链路，下行局部放大单层内 FFT→低频线性变换 R→IFFT 与局部线性旁路 W 的并行残差结构。",
+  "publication": {
+    "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+    "venue": "ICLR",
+    "year": 2021,
+    "presentation": "poster",
+    "article_type": "research",
+    "evidence_url": "https://openreview.net/forum?id=c8P9NQVtmnO",
+    "source_version": "2010.08895v3",
+    "checked_date": "2026-12-03",
+    "source_version_note": "The figure is from the fixed arXiv source version; venue and year describe the verified conference publication."
+  },
+  "curation": {
+    "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+    "panel_layout": {
+      "summary": "上下两区主干加局部放大：上方横向流水线呈现整体算子映射，下方大圆角框展开单个 Fourier Layer 的双支路计算图。",
+      "panel_groups": 2,
+      "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+    },
+    "why_selected": "神经算子领域最具代表性的经典构图：以“上方全局主干 + 下方单层放大”的经典双层结构，清晰表达函数空间升维、频域积分核与空间域局部旁路的协同。",
+    "what_to_borrow": [
+      "用上下双层“全局流水线 + 单层放大框”同时交代整体深度与核心算子内部机制。",
+      "用波形曲线与频谱截断示意图直观区分频域支路（FFT-R-IFFT）与空间旁路（W）。"
+    ],
+    "reference_neighbors": [
+      "survey-ai-pde-scope-map",
+      "survey-ai-pde-physics-data-paradigms"
+    ],
+    "version_notes": "",
+    "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+  },
+  "source": {
+    "project": "https://github.com/neuraloperator/neuraloperator",
+    "authors": [
+      "Li, Zongyi",
+      "Kovachki, Nikola",
+      "Azizzadenesheli, Kamyar",
+      "Liu, Burigede",
+      "Bhattacharya, Kaushik",
+      "Stuart, Andrew",
+      "Anandkumar, Anima"
+    ],
+    "urls": [
+      "https://github.com/neuraloperator/neuraloperator",
+      "https://arxiv.org/abs/2010.08895v3",
+      "https://arxiv.org/pdf/2010.08895v3",
+      "https://arxiv.org/src/2010.08895v3",
+      "https://openreview.net/forum?id=c8P9NQVtmnO"
+    ],
+    "arxiv_id": "2010.08895v3",
+    "full_pdf_url": "https://arxiv.org/pdf/2010.08895v3",
+    "full_pdf_sha256": "6cd2645d4a50d1a61a261529b33747c674d78851bdbe6993b0961f81a17dc6f2",
+    "full_pdf_bytes": 2436198,
+    "page_number": 4,
+    "figure_number": 2,
+    "original_sha256": "a0bf6f56fe2c36c426fd37c40bc7602279e09d436331e645025b6038885f08b5",
+    "original_bytes": 205295,
+    "native_origin": "author-tex-source-archive",
+    "archive_url": "https://arxiv.org/src/2010.08895v3",
+    "archive_sha256": "b75cb5cdee96cdc1f64d24c0f4ed9d057f08c64277eb0c56732d310c2e79a281",
+    "archive_bytes": 2884835,
+    "archive_member": "figs/fourier_full_arch5.png",
+    "inclusion_member": "iclr2021_revision.tex",
+    "retrieved_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "作者保留权利 / 私有参考",
+    "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "raster-reference",
+    "native_format": "author PNG",
+    "vector_shapes": false,
+    "editable_text": false,
+    "notes": [
+      "作者 TeX 归档仅提供位图 PNG 原件，不提供矢量版式；本条明确标为整图位图构图参考，未转换为 SVG 或重绘。"
+    ]
+  },
+  "changes": [
+    "按原字节复制作者固定版本 TeX 归档中的原始 PNG。",
+    "保留整图位图属性作为构图与模块组织参考，未伪造 SVG 或重绘。",
+    "按用途分类并与现有可复用元素互链。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-03",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 785,
+      "sha256": "4d52b27f34b50ecd8d053a0c26cb8e80fb2b09eca5efa36800df213b9646c216"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 832,
+      "sha256": "39a7ee7a3acb3497368e3cf1b1b0ad6b66a3fe885a7550a5204454b1a30f834a"
+    },
+    {
+      "path": "original.png",
+      "bytes": 205295,
+      "sha256": "a0bf6f56fe2c36c426fd37c40bc7602279e09d436331e645025b6038885f08b5"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 205295,
+      "sha256": "a0bf6f56fe2c36c426fd37c40bc7602279e09d436331e645025b6038885f08b5"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Paper: Transolver: A Fast Transformer Solver for PDEs on General Geometries
+Authors: Wu, Haixu, Luo, Huakun, Wang, Haowen, Wang, Jianmin, Long, Mingsheng
+Source version: 2402.02366v2
+Archive: https://arxiv.org/src/2402.02366v2
+Member: pic/slice_attention_new_compress.pdf
+Original SHA256: 8ed4764a437f76b836ef25cc9a05a06d302f1870e5995029bd1480ce0978e2a0
+Declared article license: https://creativecommons.org/licenses/by/4.0/
+所收录 arXiv 版本声明 CC BY 4.0 许可；复用或改编时须保留原作者署名、来源链接并注明修改。
+Author originals retain their exact source bytes. No redrawing or generated replacement art.

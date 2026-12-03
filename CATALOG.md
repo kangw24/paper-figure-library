@@ -7,7 +7,7 @@
 | 类别 | 数量 | 入口 |
 |---|---:|---|
 | Teaser 范例 | 77 | [浏览](teaser/README.md) |
-| Architecture 范例 | 70 | [浏览](architecture/README.md) |
+| Architecture 范例 | 79 | [浏览](architecture/README.md) |
 | 多面板大图 | 58 | [浏览](multipanel/README.md) |
 | Element 最小可复用元素 | 392 | [按内容与来源浏览](element/README.md) |
 
@@ -914,6 +914,17 @@ CLIP 的训练与零样本使用流程，按方法流程归入 architecture。
 来源类型：论文范例。许可：arXiv non-exclusive distribution license。
 [原文件](architecture/clip/source.svg) · [来源记录](architecture/clip/metadata.json)
 
+### [CNO · 带限函数空间改进 U-Net 卷积神经算子架构](architecture/cno-convolutional-neural-operator/README.md)
+
+左中右三区布局：左侧以竖向刻度标识空间分辨率尺度，中间展示带升维 P、投影 Q、多尺度跳跃连接与不变残差块的改进 U-Net 主干，右侧图例统一定义 D/U/I/R/Σ 等带限连续算子原语。
+
+NeurIPS 2023 · 会议论文，未核实 Oral · 整图位图，仅构图参考
+
+[<img src="architecture/cno-convolutional-neural-operator/preview.png" width="760" alt="CNO · 带限函数空间改进 U-Net 卷积神经算子架构">](architecture/cno-convolutional-neural-operator/original.png)
+
+来源类型：论文范例。许可：作者保留权利 / 私有参考。
+[原文件](architecture/cno-convolutional-neural-operator/original.png) · [来源记录](architecture/cno-convolutional-neural-operator/metadata.json)
+
 ### [CRAG · 评估分流、知识纠正与三路生成](architecture/crag-evaluate-correct-generate/README.md)
 
 检索质量分成正确、模糊和错误三路，分别触发知识精炼、网页搜索或两者结合；底部对照三类证据组合如何进入生成器。
@@ -1080,6 +1091,17 @@ D2L 教材作者提供的原始矢量图，适合借鉴结构与模块表达；�
 来源类型：教材或教程范例。许可：CC-BY-SA-4.0。
 [原文件](architecture/d2l-vit/source.svg) · [来源记录](architecture/d2l-vit/metadata.json)
 
+### [DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构](architecture/deeponet-branch-trunk-architecture/README.md)
+
+A–D 四面板纯矢量图：上方以输入/输出函数与采样传感器说明算子学习设定，下方左右并置对比 Stacked 与 Unstacked DeepONet 的 Branch Net / Trunk Net 内积融合结构。
+
+Nature Machine Intelligence 2021 · 期刊论文 · 矢量结构
+
+[<img src="architecture/deeponet-branch-trunk-architecture/preview.png" width="760" alt="DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构">](architecture/deeponet-branch-trunk-architecture/original.pdf)
+
+来源类型：论文范例。许可：CC BY-NC-SA 4.0（非商业署名相同方式共享）。
+[原文件](architecture/deeponet-branch-trunk-architecture/original.pdf) · [来源记录](architecture/deeponet-branch-trunk-architecture/metadata.json)
+
 ### [DiT · 整体主干与三种条件注入模块](architecture/dit-architecture/README.md)
 
 左侧给完整主干，右侧展开 block 变体；推荐模块使用更高视觉对比，完整展示论文的结构选择。
@@ -1113,6 +1135,17 @@ CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
 来源类型：论文范例。许可：CC BY 4.0（所收录论文版本）。
 [原文件](architecture/eagle-visual-language-attribution/original.pdf) · [来源记录](architecture/eagle-visual-language-attribution/metadata.json)
 
+### [F-FNO · 可分离轴向傅里叶算子层与变形映射架构](architecture/ffno-factorized-fourier-layer/README.md)
+
+顶行展示不规则网格变形映射 φ_a^-1、升维 P、L 层算子堆叠、投影 Q 与逆变形 φ_a；下方放大第 ℓ 层，将 x/y 轴独立 FFT→模态线性映射 R→IFFT 汇合后接空间域 Feedforward 与残差连接，并附符号图例框。
+
+ICLR 2023 · Poster · 矢量 + 原有位图
+
+[<img src="architecture/ffno-factorized-fourier-layer/preview.png" width="760" alt="F-FNO · 可分离轴向傅里叶算子层与变形映射架构">](architecture/ffno-factorized-fourier-layer/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0（保留署名）。
+[原文件](architecture/ffno-factorized-fourier-layer/original.pdf) · [来源记录](architecture/ffno-factorized-fourier-layer/metadata.json)
+
 ### [FlashTrace · 片段归因与多跳递归追踪](architecture/flashtrace-span-recursive-attribution/README.md)
 
 三栏并置归因计算、逐跳回溯的购物示例和逐行解说。每一跳复用同一段文本，用颜色区分目标与高分词元，末尾汇总输入词元的归因分数。
@@ -1123,6 +1156,17 @@ ICML 2026 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：CC BY-NC-ND 4.0（所收录论文版本）。
 [原文件](architecture/flashtrace-span-recursive-attribution/original.pdf) · [来源记录](architecture/flashtrace-span-recursive-attribution/metadata.json)
+
+### [FNO · 傅里叶神经算子整体架构与频域层展开](architecture/fno-fourier-neural-operator/README.md)
+
+上下两面板展开傅里叶神经算子：上行展示升维 P、多层傅里叶算子堆叠与投影 Q 的主干链路，下行局部放大单层内 FFT→低频线性变换 R→IFFT 与局部线性旁路 W 的并行残差结构。
+
+ICLR 2021 · Poster · 整图位图，仅构图参考
+
+[<img src="architecture/fno-fourier-neural-operator/preview.png" width="760" alt="FNO · 傅里叶神经算子整体架构与频域层展开">](architecture/fno-fourier-neural-operator/original.png)
+
+来源类型：论文范例。许可：作者保留权利 / 私有参考。
+[原文件](architecture/fno-fourier-neural-operator/original.png) · [来源记录](architecture/fno-fourier-neural-operator/metadata.json)
 
 ### [G-Retriever · 图问答的索引、子图与生成](architecture/g-retriever-graph-question-walkthrough/README.md)
 
@@ -1156,6 +1200,28 @@ ICML 2024 · Oral · 整图位图，仅构图参考
 
 来源类型：论文范例。许可：作者保留权利 / 参考收录。
 [原文件](architecture/genie-architecture/source.png) · [来源记录](architecture/genie-architecture/metadata.json)
+
+### [GINO · 不规则三维几何与规则潜网格混合算子架构](architecture/gino-geometry-informed-neural-operator/README.md)
+
+上下双轨道对应呈现：上行以简洁方框链给出 Input Samples → GNO → FNO → GNO → Prediction 的抽象算子流，下行用真实三维汽车网格、球邻域点云编码、规则三维潜网格与表面压力场预测逐一具象化。
+
+NeurIPS 2023 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/gino-geometry-informed-neural-operator/preview.png" width="760" alt="GINO · 不规则三维几何与规则潜网格混合算子架构">](architecture/gino-geometry-informed-neural-operator/original.pdf)
+
+来源类型：论文范例。许可：作者保留权利 / 私有参考。
+[原文件](architecture/gino-geometry-informed-neural-operator/original.pdf) · [来源记录](architecture/gino-geometry-informed-neural-operator/metadata.json)
+
+### [GNOT · 异构多输入归一化注意力与几何门控算子架构](architecture/gnot-general-neural-operator-transformer/README.md)
+
+以查询点云为主通道、下方独立编码框汇入向量/几何形状/函数/图边等异构多模态条件（K_i, V_i），在 ×N 注意力块中依次经异构归一化交叉注意力、几何门控多专家 FFN 与归一化自注意力输出目标场特征。
+
+ICML 2023 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/gnot-general-neural-operator-transformer/preview.png" width="760" alt="GNOT · 异构多输入归一化注意力与几何门控算子架构">](architecture/gnot-general-neural-operator-transformer/original.pdf)
+
+来源类型：论文范例。许可：作者保留权利 / 私有参考。
+[原文件](architecture/gnot-general-neural-operator-transformer/original.pdf) · [来源记录](architecture/gnot-general-neural-operator-transformer/metadata.json)
 
 ### [GrAInS · 归因、PCA 与推理时引导](architecture/grains-attribution-steering-pipeline/README.md)
 
@@ -1360,6 +1426,17 @@ ECCV 2024 · Oral · 矢量 + 原有位图
 来源类型：论文范例。许可：CC-BY-4.0。
 [原文件](architecture/mvsplat-architecture/source.svg) · [来源记录](architecture/mvsplat-architecture/metadata.json)
 
+### [PINO · 数据损失与偏微分方程残差联合训练架构](architecture/pino-physics-informed-neural-operator/README.md)
+
+以横向主干串联升维算子 P、多层线性积分算子、查询点注入与投影算子 Q，并在右侧以双路损失同时引出数据拟合损失与基于链式法则导数（Dv_L→DQ→Du）的 PDE 方程损失。
+
+ACM/IMS Journal of Data Science 2024 · 期刊论文 · 整图位图，仅构图参考
+
+[<img src="architecture/pino-physics-informed-neural-operator/preview.png" width="760" alt="PINO · 数据损失与偏微分方程残差联合训练架构">](architecture/pino-physics-informed-neural-operator/original.png)
+
+来源类型：论文范例。许可：作者保留权利 / 私有参考。
+[原文件](architecture/pino-physics-informed-neural-operator/original.png) · [来源记录](architecture/pino-physics-informed-neural-operator/metadata.json)
+
 ### [pixelSplat · 概率深度采样与像素对齐高斯](architecture/pixelsplat-probabilistic-architecture/README.md)
 
 用相机、射线、离散概率柱状图和连续高斯对应表达同一预测过程，抽象参数与几何对象能在图中逐一对上。
@@ -1507,6 +1584,28 @@ arXiv 2026 · 预印本 · 矢量 + 原有位图
 
 来源类型：论文范例。许可：CC BY 4.0（所收录论文版本）。
 [原文件](architecture/tokengeist-refund-provenance-trace/original.pdf) · [来源记录](architecture/tokengeist-refund-provenance-trace/metadata.json)
+
+### [Transolver · 物理感知切片注意力算子层架构](architecture/transolver-physics-attention-layer/README.md)
+
+左右两栏呈现 Physics-Attention：左栏以标准 Transformer 块引出多头内部 Slice→Attention for Tokens→Deslice 逻辑结构；右栏用等轴测立体图展开 N×C 网格点经软切片权重聚合为 M 个物理感知 Token、计算线性复杂度注意力后再广播还原的全过程。
+
+ICML 2024 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/transolver-physics-attention-layer/preview.png" width="760" alt="Transolver · 物理感知切片注意力算子层架构">](architecture/transolver-physics-attention-layer/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0（保留署名）。
+[原文件](architecture/transolver-physics-attention-layer/original.pdf) · [来源记录](architecture/transolver-physics-attention-layer/metadata.json)
+
+### [Transolver++ · 本征物理态自适应切片与三维流场可视化](architecture/transolver-pp-eidetic-physics-attention/README.md)
+
+三面板联合展示架构改进与物理机理验证：(a) 以红框高亮 Eidetic Slice 内部的 Ada-Temp 与 Rep-Slice 增量改动，(b) 在三维整车上对比 Transolver 与 Transolver++ 切片权重分布，(c) 结合局部曲线插图对比慢变区与快变区的物理量变化率。
+
+ICML 2025 · Poster · 矢量 + 原有位图
+
+[<img src="architecture/transolver-pp-eidetic-physics-attention/preview.png" width="760" alt="Transolver++ · 本征物理态自适应切片与三维流场可视化">](architecture/transolver-pp-eidetic-physics-attention/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0（保留署名）。
+[原文件](architecture/transolver-pp-eidetic-physics-attention/original.pdf) · [来源记录](architecture/transolver-pp-eidetic-physics-attention/metadata.json)
 
 ### [Tree of Thoughts · 24 点的分支生成与评估](architecture/tree-of-thoughts-game24-search/README.md)
 

@@ -6,8 +6,8 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 整体方法与训练流程 | 39 | [浏览](#framework) |
-| 网络主干与模块展开 | 15 | [浏览](#network) |
+| 整体方法与训练流程 | 40 | [浏览](#framework) |
+| 网络主干与模块展开 | 23 | [浏览](#network) |
 | 基础结构与教材范例 | 16 | [浏览](#tutorial) |
 
 <a id="framework"></a>
@@ -446,6 +446,20 @@ National Science Review 2024 · 期刊论文 · 综述
 
 [说明与源文件](survey-mllm-connector-framework/README.md) · [同论文：多模态大模型发展 · 分段曲线时间线](../teaser/survey-mllm-timeline/README.md) · [关联元素](survey-mllm-connector-framework/README.md#关联范例与元素)
 
+### [PINO · 数据损失与偏微分方程残差联合训练架构](pino-physics-informed-neural-operator/README.md)
+
+以横向主干串联升维算子 P、多层线性积分算子、查询点注入与投影算子 Q，并在右侧以双路损失同时引出数据拟合损失与基于链式法则导数（Dv_L→DQ→Du）的 PDE 方程损失。
+
+ACM/IMS Journal of Data Science 2024 · 期刊论文
+
+**子图组织：** 单区横向流程加右侧双路监督闭环：左侧前向算子主干输出函数 u，右侧并行展开数据损失与显式微分链式求导的方程损失。 原论文 Figure 2。
+
+**整图位图，仅构图参考。**
+
+[![预览](pino-physics-informed-neural-operator/preview.png)](pino-physics-informed-neural-operator/README.md)
+
+[说明与源文件](pino-physics-informed-neural-operator/README.md) · [关联元素](pino-physics-informed-neural-operator/README.md#关联范例与元素)
+
 
 <a id="network"></a>
 
@@ -602,6 +616,106 @@ Nature Machine Intelligence 2026 · 期刊论文
 [![预览](metaai-spatial-frequency-transformer/preview.png)](metaai-spatial-frequency-transformer/README.md)
 
 [说明与源文件](metaai-spatial-frequency-transformer/README.md) · [同论文：MetaAI · 从目标电磁响应到可实现的超表面](../teaser/metaai-current-diffusion-design-overview/README.md) · [关联元素](metaai-spatial-frequency-transformer/README.md#关联范例与元素)
+
+### [FNO · 傅里叶神经算子整体架构与频域层展开](fno-fourier-neural-operator/README.md)
+
+上下两面板展开傅里叶神经算子：上行展示升维 P、多层傅里叶算子堆叠与投影 Q 的主干链路，下行局部放大单层内 FFT→低频线性变换 R→IFFT 与局部线性旁路 W 的并行残差结构。
+
+ICLR 2021 · Poster
+
+**子图组织：** 上下两区主干加局部放大：上方横向流水线呈现整体算子映射，下方大圆角框展开单个 Fourier Layer 的双支路计算图。 原论文 Figure 2。
+
+**整图位图，仅构图参考。**
+
+[![预览](fno-fourier-neural-operator/preview.png)](fno-fourier-neural-operator/README.md)
+
+[说明与源文件](fno-fourier-neural-operator/README.md) · [关联元素](fno-fourier-neural-operator/README.md#关联范例与元素)
+
+### [DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构](deeponet-branch-trunk-architecture/README.md)
+
+A–D 四面板纯矢量图：上方以输入/输出函数与采样传感器说明算子学习设定，下方左右并置对比 Stacked 与 Unstacked DeepONet 的 Branch Net / Trunk Net 内积融合结构。
+
+Nature Machine Intelligence 2021 · 期刊论文
+
+**子图组织：** 2×2 四面板网格：A、B 交代函数采样与训练数据设定，C、D 并排对照两种 Branch-Trunk 网络拓扑。 原论文 Figure 1。
+
+[![预览](deeponet-branch-trunk-architecture/preview.png)](deeponet-branch-trunk-architecture/README.md)
+
+[说明与源文件](deeponet-branch-trunk-architecture/README.md) · [关联元素](deeponet-branch-trunk-architecture/README.md#关联范例与元素)
+
+### [F-FNO · 可分离轴向傅里叶算子层与变形映射架构](ffno-factorized-fourier-layer/README.md)
+
+顶行展示不规则网格变形映射 φ_a^-1、升维 P、L 层算子堆叠、投影 Q 与逆变形 φ_a；下方放大第 ℓ 层，将 x/y 轴独立 FFT→模态线性映射 R→IFFT 汇合后接空间域 Feedforward 与残差连接，并附符号图例框。
+
+ICLR 2023 · Poster
+
+**子图组织：** 上下两层结构：顶行全链路端到端数据流并标出张量维度，下方虚线引出单层可分离频域—空间域混合块，右下角配虚线符号表。 原论文 Figure 2。
+
+[![预览](ffno-factorized-fourier-layer/preview.png)](ffno-factorized-fourier-layer/README.md)
+
+[说明与源文件](ffno-factorized-fourier-layer/README.md) · [关联元素](ffno-factorized-fourier-layer/README.md#关联范例与元素)
+
+### [GNOT · 异构多输入归一化注意力与几何门控算子架构](gnot-general-neural-operator-transformer/README.md)
+
+以查询点云为主通道、下方独立编码框汇入向量/几何形状/函数/图边等异构多模态条件（K_i, V_i），在 ×N 注意力块中依次经异构归一化交叉注意力、几何门控多专家 FFN 与归一化自注意力输出目标场特征。
+
+ICML 2023 · 会议论文；未核实 Oral
+
+**子图组织：** 主干加底部异构输入面板：上行展示查询点编码与 ×N 堆叠注意力块，左下角圆角框并排编码多种物理输入条件并向上汇入 Cross-Attention。 原论文 Figure 2。
+
+[![预览](gnot-general-neural-operator-transformer/preview.png)](gnot-general-neural-operator-transformer/README.md)
+
+[说明与源文件](gnot-general-neural-operator-transformer/README.md) · [关联元素](gnot-general-neural-operator-transformer/README.md#关联范例与元素)
+
+### [CNO · 带限函数空间改进 U-Net 卷积神经算子架构](cno-convolutional-neural-operator/README.md)
+
+左中右三区布局：左侧以竖向刻度标识空间分辨率尺度，中间展示带升维 P、投影 Q、多尺度跳跃连接与不变残差块的改进 U-Net 主干，右侧图例统一定义 D/U/I/R/Σ 等带限连续算子原语。
+
+NeurIPS 2023 · 会议论文；未核实 Oral
+
+**子图组织：** 左刻度尺 + 中央多尺度 U-Net 主干 + 右侧算子原语图例栏的三栏结构，用矩形高宽直观编码分辨率与通道数。 原论文 Figure 1。
+
+**整图位图，仅构图参考。**
+
+[![预览](cno-convolutional-neural-operator/preview.png)](cno-convolutional-neural-operator/README.md)
+
+[说明与源文件](cno-convolutional-neural-operator/README.md) · [关联元素](cno-convolutional-neural-operator/README.md#关联范例与元素)
+
+### [GINO · 不规则三维几何与规则潜网格混合算子架构](gino-geometry-informed-neural-operator/README.md)
+
+上下双轨道对应呈现：上行以简洁方框链给出 Input Samples → GNO → FNO → GNO → Prediction 的抽象算子流，下行用真实三维汽车网格、球邻域点云编码、规则三维潜网格与表面压力场预测逐一具象化。
+
+NeurIPS 2023 · 会议论文；未核实 Oral
+
+**子图组织：** 上下双行对齐架构：顶行抽象模块链与底行三维物理几何可视化一一竖向对应。 原论文 Figure 1。
+
+[![预览](gino-geometry-informed-neural-operator/preview.png)](gino-geometry-informed-neural-operator/README.md)
+
+[说明与源文件](gino-geometry-informed-neural-operator/README.md) · [关联元素](gino-geometry-informed-neural-operator/README.md#关联范例与元素)
+
+### [Transolver · 物理感知切片注意力算子层架构](transolver-physics-attention-layer/README.md)
+
+左右两栏呈现 Physics-Attention：左栏以标准 Transformer 块引出多头内部 Slice→Attention for Tokens→Deslice 逻辑结构；右栏用等轴测立体图展开 N×C 网格点经软切片权重聚合为 M 个物理感知 Token、计算线性复杂度注意力后再广播还原的全过程。
+
+ICML 2024 · 会议论文；未核实 Oral
+
+**子图组织：** 左右分栏“二维模块逻辑图 + 三维张量数据流图”：左侧交代 Transformer 块内嵌关系，右侧以等轴测切片可视化物理状态聚类与还原。 原论文 Figure 3。
+
+[![预览](transolver-physics-attention-layer/preview.png)](transolver-physics-attention-layer/README.md)
+
+[说明与源文件](transolver-physics-attention-layer/README.md) · [关联元素](transolver-physics-attention-layer/README.md#关联范例与元素)
+
+### [Transolver++ · 本征物理态自适应切片与三维流场可视化](transolver-pp-eidetic-physics-attention/README.md)
+
+三面板联合展示架构改进与物理机理验证：(a) 以红框高亮 Eidetic Slice 内部的 Ada-Temp 与 Rep-Slice 增量改动，(b) 在三维整车上对比 Transolver 与 Transolver++ 切片权重分布，(c) 结合局部曲线插图对比慢变区与快变区的物理量变化率。
+
+ICML 2025 · Poster
+
+**子图组织：** 左中右三面板：(a) 层级递进展开的架构改进框图，(b) 上下对比的 3D 切片权重网格，(c) 3D 表面热力图叠加双放大曲线插图。 原论文 Figure 2。
+
+[![预览](transolver-pp-eidetic-physics-attention/preview.png)](transolver-pp-eidetic-physics-attention/README.md)
+
+[说明与源文件](transolver-pp-eidetic-physics-attention/README.md) · [关联元素](transolver-pp-eidetic-physics-attention/README.md#关联范例与元素)
 
 
 <a id="tutorial"></a>

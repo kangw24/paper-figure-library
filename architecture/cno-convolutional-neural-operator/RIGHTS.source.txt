@@ -1,0 +1,9 @@
+Paper: Convolutional Neural Operators for robust and accurate learning of PDEs
+Authors: Raonić, Bogdan, Molinaro, Roberto, De Ryck, Tim, Rohner, Tobias, Bartolucci, Francesca, Alaifari, Rima, Mishra, Siddhartha, de Bézenac, Emmanuel
+Source version: 2302.01178v3
+Archive: https://arxiv.org/src/2302.01178v3
+Member: Figures/CNOP_1_new.png
+Original SHA256: 4ffa282c7aad7625f5c42992fdd9e2a118e3afa53ba31657c01465331f3fcf63
+Declared article license: https://arxiv.org/licenses/nonexclusive-distrib/1.0/
+所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。
+Author originals retain their exact source bytes. No redrawing or generated replacement art.

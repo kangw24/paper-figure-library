@@ -1,0 +1,5 @@
+\begin{figure}[t]
+    \includegraphics[width=1\linewidth]{Figs/main_fig.pdf}
+    \caption{\textbf{The architecture of \alg}. The input geometries are irregular and change for each sample. These are discretized into point clouds and passed on to a \GNO layer, which maps from the given geometry to a latent regular grid. The output of this \GNO layer is concatenated with the \SDF features and passed into an \FNO model. The output from the \FNO model is projected back onto the domain of the input geometry for each query point using another \GNO layer. This is used to predict the target function (e.g., pressure), which is used to compute the loss that is optimized end-to-end for training.}
+    \label{fig:diagram}
+\end{figure}

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "id": "transolver-physics-attention-layer",
+  "title": "Transolver · 物理感知切片注意力算子层架构",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "neural-operator",
+    "pde",
+    "transformer",
+    "physics-attention",
+    "mesh",
+    "pdf",
+    "svg"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "左右两栏呈现 Physics-Attention：左栏以标准 Transformer 块引出多头内部 Slice→Attention for Tokens→Deslice 逻辑结构；右栏用等轴测立体图展开 N×C 网格点经软切片权重聚合为 M 个物理感知 Token、计算线性复杂度注意力后再广播还原的全过程。",
+  "publication": {
+    "title": "Transolver: A Fast Transformer Solver for PDEs on General Geometries",
+    "venue": "ICML",
+    "year": 2024,
+    "presentation": "conference-paper",
+    "article_type": "research",
+    "evidence_url": "https://proceedings.mlr.press/v235/wu24r.html",
+    "source_version": "2402.02366v2",
+    "checked_date": "2026-12-03",
+    "source_version_note": "The figure is from the fixed arXiv source version (2402.02366v2); venue and year describe the verified ICML 2024 PMLR proceedings publication."
+  },
+  "curation": {
+    "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+    "panel_layout": {
+      "summary": "左右分栏“二维模块逻辑图 + 三维张量数据流图”：左侧交代 Transformer 块内嵌关系，右侧以等轴测切片可视化物理状态聚类与还原。",
+      "panel_groups": 2,
+      "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+    },
+    "why_selected": "新一代线性复杂度神经 PDE 求解器的标杆架构图：将抽象的 Transformer 块定义与等轴测物理切片张量流完美并置，信息密度高而视觉层次分明。",
+    "what_to_borrow": [
+      "采用“左侧 2D 模块框图 + 右侧 3D 等轴测张量变换图”的双视图设计，同时满足工程复现与机理理解。",
+      "用跨顶部的弧形权重回传箭头（Slice Weights）连接 Slice 与 Deslice，清晰表达聚合与广播共享同一权重矩阵。"
+    ],
+    "reference_neighbors": [
+      "survey-ai-pde-scope-map",
+      "survey-ai-pde-physics-data-paradigms"
+    ],
+    "version_notes": "",
+    "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+  },
+  "source": {
+    "project": "https://github.com/thuml/Transolver",
+    "authors": [
+      "Wu, Haixu",
+      "Luo, Huakun",
+      "Wang, Haowen",
+      "Wang, Jianmin",
+      "Long, Mingsheng"
+    ],
+    "urls": [
+      "https://github.com/thuml/Transolver",
+      "https://arxiv.org/abs/2402.02366v2",
+      "https://arxiv.org/pdf/2402.02366v2",
+      "https://arxiv.org/src/2402.02366v2",
+      "https://proceedings.mlr.press/v235/wu24r.html"
+    ],
+    "arxiv_id": "2402.02366v2",
+    "full_pdf_url": "https://arxiv.org/pdf/2402.02366v2",
+    "full_pdf_sha256": "00110155267aa51ba7434449521006c49ccdcdeeb4ce345183e80e7fbf6066c6",
+    "full_pdf_bytes": 9964050,
+    "page_number": 4,
+    "figure_number": 3,
+    "original_sha256": "8ed4764a437f76b836ef25cc9a05a06d302f1870e5995029bd1480ce0978e2a0",
+    "original_bytes": 784555,
+    "native_origin": "author-tex-source-archive",
+    "archive_url": "https://arxiv.org/src/2402.02366v2",
+    "archive_sha256": "d2bde517a41730f15f0345f30c0bf48d07fb2b2cb2a5ba85ba43bb850aa2bc1b",
+    "archive_bytes": 7657372,
+    "archive_member": "pic/slice_attention_new_compress.pdf",
+    "inclusion_member": "example_paper.tex",
+    "retrieved_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "license": {
+    "status": "cc-by-4.0",
+    "name": "CC BY 4.0（保留署名）",
+    "note": "所收录 arXiv 版本声明 CC BY 4.0 许可；复用或改编时须保留原作者署名、来源链接并注明修改。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "native_format": "author independent PDF",
+    "vector_shapes": true,
+    "editable_text": false,
+    "editable_text_by_format": {
+      "pdf": "original vector shapes and text/outlines retained",
+      "svg": "PDF conversion via pdftocairo -svg, text outlined"
+    },
+    "embedded_raster_images": 39,
+    "svg_object_counts": {
+      "svg": 1,
+      "defs": 1,
+      "filter": 2,
+      "feColorMatrix": 2,
+      "g": 367,
+      "path": 283,
+      "clipPath": 33,
+      "image": 39,
+      "mask": 20,
+      "use": 272,
+      "linearGradient": 18,
+      "stop": 3299
+    },
+    "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+    "notes": [
+      "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 283 个 path、39 个嵌入位图对象（文字已转为轮廓）。",
+      "桌面 Illustrator 尚未逐项实测。"
+    ]
+  },
+  "changes": [
+    "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+    "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+    "按用途分类并与现有可复用元素互链；未重绘。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-03",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 651,
+      "sha256": "81532e71e184a799e8185e6ea5dee6689e3d14730fcb8a77b4f9112c75499ea8"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 489,
+      "sha256": "d3f774b1b9986ef0cfbee8cd9ec27c3d6874fc2705869c6dceb8c30b37611b73"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 784555,
+      "sha256": "8ed4764a437f76b836ef25cc9a05a06d302f1870e5995029bd1480ce0978e2a0"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 1427481,
+      "sha256": "7f48e0d1e901fae21a9e2a231cccaab7a7c8f406c902f7135cb4374119b21e1d"
+    },
+    {
+      "path": "source.svg",
+      "bytes": 1332251,
+      "sha256": "d5c3ef94ee4919bf1910bc74956542cc4d090bb3e39f3b5bf11ba76ef3c788c9"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Paper: GNOT: A General Neural Operator Transformer for Operator Learning
+Authors: Hao, Zhongkai, Wang, Zhengyi, Su, Hang, Ying, Chengyang, Dong, Yinpeng, Liu, Songming, Cheng, Ze, Song, Jian, Zhu, Jun
+Source version: 2302.14376v3
+Archive: https://arxiv.org/src/2302.14376v3
+Member: fig2.pdf
+Original SHA256: 991ccceb0f83669d3a8ce938d75e327f1ddc0aa54620a19ec386053febcb3d70
+Declared article license: https://arxiv.org/licenses/nonexclusive-distrib/1.0/
+所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。
+Author originals retain their exact source bytes. No redrawing or generated replacement art.

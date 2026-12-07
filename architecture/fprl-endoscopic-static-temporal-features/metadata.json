@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "fprl-endoscopic-static-temporal-features",
+  "title": "FPRL · 从内镜单帧的关注区域到跨帧预测",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "FPRL"
+  ],
+  "formats": [
+    "png"
+  ],
+  "primary_file": "original.png",
+  "preview": "preview.png",
+  "summary": "主图把当前帧与前后帧分成两路，外围三个色块解释自适应遮蔽、时间预测和跨视图特征补全。",
+  "publication": {
+    "title": "Focus-to-Perceive Representation Learning: A Cognition-Inspired Hierarchical Framework for Endoscopic Video Analysis",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Focus-to-Perceive_Representation_Learning_A_Cognition-Inspired_Hierarchical_Framework_for_Endoscopic_Video_CVPR_2026_paper.html",
+    "source_version": "2603.25778v1"
+  },
+  "curation": {
+    "why_selected": "主图把当前帧与前后帧分成两路，外围三个色块解释自适应遮蔽、时间预测和跨视图特征补全。",
+    "reading_order": "先在 a 找到当前帧、过去帧和未来帧，再按缩写对应到 b、c、d。相邻帧之间的时间关系与单帧内的空间关注区域使用不同的示意图。",
+    "what_to_borrow": [
+      "让总图负责交代数据关系，把每个损失项依赖的操作拆到同色子图里。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Focus-to-Perceive_Representation_Learning_A_Cognition-Inspired_Hierarchical_Framework_for_Endoscopic_Video_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Focus-to-Perceive_Representation_Learning_A_Cognition-Inspired_Hierarchical_Framework_for_Endoscopic_Video_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2603.25778v1",
+      "https://arxiv.org/src/2603.25778v1",
+      "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    ],
+    "authors": [
+      "Zhang, Yuan",
+      "Dou, Sihao",
+      "Hu, Kai",
+      "Deng, Shuhua",
+      "Cao, Chunhong",
+      "Xiao, Fen",
+      "Gao, Xieping"
+    ],
+    "page_number": 4,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Focus-to-Perceive_Representation_Learning_A_Cognition-Inspired_Hierarchical_Framework_for_Endoscopic_Video_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "868e09c07f1bd25a5f7348e3b187656e357e8ceccd0fd6ae14cf6c3c0de97951",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2603.25778v1",
+    "archive_url": "https://arxiv.org/src/2603.25778v1",
+    "archive_sha256": "01044e872a9fa541b008787f6c64fae75ee448f73215eaca1ed4442d5fe2c104",
+    "archive_members": [
+      {
+        "path": "original.png",
+        "archive_member": "FPRL.png",
+        "sha256": "8e39da7df344ecd5a6a580d7f16c8e2d617259396ef111d14053eb4b8e9dd787"
+      }
+    ],
+    "inclusion_member": "main.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "archive_member": "FPRL.png",
+    "original_sha256": "8e39da7df344ecd5a6a580d7f16c8e2d617259396ef111d14053eb4b8e9dd787"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "evidence_url": "https://arxiv.org/abs/2603.25778v1",
+    "file": "RIGHTS.source.txt",
+    "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": false,
+    "editable_text": false,
+    "level": "raster-reference",
+    "embedded_raster_images": 1,
+    "pixel_dimensions": [
+      6198,
+      3194
+    ],
+    "notes": [
+      "整图是 6198 × 3194 像素的位图，文字与图形合在同一张图片中。"
+    ]
+  },
+  "changes": [
+    "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+    "以白底等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 764,
+      "sha256": "7b8fd3ff8bfcedfb6a0c7dc17df030f344317d7346a442cd402aaaa49a5b0b6d"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 46,
+      "sha256": "949176bc0c313bacb95f32bb3163c418129b321051e213ce46a1ae6bad316537"
+    },
+    {
+      "path": "original.png",
+      "bytes": 2535957,
+      "sha256": "8e39da7df344ecd5a6a580d7f16c8e2d617259396ef111d14053eb4b8e9dd787"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 550091,
+      "sha256": "d9f616791aefbc97c2f097ac4ef1d5000a356e01a5e045db6e4782ab3d95a27f"
+    }
+  ]
+}

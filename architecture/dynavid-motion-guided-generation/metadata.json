@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "dynavid-motion-guided-generation",
+  "title": "DynaVid · 先生成运动，再用运动引导视频生成",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "DynaVid"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "左栏把运动生成器和视频生成器串联，右栏放大控制信号如何进入扩散模型。",
+  "publication": {
+    "title": "Learning to Generate Highly Dynamic Videos using Synthetic Motion Data",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.html",
+    "source_version": "2604.01666v1"
+  },
+  "curation": {
+    "why_selected": "左栏把运动生成器和视频生成器串联，右栏放大控制信号如何进入扩散模型。",
+    "reading_order": "先沿 a 看两次生成的输入输出，再看 b 中控制分支与模型各层的连接。图中注明相机控制使用附加的相机参数表示。",
+    "what_to_borrow": [
+      "当中间结果还要作为条件输入时，用小图把这个结果放在两个模块之间，再单独展开注入位置。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2604.01666v1",
+      "https://arxiv.org/src/2604.01666v1",
+      "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    ],
+    "authors": [
+      "Jin, Wonjoon",
+      "Won, Jiyun",
+      "Han, Janghyeok",
+      "Dai, Qi",
+      "Luo, Chong",
+      "Baek, Seung-Hwan",
+      "Cho, Sunghyun"
+    ],
+    "page_number": 4,
+    "figure_number": 3,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "62b96617767da1fcb426bd00f04df7ba8ddfeeea8368a6ccc7b66306f688bbdd",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2604.01666v1",
+    "archive_url": "https://arxiv.org/src/2604.01666v1",
+    "archive_sha256": "6b75a555b3b541dc0777c30321a386a84706450361d8606b3be9486dfd8df1be",
+    "archive_members": [
+      {
+        "path": "original.pdf",
+        "archive_member": "figure/Fig3_overview.pdf",
+        "sha256": "8317077789e48add9047267150bda1e4e528f3ede8806e018be5a7ed79ee026e"
+      }
+    ],
+    "inclusion_member": "sec/3_method.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "archive_member": "figure/Fig3_overview.pdf",
+    "original_sha256": "8317077789e48add9047267150bda1e4e528f3ede8806e018be5a7ed79ee026e"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "evidence_url": "https://arxiv.org/abs/2604.01666v1",
+    "file": "RIGHTS.source.txt",
+    "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 53,
+    "pdf_text_words": 42,
+    "embedded_raster_images": 15,
+    "notes": [
+      "PDF 含矢量绘图对象和 15 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+    "以白底等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 688,
+      "sha256": "f4f294b8c81272e43fdc64b5cc98eba8cfcce83112c456d8b9b00f8943ea76cc"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 65,
+      "sha256": "fd76d68cf7938eaca0e99b6a8a64b182a6f5eb2fb6390207eb64b332be99ac1a"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 815585,
+      "sha256": "8317077789e48add9047267150bda1e4e528f3ede8806e018be5a7ed79ee026e"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 195821,
+      "sha256": "a8a51659d7b3c45ac89d7540a78559647e3619dfa3be5c0c2bf14d546c45924a"
+    }
+  ]
+}

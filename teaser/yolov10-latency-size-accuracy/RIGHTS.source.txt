@@ -1,0 +1,14 @@
+YOLOv10: Real-Time End-to-End Object Detection
+Ao Wang, Hui Chen, Lihao Liu, Kai Chen, Zijia Lin, Jungong Han, Guiguang Ding
+NeurIPS 2024 — https://proceedings.neurips.cc/paper_files/paper/2024/hash/c34ddd05eb089991f06f3c5dc36836e0-Abstract-Conference.html
+Figure 1, arXiv:2405.14458v2, p. 1
+https://arxiv.org/abs/2405.14458v2
+
+作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+许可依据 https://arxiv.org/abs/2405.14458v2
+
+从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。
+按论文 PDF 中两面板的宽度与间距等比合版，另保留左右两份作者原件。
+由单图 PDF 导出自包含 SVG，文字转为轮廓。
+由单图 PDF 等比例渲染 PNG 预览。

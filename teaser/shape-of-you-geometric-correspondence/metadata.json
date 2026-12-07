@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "shape-of-you-geometric-correspondence",
+  "title": "Shape-of-You · 用两只猫解释局部匹配的歧义",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "semantic-correspondence",
+    "geometry",
+    "optimal-transport",
+    "CVPR",
+    "2026"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "上下两排重复同一对猫及其候选匹配点。上排显示局部特征相似时会选错位置，下排用物体内部的几何距离解释为何该匹配应受到惩罚。",
+  "publication": {
+    "title": "Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2603.11618v2",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Im_Shape-of-You_Fused_Gromov-Wasserstein_Optimal_Transport_for_Semantic_Correspondence_in-the-Wild_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "figure_subtype": "optimal-transport",
+    "why_selected": "上下两排重复同一对猫及其候选匹配点。上排显示局部特征相似时会选错位置，下排用物体内部的几何距离解释为何该匹配应受到惩罚。",
+    "reading_order": "先在上排找到红线标出的错误候选点。换到下排，比较两只猫各自内部的点对距离。正确对应较好地保持了这组距离，错误对应会引入较大差异。这一幅图说明融合 Gromov–Wasserstein 匹配的动机。",
+    "what_to_borrow": [
+      "讲解抽象约束时，可以只选一个有歧义的对应点。上下保持相同对象、朝向和点名，仅替换判定依据，读者就能看到新约束纠正的是哪一步。"
+    ],
+    "reviewed_from": "视频对应画面、原文图版和作者独立 PDF 的白底 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2603.11618v2",
+    "authors": [
+      "Im, Jiin",
+      "Liu, Sisung",
+      "Hong, Je Hyeong"
+    ],
+    "figure_number": 1,
+    "page_number": 1,
+    "urls": [
+      "https://arxiv.org/abs/2603.11618v2",
+      "https://arxiv.org/pdf/2603.11618v2",
+      "https://arxiv.org/src/2603.11618v2",
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Im_Shape-of-You_Fused_Gromov-Wasserstein_Optimal_Transport_for_Semantic_Correspondence_in-the-Wild_CVPR_2026_paper.html",
+      "https://github.com/SpatialAILab/shapeofyou",
+      "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2603.11618v2",
+    "full_pdf_sha256": "fe49595ea4b4facc0a9812fcade75bf10042814b2c0d7f10c4c12f5e4c7d9ae6",
+    "archive_url": "https://arxiv.org/src/2603.11618v2",
+    "archive_sha256": "6ecafe2bc5e8f2973b1db298582cc715140780934a70d66c05279e060e31648b",
+    "archive_member": "fig/figure1.pdf",
+    "original_sha256": "8f90a9df7c35891193c7f5757174dc3f26b21d9caf7a8e84e3a2cf2ab2764343",
+    "inclusion_member": "arxiv.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "arXiv 非独占传播许可，图版复用权待核",
+    "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "evidence_url": "https://arxiv.org/abs/2603.11618v2",
+    "file": "RIGHTS.source.txt",
+    "note": "该 arXiv 版本声明非独占传播许可。条目作构图参考，单图的另行复用授权待核。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 38,
+    "pdf_drawing_objects": 68,
+    "pdf_text_words": 52,
+    "notes": [
+      "作者 PDF 保留矢量路径和文字，包含 38 处嵌入位图。"
+    ]
+  },
+  "changes": [
+    "从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。",
+    "由独立 PDF 等比例渲染白底 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 562,
+      "sha256": "962cf7bcab4e6d54b580e72ec54c4702891875eff4fb53b594afbce04e753eb6"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 58,
+      "sha256": "64854209b9232691e8b7a645f222bb5b9c69adf3dac5e095d3f4d849cbcd49c3"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 857221,
+      "sha256": "8f90a9df7c35891193c7f5757174dc3f26b21d9caf7a8e84e3a2cf2ab2764343"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 1709139,
+      "sha256": "4065d832adb6bfa997ac5e7ac11b85f0dab09c3b302afa2149b54fa171282553"
+    }
+  ]
+}

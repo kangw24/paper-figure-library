@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "cno-convolutional-neural-operator",
+  "title": "CNO · 带限函数空间改进 U-Net 卷积神经算子架构",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "neural-operator",
+    "pde",
+    "cnn",
+    "unet",
+    "multi-scale",
+    "png",
+    "raster-reference"
+  ],
+  "formats": [
+    "png"
+  ],
+  "primary_file": "original.png",
+  "preview": "preview.png",
+  "summary": "左中右三区布局：左侧以竖向刻度标识空间分辨率尺度，中间展示带升维 P、投影 Q、多尺度跳跃连接与不变残差块的改进 U-Net 主干，右侧图例统一定义 D/U/I/R/Σ 等带限连续算子原语。",
+  "publication": {
+    "title": "Convolutional Neural Operators for robust and accurate learning of PDEs",
+    "venue": "NeurIPS",
+    "year": 2023,
+    "presentation": "conference-paper",
+    "article_type": "research",
+    "evidence_url": "https://arxiv.org/abs/2302.01178v3",
+    "source_version": "2302.01178v3",
+    "checked_date": "2026-12-03",
+    "source_version_note": "The figure is from the fixed arXiv source version (2302.01178v3); accepted at NeurIPS 2023."
+  },
+  "curation": {
+    "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+    "panel_layout": {
+      "summary": "左刻度尺 + 中央多尺度 U-Net 主干 + 右侧算子原语图例栏的三栏结构，用矩形高宽直观编码分辨率与通道数。",
+      "panel_groups": 3,
+      "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+    },
+    "why_selected": "将多尺度 U-Net 几何直观与带限算子原语（上/下采样滤波、连续激活）严密对应的经典示意图，颜色与形状编码规则高度一致。",
+    "what_to_borrow": [
+      "用矩形高度表示空间分辨率、宽度表示通道数，并在左侧配独立 Scales 轴，一眼读懂多尺度层级。",
+      "把重复出现的卷积/滤波/激活原语抽取到右侧统一图例栏，避免主图被重复文字塞满。"
+    ],
+    "reference_neighbors": [
+      "survey-ai-pde-scope-map",
+      "survey-ai-pde-physics-data-paradigms"
+    ],
+    "version_notes": "",
+    "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+  },
+  "source": {
+    "project": "https://github.com/camlab-ethz/ConvolutionalNeuralOperator",
+    "authors": [
+      "Raonić, Bogdan",
+      "Molinaro, Roberto",
+      "De Ryck, Tim",
+      "Rohner, Tobias",
+      "Bartolucci, Francesca",
+      "Alaifari, Rima",
+      "Mishra, Siddhartha",
+      "de Bézenac, Emmanuel"
+    ],
+    "urls": [
+      "https://github.com/camlab-ethz/ConvolutionalNeuralOperator",
+      "https://arxiv.org/abs/2302.01178v3",
+      "https://arxiv.org/pdf/2302.01178v3",
+      "https://arxiv.org/src/2302.01178v3"
+    ],
+    "arxiv_id": "2302.01178v3",
+    "full_pdf_url": "https://arxiv.org/pdf/2302.01178v3",
+    "full_pdf_sha256": "64ca60420772c11919096c77f1fdd48c6b44ffefc3df66654e614271daab1695",
+    "full_pdf_bytes": 8892906,
+    "page_number": 3,
+    "figure_number": 1,
+    "original_sha256": "4ffa282c7aad7625f5c42992fdd9e2a118e3afa53ba31657c01465331f3fcf63",
+    "original_bytes": 334355,
+    "native_origin": "author-tex-source-archive",
+    "archive_url": "https://arxiv.org/src/2302.01178v3",
+    "archive_sha256": "1dbf7dc50782643c93966def7c13533323451208fa585629ae7450573a0afd8d",
+    "archive_bytes": 15919334,
+    "archive_member": "Figures/CNOP_1_new.png",
+    "inclusion_member": "ARXIV3/02CNO.tex",
+    "retrieved_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "作者保留权利 / 私有参考",
+    "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "raster-reference",
+    "native_format": "author PNG",
+    "vector_shapes": false,
+    "editable_text": false,
+    "notes": [
+      "作者 TeX 归档仅提供位图 PNG 原件，不提供矢量版式；本条明确标为整图位图构图参考，未转换为 SVG 或重绘。"
+    ]
+  },
+  "changes": [
+    "按原字节复制作者固定版本 TeX 归档中的原始 PNG。",
+    "保留整图位图属性作为构图与模块组织参考，未伪造 SVG 或重绘。",
+    "按用途分类并与现有可复用元素互链。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-03",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 802,
+      "sha256": "abc1f729eb6f6611283cee1822fbfba179dece8accc2182e2349d6857cf4dcf2"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 484,
+      "sha256": "77bacb3a0cdf31c0aac2dde96667ac229c27015af98f7bd9767212e67e9e9058"
+    },
+    {
+      "path": "original.png",
+      "bytes": 334355,
+      "sha256": "4ffa282c7aad7625f5c42992fdd9e2a118e3afa53ba31657c01465331f3fcf63"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 334355,
+      "sha256": "4ffa282c7aad7625f5c42992fdd9e2a118e3afa53ba31657c01465331f3fcf63"
+    }
+  ]
+}

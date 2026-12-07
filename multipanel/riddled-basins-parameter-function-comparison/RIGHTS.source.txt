@@ -1,0 +1,5 @@
+Andrew Ly & Pulin Gong. Fractal basin geometry and the limits to predictability and reproducibility in deep learning. Nature Machine Intelligence, 2026-11-05. Fig. 5.
+https://doi.org/10.1038/s42256-026-01336-3
+https://www.nature.com/articles/s42256-026-01336-3#rightslink
+https://creativecommons.org/licenses/by/4.0/
+正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。

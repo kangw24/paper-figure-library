@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-03",
+  "scope": "Representative neural operator architecture figures from published PDE operator learning papers (FNO, DeepONet, PINO, F-FNO, GNOT, CNO, GINO, Transolver, Transolver++).",
+  "counts": {
+    "teaser": 0,
+    "architecture": 9
+  },
+  "format_counts": {
+    "author_independent_pdf": 6,
+    "author_png_only": 3
+  },
+  "items": [
+    {
+      "id": "fno-fourier-neural-operator",
+      "category": "architecture",
+      "path": "architecture/fno-fourier-neural-operator",
+      "title": "FNO · 傅里叶神经算子整体架构与频域层展开",
+      "publication": {
+        "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+        "venue": "ICLR",
+        "year": 2021,
+        "presentation": "poster",
+        "article_type": "research",
+        "evidence_url": "https://openreview.net/forum?id=c8P9NQVtmnO",
+        "source_version": "2010.08895v3",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version; venue and year describe the verified conference publication."
+      },
+      "source": {
+        "project": "https://github.com/neuraloperator/neuraloperator",
+        "authors": [
+          "Li, Zongyi",
+          "Kovachki, Nikola",
+          "Azizzadenesheli, Kamyar",
+          "Liu, Burigede",
+          "Bhattacharya, Kaushik",
+          "Stuart, Andrew",
+          "Anandkumar, Anima"
+        ],
+        "urls": [
+          "https://github.com/neuraloperator/neuraloperator",
+          "https://arxiv.org/abs/2010.08895v3",
+          "https://arxiv.org/pdf/2010.08895v3",
+          "https://arxiv.org/src/2010.08895v3",
+          "https://openreview.net/forum?id=c8P9NQVtmnO"
+        ],
+        "arxiv_id": "2010.08895v3",
+        "full_pdf_url": "https://arxiv.org/pdf/2010.08895v3",
+        "full_pdf_sha256": "6cd2645d4a50d1a61a261529b33747c674d78851bdbe6993b0961f81a17dc6f2",
+        "full_pdf_bytes": 2436198,
+        "page_number": 4,
+        "figure_number": 2,
+        "original_sha256": "a0bf6f56fe2c36c426fd37c40bc7602279e09d436331e645025b6038885f08b5",
+        "original_bytes": 205295,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2010.08895v3",
+        "archive_sha256": "b75cb5cdee96cdc1f64d24c0f4ed9d057f08c64277eb0c56732d310c2e79a281",
+        "archive_bytes": 2884835,
+        "archive_member": "figs/fourier_full_arch5.png",
+        "inclusion_member": "iclr2021_revision.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "editability": "raster-reference"
+    },
+    {
+      "id": "deeponet-branch-trunk-architecture",
+      "category": "architecture",
+      "path": "architecture/deeponet-branch-trunk-architecture",
+      "title": "DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构",
+      "publication": {
+        "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+        "venue": "Nature Machine Intelligence",
+        "year": 2021,
+        "presentation": "journal-article",
+        "article_type": "research",
+        "evidence_url": "https://doi.org/10.1038/s42256-021-00302-5",
+        "source_version": "1910.03193v3",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (1910.03193v3); venue and year describe the published Nature Machine Intelligence article."
+      },
+      "source": {
+        "project": "https://github.com/lululxvi/deeponet",
+        "authors": [
+          "Lu, Lu",
+          "Jin, Pengzhan",
+          "Karniadakis, George Em"
+        ],
+        "urls": [
+          "https://github.com/lululxvi/deeponet",
+          "https://arxiv.org/abs/1910.03193v3",
+          "https://arxiv.org/pdf/1910.03193v3",
+          "https://arxiv.org/src/1910.03193v3",
+          "https://doi.org/10.1038/s42256-021-00302-5"
+        ],
+        "arxiv_id": "1910.03193v3",
+        "full_pdf_url": "https://arxiv.org/pdf/1910.03193v3",
+        "full_pdf_sha256": "4b0bea3d69cbcb044b4e6b754de87ad3dc6efe7e5f2606cb090bca0e00bbad4a",
+        "full_pdf_bytes": 757987,
+        "page_number": 2,
+        "figure_number": 1,
+        "original_sha256": "645a4f457e653e7a4a909e4cc71e9301d9ad54eb71a2b2e12df0f122533d81df",
+        "original_bytes": 84395,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/1910.03193v3",
+        "archive_sha256": "8da1a86f17e575f9f011d9f05af3dba99fb95142137b330f416f4c49f7aa7300",
+        "archive_bytes": 342657,
+        "archive_member": "figs/deeponet.pdf",
+        "inclusion_member": "main.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "editability": "vector"
+    },
+    {
+      "id": "pino-physics-informed-neural-operator",
+      "category": "architecture",
+      "path": "architecture/pino-physics-informed-neural-operator",
+      "title": "PINO · 数据损失与偏微分方程残差联合训练架构",
+      "publication": {
+        "title": "Physics-Informed Neural Operator for Learning Partial Differential Equations",
+        "venue": "ACM/IMS Journal of Data Science",
+        "year": 2024,
+        "presentation": "journal-article",
+        "article_type": "research",
+        "evidence_url": "https://doi.org/10.1145/3648506",
+        "source_version": "2111.03794v4",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2111.03794v4); venue and year describe the published ACM/IMS Journal of Data Science article."
+      },
+      "source": {
+        "project": "https://github.com/neuraloperator/physics_informed",
+        "authors": [
+          "Li, Zongyi",
+          "Zheng, Hongkai",
+          "Kovachki, Nikola",
+          "Jin, David",
+          "Chen, Haoxuan",
+          "Liu, Burigede",
+          "Azizzadenesheli, Kamyar",
+          "Anandkumar, Anima"
+        ],
+        "urls": [
+          "https://github.com/neuraloperator/physics_informed",
+          "https://arxiv.org/abs/2111.03794v4",
+          "https://arxiv.org/pdf/2111.03794v4",
+          "https://arxiv.org/src/2111.03794v4",
+          "https://doi.org/10.1145/3648506"
+        ],
+        "arxiv_id": "2111.03794v4",
+        "full_pdf_url": "https://arxiv.org/pdf/2111.03794v4",
+        "full_pdf_sha256": "bc7fbaddfc6f87d5afeb8af7fe757d2224b30ff0d7e9e8f5be38495f46b9985d",
+        "full_pdf_bytes": 8382546,
+        "page_number": 3,
+        "figure_number": 2,
+        "original_sha256": "ab9379bd64fadcb44dadf1c863fd2232296b0d6415fcaca6b59b7920a0fbf9af",
+        "original_bytes": 1409979,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2111.03794v4",
+        "archive_sha256": "00f5bcf09b1084ea52d86a2279de9312629cd6565554adeb66278ac246bb6d59",
+        "archive_bytes": 34727882,
+        "archive_member": "fig/pino-arch7.png",
+        "inclusion_member": "sections/1-introduction.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "editability": "raster-reference"
+    },
+    {
+      "id": "ffno-factorized-fourier-layer",
+      "category": "architecture",
+      "path": "architecture/ffno-factorized-fourier-layer",
+      "title": "F-FNO · 可分离轴向傅里叶算子层与变形映射架构",
+      "publication": {
+        "title": "Factorized Fourier Neural Operators",
+        "venue": "ICLR",
+        "year": 2023,
+        "presentation": "poster",
+        "article_type": "research",
+        "evidence_url": "https://openreview.net/forum?id=tmIiMPl4IPa",
+        "source_version": "2111.13802v4",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2111.13802v4); venue and year describe the verified ICLR 2023 publication."
+      },
+      "source": {
+        "project": "https://github.com/alasdairtran/fourierflow",
+        "authors": [
+          "Tran, Alasdair",
+          "Mathews, Alexander",
+          "Xie, Lexing",
+          "Ong, Cheng Soon"
+        ],
+        "urls": [
+          "https://github.com/alasdairtran/fourierflow",
+          "https://arxiv.org/abs/2111.13802v4",
+          "https://arxiv.org/pdf/2111.13802v4",
+          "https://arxiv.org/src/2111.13802v4",
+          "https://openreview.net/forum?id=tmIiMPl4IPa"
+        ],
+        "arxiv_id": "2111.13802v4",
+        "full_pdf_url": "https://arxiv.org/pdf/2111.13802v4",
+        "full_pdf_sha256": "3c2b0d0ea005c031417e32d1659cfc0ad71898927b71a8218572d99169b3aee8",
+        "full_pdf_bytes": 6002699,
+        "page_number": 4,
+        "figure_number": 2,
+        "original_sha256": "98848133cdd1a7455eab2713e17065b0b57a11fe17b26ec760e74d8798bd5298",
+        "original_bytes": 1212768,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2111.13802v4",
+        "archive_sha256": "83fde17c93d20cd8f3d7ea58981ad42c8db48470d4194a88f42b539388080747",
+        "archive_bytes": 3868512,
+        "archive_member": "figures/diagram.pdf",
+        "inclusion_member": "sections/4_model.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "editability": "vector-and-raster"
+    },
+    {
+      "id": "gnot-general-neural-operator-transformer",
+      "category": "architecture",
+      "path": "architecture/gnot-general-neural-operator-transformer",
+      "title": "GNOT · 异构多输入归一化注意力与几何门控算子架构",
+      "publication": {
+        "title": "GNOT: A General Neural Operator Transformer for Operator Learning",
+        "venue": "ICML",
+        "year": 2023,
+        "presentation": "conference-paper",
+        "article_type": "research",
+        "evidence_url": "https://proceedings.mlr.press/v202/hao23c.html",
+        "source_version": "2302.14376v3",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2302.14376v3); venue and year describe the verified ICML 2023 PMLR proceedings publication."
+      },
+      "source": {
+        "project": "https://github.com/thu-ml/GNOT",
+        "authors": [
+          "Hao, Zhongkai",
+          "Wang, Zhengyi",
+          "Su, Hang",
+          "Ying, Chengyang",
+          "Dong, Yinpeng",
+          "Liu, Songming",
+          "Cheng, Ze",
+          "Song, Jian",
+          "Zhu, Jun"
+        ],
+        "urls": [
+          "https://github.com/thu-ml/GNOT",
+          "https://arxiv.org/abs/2302.14376v3",
+          "https://arxiv.org/pdf/2302.14376v3",
+          "https://arxiv.org/src/2302.14376v3",
+          "https://proceedings.mlr.press/v202/hao23c.html"
+        ],
+        "arxiv_id": "2302.14376v3",
+        "full_pdf_url": "https://arxiv.org/pdf/2302.14376v3",
+        "full_pdf_sha256": "6785f2ba128068de378fcd0eb263d1d051f40bd5effa41fae7cb132d689ebc81",
+        "full_pdf_bytes": 4343701,
+        "page_number": 4,
+        "figure_number": 2,
+        "original_sha256": "991ccceb0f83669d3a8ce938d75e327f1ddc0aa54620a19ec386053febcb3d70",
+        "original_bytes": 571355,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2302.14376v3",
+        "archive_sha256": "6d61aa4950ebba3420ad03ae29ec005414719263e6ec02594dfe5af8413fb818",
+        "archive_bytes": 3967975,
+        "archive_member": "fig2.pdf",
+        "inclusion_member": "main.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "editability": "vector-and-raster"
+    },
+    {
+      "id": "cno-convolutional-neural-operator",
+      "category": "architecture",
+      "path": "architecture/cno-convolutional-neural-operator",
+      "title": "CNO · 带限函数空间改进 U-Net 卷积神经算子架构",
+      "publication": {
+        "title": "Convolutional Neural Operators for robust and accurate learning of PDEs",
+        "venue": "NeurIPS",
+        "year": 2023,
+        "presentation": "conference-paper",
+        "article_type": "research",
+        "evidence_url": "https://arxiv.org/abs/2302.01178v3",
+        "source_version": "2302.01178v3",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2302.01178v3); accepted at NeurIPS 2023."
+      },
+      "source": {
+        "project": "https://github.com/camlab-ethz/ConvolutionalNeuralOperator",
+        "authors": [
+          "Raonić, Bogdan",
+          "Molinaro, Roberto",
+          "De Ryck, Tim",
+          "Rohner, Tobias",
+          "Bartolucci, Francesca",
+          "Alaifari, Rima",
+          "Mishra, Siddhartha",
+          "de Bézenac, Emmanuel"
+        ],
+        "urls": [
+          "https://github.com/camlab-ethz/ConvolutionalNeuralOperator",
+          "https://arxiv.org/abs/2302.01178v3",
+          "https://arxiv.org/pdf/2302.01178v3",
+          "https://arxiv.org/src/2302.01178v3"
+        ],
+        "arxiv_id": "2302.01178v3",
+        "full_pdf_url": "https://arxiv.org/pdf/2302.01178v3",
+        "full_pdf_sha256": "64ca60420772c11919096c77f1fdd48c6b44ffefc3df66654e614271daab1695",
+        "full_pdf_bytes": 8892906,
+        "page_number": 3,
+        "figure_number": 1,
+        "original_sha256": "4ffa282c7aad7625f5c42992fdd9e2a118e3afa53ba31657c01465331f3fcf63",
+        "original_bytes": 334355,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2302.01178v3",
+        "archive_sha256": "1dbf7dc50782643c93966def7c13533323451208fa585629ae7450573a0afd8d",
+        "archive_bytes": 15919334,
+        "archive_member": "Figures/CNOP_1_new.png",
+        "inclusion_member": "ARXIV3/02CNO.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "editability": "raster-reference"
+    },
+    {
+      "id": "gino-geometry-informed-neural-operator",
+      "category": "architecture",
+      "path": "architecture/gino-geometry-informed-neural-operator",
+      "title": "GINO · 不规则三维几何与规则潜网格混合算子架构",
+      "publication": {
+        "title": "Geometry-Informed Neural Operator for Large-Scale 3D PDEs",
+        "venue": "NeurIPS",
+        "year": 2023,
+        "presentation": "conference-paper",
+        "article_type": "research",
+        "evidence_url": "https://arxiv.org/abs/2309.00583v1",
+        "source_version": "2309.00583v1",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2309.00583v1); accepted at NeurIPS 2023."
+      },
+      "source": {
+        "project": "https://github.com/neuraloperator/neuraloperator",
+        "authors": [
+          "Li, Zongyi",
+          "Kovachki, Nikola Borislavov",
+          "Choy, Chris",
+          "Li, Boyi",
+          "Kossaifi, Jean",
+          "Otta, Shourya Prakash",
+          "Nabian, Mohammad Amin",
+          "Stadler, Maximilian",
+          "Hundt, Christian",
+          "Azizzadenesheli, Kamyar",
+          "Anandkumar, Anima"
+        ],
+        "urls": [
+          "https://github.com/neuraloperator/neuraloperator",
+          "https://arxiv.org/abs/2309.00583v1",
+          "https://arxiv.org/pdf/2309.00583v1",
+          "https://arxiv.org/src/2309.00583v1"
+        ],
+        "arxiv_id": "2309.00583v1",
+        "full_pdf_url": "https://arxiv.org/pdf/2309.00583v1",
+        "full_pdf_sha256": "d39234e06de75ca58b2e6f0f7069ae16305193c30173bb1c7a9b6aade5c7262a",
+        "full_pdf_bytes": 14892697,
+        "page_number": 2,
+        "figure_number": 1,
+        "original_sha256": "0ddcfe6f17789bad1f89909b65130f4fdbd2e46bb82ecb2e763fe7b4f9e1ff5a",
+        "original_bytes": 1441643,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2309.00583v1",
+        "archive_sha256": "3d62a226eebf816956cfa2032876a74b138c45f551ebe5e73e6562d6b440938a",
+        "archive_bytes": 15447361,
+        "archive_member": "Figs/main_fig.pdf",
+        "inclusion_member": "Sections/1-Introduction.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "editability": "vector-and-raster"
+    },
+    {
+      "id": "transolver-physics-attention-layer",
+      "category": "architecture",
+      "path": "architecture/transolver-physics-attention-layer",
+      "title": "Transolver · 物理感知切片注意力算子层架构",
+      "publication": {
+        "title": "Transolver: A Fast Transformer Solver for PDEs on General Geometries",
+        "venue": "ICML",
+        "year": 2024,
+        "presentation": "conference-paper",
+        "article_type": "research",
+        "evidence_url": "https://proceedings.mlr.press/v235/wu24r.html",
+        "source_version": "2402.02366v2",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2402.02366v2); venue and year describe the verified ICML 2024 PMLR proceedings publication."
+      },
+      "source": {
+        "project": "https://github.com/thuml/Transolver",
+        "authors": [
+          "Wu, Haixu",
+          "Luo, Huakun",
+          "Wang, Haowen",
+          "Wang, Jianmin",
+          "Long, Mingsheng"
+        ],
+        "urls": [
+          "https://github.com/thuml/Transolver",
+          "https://arxiv.org/abs/2402.02366v2",
+          "https://arxiv.org/pdf/2402.02366v2",
+          "https://arxiv.org/src/2402.02366v2",
+          "https://proceedings.mlr.press/v235/wu24r.html"
+        ],
+        "arxiv_id": "2402.02366v2",
+        "full_pdf_url": "https://arxiv.org/pdf/2402.02366v2",
+        "full_pdf_sha256": "00110155267aa51ba7434449521006c49ccdcdeeb4ce345183e80e7fbf6066c6",
+        "full_pdf_bytes": 9964050,
+        "page_number": 4,
+        "figure_number": 3,
+        "original_sha256": "8ed4764a437f76b836ef25cc9a05a06d302f1870e5995029bd1480ce0978e2a0",
+        "original_bytes": 784555,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2402.02366v2",
+        "archive_sha256": "d2bde517a41730f15f0345f30c0bf48d07fb2b2cb2a5ba85ba43bb850aa2bc1b",
+        "archive_bytes": 7657372,
+        "archive_member": "pic/slice_attention_new_compress.pdf",
+        "inclusion_member": "example_paper.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "editability": "vector-and-raster"
+    },
+    {
+      "id": "transolver-pp-eidetic-physics-attention",
+      "category": "architecture",
+      "path": "architecture/transolver-pp-eidetic-physics-attention",
+      "title": "Transolver++ · 本征物理态自适应切片与三维流场可视化",
+      "publication": {
+        "title": "Transolver++: An Accurate Neural Solver for PDEs on Million-Scale Geometries",
+        "venue": "ICML",
+        "year": 2025,
+        "presentation": "poster",
+        "article_type": "research",
+        "evidence_url": "https://arxiv.org/abs/2502.02414v2",
+        "source_version": "2502.02414v2",
+        "checked_date": "2026-12-03",
+        "source_version_note": "The figure is from the fixed arXiv source version (2502.02414v2); accepted at ICML 2025."
+      },
+      "source": {
+        "project": "https://github.com/thuml/Transolver_plus",
+        "authors": [
+          "Luo, Huakun",
+          "Wu, Haixu",
+          "Zhou, Hang",
+          "Xing, Lanxiang",
+          "Di, Yichen",
+          "Wang, Jianmin",
+          "Long, Mingsheng"
+        ],
+        "urls": [
+          "https://github.com/thuml/Transolver_plus",
+          "https://arxiv.org/abs/2502.02414v2",
+          "https://arxiv.org/pdf/2502.02414v2",
+          "https://arxiv.org/src/2502.02414v2"
+        ],
+        "arxiv_id": "2502.02414v2",
+        "full_pdf_url": "https://arxiv.org/pdf/2502.02414v2",
+        "full_pdf_sha256": "f2282b3362ddc06eabf2ca30e6b8ee0e066e788c15c8a502fc5df900523c58a1",
+        "full_pdf_bytes": 21356563,
+        "page_number": 4,
+        "figure_number": 2,
+        "original_sha256": "5a68bcbfe1b60841bdf345a412348436b1ad85cd7029c4aaf6f49c107cbb6697",
+        "original_bytes": 1187252,
+        "native_origin": "author-tex-source-archive",
+        "archive_url": "https://arxiv.org/src/2502.02414v2",
+        "archive_sha256": "c97ee316bb212f21574c31d06fc21e5fc3697d569bac94a12ca75814bfc8b192",
+        "archive_bytes": 19667321,
+        "archive_member": "fig/eidetic_state.pdf",
+        "inclusion_member": "example_paper_arxiv.tex",
+        "retrieved_date": "2026-12-03",
+        "checked_date": "2026-12-03",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "editability": "vector-and-raster"
+    }
+  ]
+}

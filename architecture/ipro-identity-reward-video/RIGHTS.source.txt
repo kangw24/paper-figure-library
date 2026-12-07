@@ -1,0 +1,12 @@
+Identity-Preserving Image-to-Video Generation via Reward-Guided Optimization
+Liao Shen, Wentao Jiang, Yiran Zhu, Jiahe Li, Tiezheng Ge, Zhiguo Cao, Bo Zheng
+CVPR 2026 · Fig. 2, PDF page 4
+https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html
+
+图版复用许可待核
+会议公开提供论文。单图的另行复用许可待核，按构图参考收录。
+https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html
+https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html
+
+从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。
+由单图 PDF 等比例生成 PNG 预览。

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "internvideo-next-two-stage-pretraining",
+  "title": "InternVideo-Next · 两阶段预训练的监督信号",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "InternVideo-Next"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "把以像素重建为目标的模型放在左侧，右侧并列展示新方法两个训练阶段的目标和监督来源。",
+  "publication": {
+    "title": "InternVideo-Next: Towards World-Understanding Video Models",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html",
+    "source_version": "2512.01342v2"
+  },
+  "curation": {
+    "why_selected": "把以像素重建为目标的模型放在左侧，右侧并列展示新方法两个训练阶段的目标和监督来源。",
+    "reading_order": "沿底部编码器向上看。第一阶段对齐可见信息，第二阶段用第一阶段编码器提供目标；跟随金色虚线可以找到监督信号的去向。",
+    "what_to_borrow": [
+      "不同阶段复用相同布局，让目标、教师和遮蔽位置的改变直接体现在对应模块上。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2512.01342v2",
+      "https://arxiv.org/src/2512.01342v2",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Wang, Chenting",
+      "Zhu, Yuhan",
+      "Xu, Yicheng",
+      "Yang, Jiange",
+      "Yan, Ziang",
+      "Wang, Yali",
+      "Wang, Yi",
+      "Wang, Limin"
+    ],
+    "page_number": 2,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "f93b2a83f922b5e6d9f90288f4444cdf07e324bd3a6b595a4a760f9cd84d9be0",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2512.01342v2",
+    "archive_url": "https://arxiv.org/src/2512.01342v2",
+    "archive_sha256": "fdef467b9ca11c1a21c643d03ffbb8693fcf7c38c4d413cc7f2e8079304d99a1",
+    "archive_members": [
+      {
+        "path": "original.pdf",
+        "archive_member": "imgs/teaser.pdf",
+        "sha256": "07364abd1fb930fe99e44467752618d83b6f0bb78c601225711166105ed84a08"
+      }
+    ],
+    "inclusion_member": "sec/1_intro.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "archive_member": "imgs/teaser.pdf",
+    "original_sha256": "07364abd1fb930fe99e44467752618d83b6f0bb78c601225711166105ed84a08"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2512.01342v2",
+    "file": "RIGHTS.source.txt",
+    "note": "本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 85,
+    "pdf_text_words": 61,
+    "embedded_raster_images": 53,
+    "notes": [
+      "PDF 含矢量绘图对象和 53 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+    "以白底等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 659,
+      "sha256": "b9a8936c12c2c4676b4c5f06b28d5d7cdac512fde46a2dce570b9b6b61ced7bc"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 52,
+      "sha256": "cca86bc141d8ed18e1f4b531196b15c463034f907ac061a02d6dbed5c5e068cf"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 121117,
+      "sha256": "07364abd1fb930fe99e44467752618d83b6f0bb78c601225711166105ed84a08"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 178793,
+      "sha256": "50eaac22ac57eafc4e7de11ffcd76d61f35198ffad75180b069f87e907fa6d45"
+    }
+  ]
+}

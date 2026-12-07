@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "tas-lora-expert-router",
+  "title": "TAS-LoRA · 从专家混合展开子网路由器",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "TAS-LoRA"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "左边画出低秩适配专家与预训练权重的关系，右边把为各个 Transformer 块分配专家权重的路由器展开。",
+  "publication": {
+    "title": "TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.html",
+    "source_version": "2605.07256v1"
+  },
+  "curation": {
+    "why_selected": "左边画出低秩适配专家与预训练权重的关系，右边把为各个 Transformer 块分配专家权重的路由器展开。",
+    "reading_order": "由左侧 Router 定位右图。每个块的属性先编码，LSTM 汇集块之间的顺序信息，最后生成专家权重分布。",
+    "what_to_borrow": [
+      "将路由器的输入与输出分别贴在展开图两端，主图只保留它与模型的接口。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2605.07256v1",
+      "https://arxiv.org/src/2605.07256v1",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Jeon, Jeimin",
+      "Lee, Hyunju",
+      "Ham, Bumsub"
+    ],
+    "page_number": 5,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "fc8b51a81cbe321d9cc8ba51fc3f5d873b725b2dfc3894522694e9a2f2e1813d",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2605.07256v1",
+    "archive_url": "https://arxiv.org/src/2605.07256v1",
+    "archive_sha256": "378b9856f47edaa88772c7af414730d2447e1b338a5d517815a83e68ecb5920d",
+    "archive_members": [
+      {
+        "path": "original.pdf",
+        "archive_member": "figures/overview_router.pdf",
+        "sha256": "e615777e67e09816c8eb9f3378477ac5bb99e4f08eb98e6977a3f84199277753"
+      }
+    ],
+    "inclusion_member": "main.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "archive_member": "figures/overview_router.pdf",
+    "original_sha256": "e615777e67e09816c8eb9f3378477ac5bb99e4f08eb98e6977a3f84199277753"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2605.07256v1",
+    "file": "RIGHTS.source.txt",
+    "note": "本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 81,
+    "pdf_text_words": 49,
+    "embedded_raster_images": 5,
+    "notes": [
+      "PDF 含矢量绘图对象和 5 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+    "以白底等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 626,
+      "sha256": "0a5c211dd54a63201981efff636ba02a92a1abddcc08ac150b5a92756e80e417"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 67,
+      "sha256": "d06f60b6e01079a5ec2303af347efea70c3451854d1a27b61d76e11861123b5e"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 70387,
+      "sha256": "e615777e67e09816c8eb9f3378477ac5bb99e4f08eb98e6977a3f84199277753"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 103144,
+      "sha256": "e85df0ad45d23273cbe6a1f8c36460246b0958b80c5483680a203fa5d22b65c0"
+    }
+  ]
+}

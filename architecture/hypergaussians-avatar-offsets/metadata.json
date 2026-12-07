@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "hypergaussians-avatar-offsets",
+  "title": "HyperGaussians · 在人脸渲染流程中定位表示变化",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "HyperGaussians"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "从人脸的规范空间位置与表情编码出发，沿用原有流程，在渲染前并列画出高维高斯和直接预测偏移的两种路径。",
+  "publication": {
+    "title": "HyperGaussians: High-Dimensional Gaussian Splatting for High-Fidelity Animatable Face Avatars",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "从人脸的规范空间位置与表情编码出发，沿用原有流程，在渲染前并列画出高维高斯和直接预测偏移的两种路径。",
+    "reading_order": "先沿共享的网络找到输出，再对照框内上下两条路径。最后顺着相机与渲染箭头读到人脸结果。原文图注注明版式改自 FlashAvatar。",
+    "what_to_borrow": [
+      "同一流程只改一处时，把共享步骤合并，仅在改动处做并列对照，读者能直接定位论文贡献。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2507.02803"
+    ],
+    "authors": [
+      "Serifi, Gent",
+      "Buehler, Marcel C."
+    ],
+    "page_number": 2,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "7b147fec501492659a6d66d0eaf62ccd7b3b192339434b156937c1cad5d02655",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      45.32,
+      65.75,
+      567.22,
+      210.37
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。 作者注明本图改自 FlashAvatar。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 124,
+    "pdf_text_words": 13,
+    "embedded_raster_images": 6,
+    "notes": [
+      "PDF 含矢量绘图对象和 6 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 985,
+      "sha256": "37360e8d52354a720e58f1e53d1d036e8a5819a5ddf650003291f7d1e03316a0"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 963388,
+      "sha256": "fbde5208975cf47afab56674d87fc314f964114169b595a6641dc7b3b1338eb1"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 171817,
+      "sha256": "76a17353d7132f174714aa8bb1c1c5bbf09a4a56104c6648afe1bbaebed7d3b6"
+    }
+  ]
+}

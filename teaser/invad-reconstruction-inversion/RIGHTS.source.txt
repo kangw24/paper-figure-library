@@ -1,0 +1,13 @@
+InvAD: Inversion-based Reconstruction-Free Anomaly Detection with Diffusion Models
+Shunsuke Sakai, Xiangteng He, Chunzhi Gu, Leonid Sigal, Tatsuhito Hasegawa
+CVPR 2026 · Fig. 2, PDF page 3
+https://openaccess.thecvf.com/content/CVPR2026/html/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.html
+
+CC BY 4.0
+本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。
+https://arxiv.org/abs/2504.05662v5
+https://creativecommons.org/licenses/by/4.0/
+
+从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。
+由单图 PDF 等比例生成 PNG 预览。
+同时保留两个作者面板原件和原文插图命令。完整图版中的面板标题和间距取自会议版。

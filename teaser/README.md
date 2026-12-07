@@ -6,12 +6,142 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 方法与范式对照 | 18 | [浏览](#comparison) |
+| 全文成果总览 · Highlights | 12 | [浏览](#highlights) |
+| 方法与范式对照 | 20 | [浏览](#comparison) |
 | 多子图主题与应用总览 | 19 | [浏览](#multi-panel) |
 | 领域全景、演进与综述路线图 | 26 | [浏览](#landscape) |
 | 任务、动机与能力展示 | 9 | [浏览](#capabilities) |
 | 控制效果与优化过程 | 3 | [浏览](#control-progress) |
 | 速度与精度权衡 | 2 | [浏览](#tradeoff) |
+
+<a id="highlights"></a>
+
+## 全文成果总览 · Highlights
+
+按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。 想把已有方法的局限、本文方法与跨任务结果放在同一张图里，可看 AnyMo。
+
+### [AnyMo · 从四类方法对照读到三类任务的九项指标](anymo-methods-and-results/README.md)
+
+左栏并列四类已有方法，中栏画出 AnyMo 从模拟惯性信号到语言模型的流程，右栏用九轴雷达图汇总活动识别、双向检索和动作描述的结果。
+
+NeurIPS 2026 · 会议论文；未核实 Oral
+
+[![预览](anymo-methods-and-results/preview.png)](anymo-methods-and-results/README.md)
+
+[说明与源文件](anymo-methods-and-results/README.md) · [同论文：AnyMo · 从人体表面的传感器位置读到惯性信号](../architecture/anymo-surface-imu-simulation/README.md) · [同论文：AnyMo · 用两种传感器布局画出跨视图预训练](../architecture/anymo-cross-view-pretraining/README.md) · [同论文：AnyMo · 将指令微调与推理并排画在一张图里](../architecture/anymo-instruction-tuning-inference/README.md) · [关联元素](anymo-methods-and-results/README.md#关联范例与元素)
+
+### [分形吸引域 · 逐级放大后用一个指数概括训练结局](riddled-basins-outcome-uncertainty/README.md)
+
+从白色十字处逐级放大，蓝橙两种训练结局在细尺度上仍然交错。下方用不确定比例的拟合和 A／B 分岔示意，解释提高初始化精度能改善多少可预测性。
+
+Nature Machine Intelligence 2026 · 期刊论文
+
+[![预览](riddled-basins-outcome-uncertainty/preview.png)](riddled-basins-outcome-uncertainty/README.md)
+
+[说明与源文件](riddled-basins-outcome-uncertainty/README.md) · [关联元素](riddled-basins-outcome-uncertainty/README.md#关联范例与元素)
+
+### [GraphCast · 从一个代表变量读到 1,380 个预报目标](graphcast-forecast-scorecard/README.md)
+
+上排用 500 hPa 位势的三条评测曲线解释怎样比较预报，下排用同一套相对误差配色展开 69 个变量与气压层组合、20 个预报时效，共 1,380 个目标。
+
+Science 2023 · 期刊论文
+
+[![预览](graphcast-forecast-scorecard/preview.png)](graphcast-forecast-scorecard/README.md)
+
+[说明与源文件](graphcast-forecast-scorecard/README.md) · [关联元素](graphcast-forecast-scorecard/README.md#关联范例与元素)
+
+### [KAN · 把理论、精度与可解释性连到正文](kan-paper-overview/README.md)
+
+右上把误差曲线与学得的函数结构并排，右下用三条彩色分支把数学基础、拟合精度和可解释性对应到具体章节。
+
+ICLR 2025 · 会议论文；未核实 Oral
+
+**整图位图，仅构图参考。**
+
+[![预览](kan-paper-overview/preview.png)](kan-paper-overview/README.md)
+
+[说明与源文件](kan-paper-overview/README.md) · [关联元素](kan-paper-overview/README.md#关联范例与元素)
+
+### [DINOv2 · 八类视觉任务的规模趋势](dinov2-eight-task-scaling/README.md)
+
+两行四列分别放置八类视觉任务，用相同的横轴表示计算量（FLOPs），纵轴保留每项任务自己的评价指标。
+
+TMLR 2024 · 期刊论文
+
+[![预览](dinov2-eight-task-scaling/preview.png)](dinov2-eight-task-scaling/README.md)
+
+[说明与源文件](dinov2-eight-task-scaling/README.md) · [关联元素](dinov2-eight-task-scaling/README.md#关联范例与元素)
+
+### [MOMENT · 用五条辐轴概括时间序列任务](moment-five-task-radar/README.md)
+
+用五条辐轴排列长程预测、短程预测、插补、分类和异常检测，叠加 MOMENT、GPT4TS、TimesNet 的结果。
+
+ICML 2024 · 会议论文；未核实 Oral
+
+[![预览](moment-five-task-radar/preview.png)](moment-five-task-radar/README.md)
+
+[说明与源文件](moment-five-task-radar/README.md) · [关联元素](moment-five-task-radar/README.md#关联范例与元素)
+
+### [CLIP · 27 个数据集共用一条零差值线](clip-dataset-score-differences/README.md)
+
+每行一个数据集，以零为界排列零样本 CLIP 相对 ResNet-50 特征上线性分类器的分数差。27 行同时呈现 16 项领先和 11 项落后。
+
+ICML 2021 · 会议论文；未核实 Oral
+
+[![预览](clip-dataset-score-differences/preview.png)](clip-dataset-score-differences/README.md)
+
+[说明与源文件](clip-dataset-score-differences/README.md) · [关联元素](clip-dataset-score-differences/README.md#关联范例与元素)
+
+### [YOLOv10 · 同一准确度下比较时延与参数量](yolov10-latency-size-accuracy/README.md)
+
+两张图使用相同的 COCO 平均精度（AP）纵轴与方法配色，横轴分别是端到端时延和参数量。沿同一 AP 水平可以读取两种成本。
+
+NeurIPS 2024 · 会议论文；未核实 Oral
+
+[![预览](yolov10-latency-size-accuracy/preview.png)](yolov10-latency-size-accuracy/README.md)
+
+[说明与源文件](yolov10-latency-size-accuracy/README.md) · [关联元素](yolov10-latency-size-accuracy/README.md#关联范例与元素)
+
+### [Speedy-Splat · 局部画质、基元数量与帧率同屏](speedy-splat-quality-cost/README.md)
+
+在同一视角并排展示参考图、3DGS 与 Speedy-Splat。相同位置的圆形放大图用于检查细节，底部直接列出高斯基元数、PSNR 和渲染帧率。
+
+CVPR 2025 · 会议论文；未核实 Oral
+
+[![预览](speedy-splat-quality-cost/preview.png)](speedy-splat-quality-cost/README.md)
+
+[说明与源文件](speedy-splat-quality-cost/README.md) · [关联元素](speedy-splat-quality-cost/README.md#关联范例与元素)
+
+### [TiRex · 两段序列展示尖峰预测与不确定性](tirex-forecast-behavior/README.md)
+
+两组预测各用一幅全时段曲线交代上下文，再放大四种模型的预测窗口。左组比较周期性短尖峰，右组比较较长预测区间内的不确定性估计。
+
+NeurIPS 2025 · 会议论文；未核实 Oral
+
+[![预览](tirex-forecast-behavior/preview.png)](tirex-forecast-behavior/README.md)
+
+[说明与源文件](tirex-forecast-behavior/README.md) · [关联元素](tirex-forecast-behavior/README.md#关联范例与元素)
+
+### [CREward · 将评测基准、奖励模型和应用放在一张图里](creward-benchmark-model-applications/README.md)
+
+从成对的图像选择出发，交代创造力评测基准 CREBench 的标注来源、奖励模型 CREward 的四种评分，以及怎样用这些评分评估、解释和筛选生成图像。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](creward-benchmark-model-applications/preview.png)](creward-benchmark-model-applications/README.md)
+
+[说明与源文件](creward-benchmark-model-applications/README.md) · [关联元素](creward-benchmark-model-applications/README.md#关联范例与元素)
+
+### [MAC · 在方法示意图下对齐鲁棒性、耗时和显存](mac-clip-robustness-time-memory/README.md)
+
+三个方法各占一列。上半幅并排展示 CLIP 的测试时处理流程，下半幅用相同的三行直接比较鲁棒准确率、单图耗时与显存。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](mac-clip-robustness-time-memory/preview.png)](mac-clip-robustness-time-memory/README.md)
+
+[说明与源文件](mac-clip-robustness-time-memory/README.md) · [关联元素](mac-clip-robustness-time-memory/README.md#关联范例与元素)
+
 
 <a id="comparison"></a>
 
@@ -224,6 +354,26 @@ arXiv 2023 · 预印本 · 综述
 [![预览](survey-graph-foundation-paradigm/preview.png)](survey-graph-foundation-paradigm/README.md)
 
 [说明与源文件](survey-graph-foundation-paradigm/README.md) · [关联元素](survey-graph-foundation-paradigm/README.md#关联范例与元素)
+
+### [Shape-of-You · 用两只猫解释局部匹配的歧义](shape-of-you-geometric-correspondence/README.md)
+
+上下两排重复同一对猫及其候选匹配点。上排显示局部特征相似时会选错位置，下排用物体内部的几何距离解释为何该匹配应受到惩罚。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](shape-of-you-geometric-correspondence/preview.png)](shape-of-you-geometric-correspondence/README.md)
+
+[说明与源文件](shape-of-you-geometric-correspondence/README.md) · [关联元素](shape-of-you-geometric-correspondence/README.md#关联范例与元素)
+
+### [InvAD · 对照重建误差与潜变量异常评分](invad-reconstruction-inversion/README.md)
+
+两幅图从相同的输入样例出发，分别展示以重建误差和以潜变量典型程度判断异常的思路。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](invad-reconstruction-inversion/preview.png)](invad-reconstruction-inversion/README.md)
+
+[说明与源文件](invad-reconstruction-inversion/README.md) · [关联元素](invad-reconstruction-inversion/README.md#关联范例与元素)
 
 
 <a id="multi-panel"></a>

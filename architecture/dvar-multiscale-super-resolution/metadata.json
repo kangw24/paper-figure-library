@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "dvar-multiscale-super-resolution",
+  "title": "DVAR · 用两条路径说明多尺度图像超分辨率",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "DVAR"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "从同一张低分辨率鹦鹉图像出发，编码器生成条件与起始 token，多尺度自回归分支逐步补全后续尺度。",
+  "publication": {
+    "title": "DVAR: Dynamic Visual Autoregressive Modeling for Image Super-Resolution",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "从同一张低分辨率鹦鹉图像出发，编码器生成条件与起始 token，多尺度自回归分支逐步补全后续尺度。",
+    "reading_order": "先在左侧定位编码器，再分别追踪上方的初始结果与下方的自回归输出。红色连线指示只在训练中使用的路径。",
+    "what_to_borrow": [
+      "让模型的初始结果与最终结果使用同一张图像、同一大小，读者便能看懂两条路径的分工。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.pdf"
+    ],
+    "authors": [
+      "Zheng, Yu",
+      "Zhang, Kai",
+      "Zhu, Wei",
+      "Liu, Qingguo",
+      "Hu, Xiantao",
+      "Li, Jun",
+      "Yang, Jian"
+    ],
+    "page_number": 4,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "5045014171d36bfe0744cb938e22ea96deaaf5464fc4a8ca6d148417cd6584fb",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      51.0,
+      64.06,
+      560.26,
+      291.21
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 118,
+    "pdf_text_words": 99,
+    "embedded_raster_images": 3,
+    "notes": [
+      "PDF 含矢量绘图对象和 3 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 896,
+      "sha256": "124566e397fa31dd3604c1b6a836672dcfb4f155df69b7d388710e1762b318db"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 261200,
+      "sha256": "13c8805ed98438794fef5c158735e81aaeca87729dd0f1a350303571f4011f6a"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 402681,
+      "sha256": "8792543e8163e6d080e1e4ced8188c731ec967794b753ac2276c1581d458e7d5"
+    }
+  ]
+}

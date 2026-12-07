@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "monospikestereo-window-and-artifacts",
+  "title": "单目脉冲立体视觉 · 从采样窗口追到重建伪影",
+  "category": "multipanel",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "multipanel",
+    "CVPR",
+    "2026",
+    "240FPS Stereo"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "左侧解释混合脉冲的时间窗口和方程构造，右侧将左右视图的重建结果、局部放大和强度图并排。",
+  "publication": {
+    "title": "240FPS Stereo Vision from Monocular Mixed Spikes",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "左侧解释混合脉冲的时间窗口和方程构造，右侧将左右视图的重建结果、局部放大和强度图并排。",
+    "reading_order": "按 a、b、c 阅读。先看采样时间窗和脉冲触发时刻，再对照两行相同位置的放大框。橙色和绿色标记分别指向跨视图伪影与纹理丢失。",
+    "what_to_borrow": [
+      "固定左右视图的放大区域，用不同形状标记两类缺陷，并在同一图例说明调制状态。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。",
+    "layout_family": "引线与局部展开",
+    "panel_count": 3,
+    "panel_labels": "a–c"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.pdf"
+    ],
+    "authors": [
+      "Xiaokaiti, Yeliduosi",
+      "Chang, Yakun",
+      "Bai, Yang",
+      "Huang, Zhaojun",
+      "Duan, Peiqi",
+      "Shi, Boxin"
+    ],
+    "page_number": 3,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "b4caba3eb517e94d188cfcf256b3a684351813b0bb9d7a0126c8899b5e005ad1",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      50.27,
+      68.75,
+      561.46,
+      249.8
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 106,
+    "pdf_text_words": 49,
+    "embedded_raster_images": 94,
+    "notes": [
+      "PDF 含矢量绘图对象和 94 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 827,
+      "sha256": "bfafb1f7cb747e7293604ff571708eb747e3b3bf1356174153d475ea6cc132a4"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 1207015,
+      "sha256": "22f3d6e039d03df0735157cf7d0c17ff4f016dcb64ace8edc93b2efcbf5e5ee8"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 670059,
+      "sha256": "1b7db89d5c21da0262761c089ca2eaac8f009668ea372d7377fb6ddd37663fdc"
+    }
+  ]
+}

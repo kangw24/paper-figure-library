@@ -1,0 +1,9 @@
+Paper: Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators
+Authors: Lu, Lu, Jin, Pengzhan, Karniadakis, George Em
+Source version: 1910.03193v3
+Archive: https://arxiv.org/src/1910.03193v3
+Member: figs/deeponet.pdf
+Original SHA256: 645a4f457e653e7a4a909e4cc71e9301d9ad54eb71a2b2e12df0f122533d81df
+Declared article license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+所收录 arXiv 版本声明 CC BY-NC-SA 4.0 许可；仅限非商业用途复用，须保留原作者署名并以相同许可共享衍生作品。
+Author originals retain their exact source bytes. No redrawing or generated replacement art.

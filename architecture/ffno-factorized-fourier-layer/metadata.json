@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "id": "ffno-factorized-fourier-layer",
+  "title": "F-FNO · 可分离轴向傅里叶算子层与变形映射架构",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "neural-operator",
+    "pde",
+    "fourier",
+    "factorized",
+    "architecture",
+    "pdf",
+    "svg"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "顶行展示不规则网格变形映射 φ_a^-1、升维 P、L 层算子堆叠、投影 Q 与逆变形 φ_a；下方放大第 ℓ 层，将 x/y 轴独立 FFT→模态线性映射 R→IFFT 汇合后接空间域 Feedforward 与残差连接，并附符号图例框。",
+  "publication": {
+    "title": "Factorized Fourier Neural Operators",
+    "venue": "ICLR",
+    "year": 2023,
+    "presentation": "poster",
+    "article_type": "research",
+    "evidence_url": "https://openreview.net/forum?id=tmIiMPl4IPa",
+    "source_version": "2111.13802v4",
+    "checked_date": "2026-12-03",
+    "source_version_note": "The figure is from the fixed arXiv source version (2111.13802v4); venue and year describe the verified ICLR 2023 publication."
+  },
+  "curation": {
+    "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+    "panel_layout": {
+      "summary": "上下两层结构：顶行全链路端到端数据流并标出张量维度，下方虚线引出单层可分离频域—空间域混合块，右下角配虚线符号表。",
+      "panel_groups": 2,
+      "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+    },
+    "why_selected": "现代顶会神经算子架构图的高水准范例：张量维度标注完整、轴向波形示意直观、色块语义分层清晰，右下角符号表极大提升自包含可读性。",
+    "what_to_borrow": [
+      "在主链路箭头下方统一标注张量形状（如 ∈ R^{X×Y×H}），让每一阶段的维度变化一目了然。",
+      "在图底按功能阶段划分文字标注（Fourier factorization / Linear map in frequency domain / Non-linear map in spatial domain）并辅以右下角符号图例框。"
+    ],
+    "reference_neighbors": [
+      "survey-ai-pde-scope-map",
+      "survey-ai-pde-physics-data-paradigms"
+    ],
+    "version_notes": "",
+    "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+  },
+  "source": {
+    "project": "https://github.com/alasdairtran/fourierflow",
+    "authors": [
+      "Tran, Alasdair",
+      "Mathews, Alexander",
+      "Xie, Lexing",
+      "Ong, Cheng Soon"
+    ],
+    "urls": [
+      "https://github.com/alasdairtran/fourierflow",
+      "https://arxiv.org/abs/2111.13802v4",
+      "https://arxiv.org/pdf/2111.13802v4",
+      "https://arxiv.org/src/2111.13802v4",
+      "https://openreview.net/forum?id=tmIiMPl4IPa"
+    ],
+    "arxiv_id": "2111.13802v4",
+    "full_pdf_url": "https://arxiv.org/pdf/2111.13802v4",
+    "full_pdf_sha256": "3c2b0d0ea005c031417e32d1659cfc0ad71898927b71a8218572d99169b3aee8",
+    "full_pdf_bytes": 6002699,
+    "page_number": 4,
+    "figure_number": 2,
+    "original_sha256": "98848133cdd1a7455eab2713e17065b0b57a11fe17b26ec760e74d8798bd5298",
+    "original_bytes": 1212768,
+    "native_origin": "author-tex-source-archive",
+    "archive_url": "https://arxiv.org/src/2111.13802v4",
+    "archive_sha256": "83fde17c93d20cd8f3d7ea58981ad42c8db48470d4194a88f42b539388080747",
+    "archive_bytes": 3868512,
+    "archive_member": "figures/diagram.pdf",
+    "inclusion_member": "sections/4_model.tex",
+    "retrieved_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "license": {
+    "status": "cc-by-4.0",
+    "name": "CC BY 4.0（保留署名）",
+    "note": "所收录 arXiv 版本声明 CC BY 4.0 许可；复用或改编时须保留原作者署名、来源链接并注明修改。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "native_format": "author independent PDF",
+    "vector_shapes": true,
+    "editable_text": false,
+    "editable_text_by_format": {
+      "pdf": "original vector shapes and text/outlines retained",
+      "svg": "PDF conversion via pdftocairo -svg, text outlined"
+    },
+    "embedded_raster_images": 1,
+    "svg_object_counts": {
+      "svg": 1,
+      "defs": 1,
+      "filter": 1,
+      "feColorMatrix": 1,
+      "clipPath": 1,
+      "path": 499,
+      "image": 1,
+      "mask": 1,
+      "g": 3,
+      "use": 1,
+      "rect": 1
+    },
+    "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+    "notes": [
+      "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 499 个 path、1 个嵌入位图对象（文字已转为轮廓）。",
+      "桌面 Illustrator 尚未逐项实测。"
+    ]
+  },
+  "changes": [
+    "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+    "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+    "按用途分类并与现有可复用元素互链；未重绘。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-03",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 597,
+      "sha256": "c6d73ff349e33feb1e370f859410252148553003c1a1080351b59b8bd43107f9"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 742,
+      "sha256": "cde4fb58369b594e15e99430c397207bc858123e3420c60cd60e779f2fa270ab"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 1212768,
+      "sha256": "98848133cdd1a7455eab2713e17065b0b57a11fe17b26ec760e74d8798bd5298"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 300187,
+      "sha256": "f2cc13974ace6c6bb1bab74ca66635d2b388f17e72776249c3ec48320c3e78fa"
+    },
+    {
+      "path": "source.svg",
+      "bytes": 1347796,
+      "sha256": "71a406228498dc3d19fd9b02fc0363d051db5f33cb93507b15d75e647f4e00d1"
+    }
+  ]
+}

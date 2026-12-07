@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "anymo-instruction-tuning-inference",
+  "title": "AnyMo · 将指令微调与推理并排画在一张图里",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "anymo",
+    "NeurIPS",
+    "2026",
+    "instruction-tuning",
+    "contrastive-learning",
+    "inference",
+    "motion-language"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "左半幅画出惯性信号与文本的对比学习、指令微调及其训练目标，右半幅沿用同一个语言模型，展开活动识别、双向检索与动作描述三种用途。",
+  "publication": {
+    "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2605.22715v3",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+  },
+  "curation": {
+    "figure_subtype": "instruction-tuning",
+    "why_selected": "左半幅画出惯性信号与文本的对比学习、指令微调及其训练目标，右半幅沿用同一个语言模型，展开活动识别、双向检索与动作描述三种用途。",
+    "reading_order": "先从左侧区分配对数据与指令数据，跟随不同颜色的箭头找到两个相似度矩阵和交叉熵目标。再从右侧头部、前臂的实测信号读起，查看池化模块与语言模型输出头各自通向哪些任务。火焰与雪花标出可训练和冻结的模块。",
+    "what_to_borrow": [
+      "训练与推理共用的模块沿用名称、外形和颜色。把训练目标放在训练侧的出口，把可交付的任务放在推理侧的出口，让读者看清两种阶段如何使用同一模型。"
+    ],
+    "reviewed_from": "原论文第 6 页、作者独立 PDF 和白底 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2605.22715v3",
+    "authors": [
+      "Chen, Baiyu",
+      "Li, Zechen",
+      "Wongso, Wilson",
+      "Li, Lihuan",
+      "Lin, Xiachong",
+      "Xue, Hao",
+      "Tag, Benjamin",
+      "Salim, Flora"
+    ],
+    "figure_number": 4,
+    "page_number": 6,
+    "urls": [
+      "https://arxiv.org/abs/2605.22715v3",
+      "https://arxiv.org/pdf/2605.22715v3",
+      "https://arxiv.org/src/2605.22715v3",
+      "https://anymo-project.github.io/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+    "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+    "archive_url": "https://arxiv.org/src/2605.22715v3",
+    "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+    "archive_member": "sec/figure/CIT_Inference.pdf",
+    "original_sha256": "93424fef4ccc18ce74f45dc4ecbfbef31b6c294816f6ee567b1f94b29b8b94cd",
+    "inclusion_member": "sec/3_method.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 4,
+    "pdf_drawing_objects": 350,
+    "pdf_text_words": 93,
+    "notes": [
+      "作者 PDF 保留矢量路径和文字对象，另含 4 处嵌入位图。"
+    ]
+  },
+  "changes": [
+    "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+    "将单图 PDF 等比渲染为白底 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 576,
+      "sha256": "08fbea5ad066bde8ff3ae03359de7ab70c45e8dd5c009a567829c9f3c5affc08"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 69,
+      "sha256": "76c1c8751d136d3dce520361bc7b9db9a351191dbe1e95ee34f23e76f1a88c20"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 519961,
+      "sha256": "93424fef4ccc18ce74f45dc4ecbfbef31b6c294816f6ee567b1f94b29b8b94cd"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 143211,
+      "sha256": "0d3cf363410a5599e5c58272a49283409167414ddeecc6623ce6bd52186f03e4"
+    }
+  ]
+}

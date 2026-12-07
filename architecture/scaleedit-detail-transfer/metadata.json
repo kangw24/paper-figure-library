@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "scaleedit-detail-transfer",
+  "title": "ScaleEdit · 将高分辨率细节注入编辑轨迹",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "ScaleEdit"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "左侧并列源图和编辑轨迹，标出传递函数的优化与使用位置。右侧展开它如何作用于模型的中间特征。",
+  "publication": {
+    "title": "Low-Resolution Editing is All You Need for High-Resolution Editing",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "左侧并列源图和编辑轨迹，标出传递函数的优化与使用位置。右侧展开它如何作用于模型的中间特征。",
+    "reading_order": "从红色虚线框找到学习细节的步骤，再对照蓝色虚线框找到注入步骤。右上示意 U-Net 与 Transformer 两种主干。",
+    "what_to_borrow": [
+      "用一套颜色分别标出“从哪学”和“在哪用”，把实现细节留在单独的局部图里。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2511.19945"
+    ],
+    "authors": [
+      "Lee, Junsung",
+      "Lee, Hyunsoo",
+      "Lee, Yong Jae",
+      "Han, Bohyung"
+    ],
+    "page_number": 4,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "9ef502c72920057ab3f39fe4199bee4f74ddbfa9ec612846b123f276b75697f5",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      48.1,
+      61.98,
+      563.35,
+      237.98
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 132,
+    "pdf_text_words": 34,
+    "embedded_raster_images": 30,
+    "notes": [
+      "PDF 含矢量绘图对象和 30 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 852,
+      "sha256": "3b53150cb1c8e558ed5be500275f27ae4724889eb5605a2c1e48bfaf357ff4be"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 494807,
+      "sha256": "f0e0eb842ee9231853cbbfaafdcc3195d3c6943c36ef6534d8145d4196a0ff1f"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 212419,
+      "sha256": "cab8900657cd58d059ca14f82109f211ff4acdf602bd9ff064d5179a080db2cb"
+    }
+  ]
+}

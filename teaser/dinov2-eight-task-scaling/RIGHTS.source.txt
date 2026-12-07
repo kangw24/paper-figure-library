@@ -1,0 +1,13 @@
+DINOv2: Learning Robust Visual Features without Supervision
+Maxime Oquab, Timothée Darcet, Théo Moutakanni, Huy Vo, Marc Szafraniec, Vasil Khalidov, Pierre Fernandez, Daniel Haziza, Francisco Massa, Alaaeldin El-Nouby, Mahmoud Assran, Nicolas Ballas, Wojciech Galuba, Russell Howes, Po-Yao Huang, Shang-Wen Li, Ishan Misra, Michael Rabbat, Vasu Sharma, Gabriel Synnaeve, Hu Xu, Hervé Jegou, Julien Mairal, Patrick Labatut, Armand Joulin, Piotr Bojanowski
+TMLR 2024 — https://openreview.net/forum?id=a68SUt6zFt
+Figure 2, arXiv:2304.07193v2, p. 3
+https://arxiv.org/abs/2304.07193v2
+
+发表版图文依据 TMLR 的出版条款使用 CC BY 4.0。此处保存同图的作者源件。arXiv 页面另列非排他分发许可。
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+许可依据 https://www.jmlr.org/tmlr/author-guide.html
+
+从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。
+由单图 PDF 导出自包含 SVG，文字转为轮廓。
+由单图 PDF 等比例渲染 PNG 预览。

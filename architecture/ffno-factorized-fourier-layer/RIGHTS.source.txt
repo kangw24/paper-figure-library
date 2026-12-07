@@ -1,0 +1,9 @@
+Paper: Factorized Fourier Neural Operators
+Authors: Tran, Alasdair, Mathews, Alexander, Xie, Lexing, Ong, Cheng Soon
+Source version: 2111.13802v4
+Archive: https://arxiv.org/src/2111.13802v4
+Member: figures/diagram.pdf
+Original SHA256: 98848133cdd1a7455eab2713e17065b0b57a11fe17b26ec760e74d8798bd5298
+Declared article license: https://creativecommons.org/licenses/by/4.0/
+所收录 arXiv 版本声明 CC BY 4.0 许可；复用或改编时须保留原作者署名、来源链接并注明修改。
+Author originals retain their exact source bytes. No redrawing or generated replacement art.

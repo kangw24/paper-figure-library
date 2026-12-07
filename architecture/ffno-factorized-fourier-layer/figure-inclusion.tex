@@ -1,0 +1,13 @@
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/diagram}
+    \caption{The architecture of the \acf{F-FNO} for a 2D problem. The
+    iterative process (\cref{eqn:process}) is shown at the top, in which the
+    input function $a(i,j)$ is first deformed from an irregular space into a
+    uniform space $a(x,y)$, and is then fed through a series of operator layers
+    $\mathcal{L}$ in order to produce the output function $u(i,j)$. A zoomed-in
+    operator layer (\cref{eqn:layer}) is shown at the bottom which shows how we
+    process each spatial dimension independently in the Fourier space, before
+    merging them together again in the physical space.}
+    \label{fig:model}
+\end{figure*}

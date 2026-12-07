@@ -30,6 +30,18 @@
 
 | 范例 | 现有元素 |
 |---|---|
+| [AnyMo · 从四类方法对照读到三类任务的九项指标](../teaser/anymo-methods-and-results/README.md) | [信息图符号](svg/tabler-chart-infographic.svg) · [下箭头](svg/tabler-arrow-down.svg) |
+| [分形吸引域 · 逐级放大后用一个指数概括训练结局](../teaser/riddled-basins-outcome-uncertainty/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [散点图符号](svg/tabler-chart-scatter.svg) |
+| [GraphCast · 从一个代表变量读到 1,380 个预报目标](../teaser/graphcast-forecast-scorecard/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [网格图符号](svg/tabler-chart-grid-dots.svg) |
+| [KAN · 把理论、精度与可解释性连到正文](../teaser/kan-paper-overview/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [信息图符号](svg/tabler-chart-infographic.svg) |
+| [DINOv2 · 八类视觉任务的规模趋势](../teaser/dinov2-eight-task-scaling/README.md) | [散点图符号](svg/tabler-chart-scatter.svg) · [折线图符号](svg/tabler-chart-line.svg) |
+| [MOMENT · 用五条辐轴概括时间序列任务](../teaser/moment-five-task-radar/README.md) | [信息图符号](svg/tabler-chart-infographic.svg) |
+| [CLIP · 27 个数据集共用一条零差值线](../teaser/clip-dataset-score-differences/README.md) | [柱状图符号](svg/tabler-chart-bar.svg) |
+| [YOLOv10 · 同一准确度下比较时延与参数量](../teaser/yolov10-latency-size-accuracy/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [散点图符号](svg/tabler-chart-scatter.svg) |
+| [Speedy-Splat · 局部画质、基元数量与帧率同屏](../teaser/speedy-splat-quality-cost/README.md) | [图像](svg/tabler-photo.svg) · [相机](svg/tabler-camera.svg) |
+| [TiRex · 两段序列展示尖峰预测与不确定性](../teaser/tirex-forecast-behavior/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [面积图符号](svg/tabler-chart-area.svg) |
+| [CREward · 将评测基准、奖励模型和应用放在一张图里](../teaser/creward-benchmark-model-applications/README.md) | [柱状图符号](svg/tabler-chart-bar.svg) · [图像](svg/tabler-photo.svg) |
+| [MAC · 在方法示意图下对齐鲁棒性、耗时和显存](../teaser/mac-clip-robustness-time-memory/README.md) | [时钟](svg/tabler-clock.svg) · [四格网格](svg/tabler-layout-grid.svg) |
 | [HippoRAG · 普通 RAG、人类记忆与海马索引对照](../teaser/hipporag-human-memory-comparison/README.md) | [大脑](svg/tabler-brain.svg) · [网络](svg/tabler-network.svg) · [数据库](svg/tabler-database.svg) · [勾选](svg/tabler-check.svg) · [大脑侧视图（Servier）](svg/bioicons-brain-servier-1.svg) · [大脑与脑干（Servier）](svg/bioicons-brain-servier-2.svg) · [脑冠状面与海马定位](svg/bioicons-brain-hippocampus.svg) · [锥体神经元](svg/bioicons-pyramidal-neuron.svg) |
 | [MemOS · LLM 记忆、人类类比与可管理记忆三阶段](../teaser/memos-memory-evolution-three-stages/README.md) | [大脑](svg/tabler-brain.svg) · [数据库](svg/tabler-database.svg) · [回环箭头](svg/tabler-arrow-loop-right.svg) · [pencil](svg/bioicons-pencil.svg) · [大脑侧视图（Servier）](svg/bioicons-brain-servier-1.svg) · [大脑与脑干（Servier）](svg/bioicons-brain-servier-2.svg) · [脑冠状面与海马定位](svg/bioicons-brain-hippocampus.svg) · [锥体神经元](svg/bioicons-pyramidal-neuron.svg) |
 | [MemOS · 文本、激活与参数记忆的双向转化](../teaser/memos-three-memory-consolidation-paths/README.md) | [数据库](svg/tabler-database.svg) · [大脑](svg/tabler-brain.svg) · [水平双向箭头](svg/tabler-arrows-right-left.svg) · [文本文件](svg/tabler-file-text.svg) |
@@ -48,6 +60,8 @@
 | [K-LoRA：主体风格组合与训练范式比较](../teaser/k-lora/README.md) | [图像](svg/tabler-photo.svg) · [锁定](svg/tabler-lock.svg) · [解锁](svg/tabler-lock-open.svg) · [水平双向箭头](svg/tabler-arrows-right-left.svg) |
 | [RayDer：数据瓶颈与新训练范式](../teaser/rayder-concept/README.md) | [图像](svg/tabler-photo.svg) · [三维坐标物体](svg/tabler-cube-3d-sphere.svg) · [水平双向箭头](svg/tabler-arrows-right-left.svg) · [锁定](svg/tabler-lock.svg) |
 | [图基础模型范式对照 · 专用学习与共享预训练](../teaser/survey-graph-foundation-paradigm/README.md) | [网络](svg/tabler-network.svg) · [节点分支](svg/tabler-affiliate.svg) · [折线图符号](svg/tabler-chart-line.svg) · [水平双向箭头](svg/tabler-arrows-right-left.svg) |
+| [Shape-of-You · 用两只猫解释局部匹配的歧义](../teaser/shape-of-you-geometric-correspondence/README.md) | [点阵](svg/tabler-grid-dots.svg) · [水平双向箭头](svg/tabler-arrows-right-left.svg) |
+| [InvAD · 对照重建误差与潜变量异常评分](../teaser/invad-reconstruction-inversion/README.md) | [水平双向箭头](svg/tabler-arrows-right-left.svg) · [点线图符号](svg/tabler-chart-dots.svg) |
 | [GenAI × IoT · 分层技术栈与多场景应用](../teaser/survey-genai-iot-layers-scenes/README.md) | [网络](svg/tabler-network.svg) · [手机](svg/tabler-device-mobile.svg) · [机器人](svg/tabler-robot.svg) · [右箭头](svg/tabler-arrow-right.svg) |
 | [GenAI 综述 · 演进、生成模型与代表方法拼图](../teaser/survey-genai-history-model-mosaic/README.md) | [时钟](svg/tabler-clock.svg) · [网络](svg/tabler-network.svg) · [图像](svg/tabler-photo.svg) · [ViT 编码器块](svg/vit-encoder-block.svg) |
 | [GenAI 网络管理 · 控制面、数据面与切片场景](../teaser/survey-genai-network-management-scenes/README.md) | [网络](svg/tabler-network.svg) · [台式电脑](svg/tabler-device-desktop.svg) · [分流箭头](svg/tabler-arrows-split.svg) · [正弦信号](svg/tabler-wave-sine.svg) |
@@ -112,6 +126,9 @@
 
 | 范例 | 现有元素 |
 |---|---|
+| [AnyMo · 从人体表面的传感器位置读到惯性信号](../architecture/anymo-surface-imu-simulation/README.md) | [正弦信号](svg/tabler-wave-sine.svg) · [函数图形](svg/tabler-graph.svg) |
+| [AnyMo · 用两种传感器布局画出跨视图预训练](../architecture/anymo-cross-view-pretraining/README.md) | [函数图形](svg/tabler-graph.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) |
+| [AnyMo · 将指令微调与推理并排画在一张图里](../architecture/anymo-instruction-tuning-inference/README.md) | [分流箭头](svg/tabler-arrows-split.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) |
 | [FlashTrace · 片段归因与多跳递归追踪](../architecture/flashtrace-span-recursive-attribution/README.md) | [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [DiT 残差加法节点](svg/dit-residual-add.svg) · [查询嵌入向量条](svg/amem-embedding-vector.svg) · [下箭头](svg/tabler-arrow-down.svg) |
 | [Tokengeist · 五轮退款对话的递归溯源](../architecture/tokengeist-refund-provenance-trace/README.md) | [机器人](svg/tabler-robot.svg) · [数据库](svg/tabler-database.svg) · [柱状图符号](svg/tabler-chart-bar.svg) · [过滤](svg/tabler-filter.svg) |
 | [VTrace · 从回答到视觉证据的多跳归因](../architecture/vtrace-multihop-visual-attribution/README.md) | [图像块线性投影模块](svg/vit-patch-projection.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) · [柱状图符号](svg/tabler-chart-bar.svg) |
@@ -151,6 +168,22 @@
 | [Agent 概念框架 · 感知、大脑与行动](../architecture/survey-agent-perception-brain-action/README.md) | [大脑](svg/tabler-brain.svg) · [数据库](svg/tabler-database.svg) · [聊天机器人](svg/tabler-message-chatbot.svg) · [回环箭头](svg/tabler-arrow-loop-right.svg) |
 | [自主 Agent 统一框架 · 四列模块分解](../architecture/survey-autonomous-agent-modules/README.md) | [用户](svg/tabler-user.svg) · [数据库](svg/tabler-database.svg) · [大脑](svg/tabler-brain.svg) · [目标](svg/tabler-target.svg) |
 | [MLLM 统一架构 · 模态接口与连接器对照](../architecture/survey-mllm-connector-framework/README.md) | [ViT 编码器块](svg/vit-encoder-block.svg) · [条件嵌入模块](svg/dit-embed.svg) · [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [图像](svg/tabler-photo.svg) · [文本文件](svg/tabler-file-text.svg) |
+| [PINO · 数据损失与偏微分方程残差联合训练架构](../architecture/pino-physics-informed-neural-operator/README.md) | [函数运算](svg/tabler-math-function.svg) · [函数](svg/tabler-function.svg) · [损失计算模块](svg/security-loss-calculation.svg) · [加法节点](svg/task5-add.svg) · [模型层堆叠](svg/bioicons-model-layers.svg) |
+| [AutoGaze · 把图像块选择、停止条件和训练阶段画在一行](../architecture/autogaze-patch-selection-training/README.md) | [四格网格](svg/tabler-layout-grid.svg) · [右箭头](svg/tabler-arrow-right.svg) |
+| [SpectralMoE · 在两条主干之间展开双门控融合](../architecture/spectralmoe-dual-gated-fusion/README.md) | [分流箭头](svg/tabler-arrows-split.svg) · [汇合箭头](svg/tabler-arrows-join.svg) |
+| [MV3DIS · 用三维投影串起多视角掩码](../architecture/mv3dis-multiview-mask-matching/README.md) | [点阵](svg/tabler-grid-dots.svg) · [图像](svg/tabler-photo.svg) |
+| [CPS-Prompt · 对照提示参数与分类器的训练输入](../architecture/cps-prompt-sampling-decoupled-training/README.md) | [点阵](svg/tabler-grid-dots.svg) · [分流箭头](svg/tabler-arrows-split.svg) |
+| [FLARE · 从操作失败分流到重试与复位](../architecture/flare-failure-recovery-loop/README.md) | [分流箭头](svg/tabler-arrows-split.svg) · [汇合箭头](svg/tabler-arrows-join.svg) |
+| [IPRO · 把人脸奖励接回视频生成过程](../architecture/ipro-identity-reward-video/README.md) | [相机](svg/tabler-camera.svg) · [右箭头](svg/tabler-arrow-right.svg) |
+| [代理锚点 · 用两种输出分辨率解释高斯渲染](../architecture/compact-proxy-anchors-resolution/README.md) | [四格网格](svg/tabler-layout-grid.svg) · [点阵](svg/tabler-grid-dots.svg) |
+| [InternVideo-Next · 两阶段预训练的监督信号](../architecture/internvideo-next-two-stage-pretraining/README.md) | [四格网格](svg/tabler-layout-grid.svg) · [堆叠](svg/tabler-stack.svg) |
+| [FPRL · 从内镜单帧的关注区域到跨帧预测](../architecture/fprl-endoscopic-static-temporal-features/README.md) | [聚焦](svg/tabler-focus.svg) · [图像](svg/tabler-photo.svg) |
+| [HypDFS · 对照缺陷特征合成的训练与评估](../architecture/hypdfs-defect-feature-synthesis/README.md) | [点线图符号](svg/tabler-chart-dots.svg) · [目标](svg/tabler-target.svg) |
+| [DVAR · 用两条路径说明多尺度图像超分辨率](../architecture/dvar-multiscale-super-resolution/README.md) | [堆叠](svg/tabler-stack.svg) · [图像](svg/tabler-photo.svg) |
+| [GraviAlign · 用两组分布解释视频文本匹配评分](../architecture/gravialign-video-text-distributions/README.md) | [点线图符号](svg/tabler-chart-dots.svg) · [水平双向箭头](svg/tabler-arrows-right-left.svg) |
+| [LoFA · 从响应图预测到个性化低秩权重](../architecture/lofa-response-map-to-weights/README.md) | [四格网格](svg/tabler-layout-grid.svg) · [右箭头](svg/tabler-arrow-right.svg) |
+| [POLAR · 两路输入如何决定深度标定系数](../architecture/polar-radar-metric-depth/README.md) | [汇合箭头](svg/tabler-arrows-join.svg) · [堆叠](svg/tabler-stack.svg) |
+| [DynaVid · 先生成运动，再用运动引导视频生成](../architecture/dynavid-motion-guided-generation/README.md) | [相机](svg/tabler-camera.svg) · [右箭头](svg/tabler-arrow-right.svg) |
 | [MemoryVLA · 感知认知记忆库与扩散动作网络](../architecture/memoryvla-perceptual-cognitive-architecture/README.md) | [ViT 编码器块](svg/vit-encoder-block.svg) · [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [数据库](svg/tabler-database.svg) · [回环箭头](svg/tabler-arrow-loop-right.svg) |
 | [DiT · 整体主干与三种条件注入模块](../architecture/dit-architecture/README.md) | [Self attention 块](svg/lightglue-self-attention.svg) · [残差加法节点](svg/lightglue-residual-add.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) · [单层特征块](svg/rust-feature-tile.svg) · [乘法节点](svg/task5-multiply.svg) · [加法节点](svg/task5-add.svg) · [Patchify 图像分块模块](svg/dit-patchify.svg) · [条件嵌入模块](svg/dit-embed.svg) · [DiT block 模块](svg/dit-block.svg) · [线性映射与形状重排](svg/dit-linear-reshape.svg) · [LayerNorm 模块](svg/dit-layer-norm.svg) · [带噪潜变量块](svg/dit-noised-latent.svg) · [时间步条件块](svg/dit-timestep.svg) · [类别条件块](svg/dit-class-condition.svg) · [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [逐位置前馈网络模块](svg/dit-feed-forward.svg) · [条件缩放与平移模块](svg/dit-scale-shift.svg) · [DiT 残差加法节点](svg/dit-residual-add.svg) |
 | [SD3 · 双模态主干与 MM-DiT block 展开](../architecture/sd3-mmdit-architecture/README.md) | [Self attention 块](svg/lightglue-self-attention.svg) · [残差加法节点](svg/lightglue-residual-add.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) · [单层特征块](svg/rust-feature-tile.svg) · [拼接节点](svg/task5-concat.svg) · [乘法节点](svg/task5-multiply.svg) · [文本文件](svg/tabler-file-text.svg) · [MM-DiT block 模块](svg/sd3-mmdit-block.svg) · [条件 MLP 模块](svg/sd3-conditioning-mlp.svg) · [图像潜变量分块模块](svg/sd3-patching.svg) · [条件调制模块](svg/sd3-modulation.svg) |
@@ -168,6 +201,19 @@
 | [MetaAI · 从电流扩散 Transformer 展开两种注意力](../architecture/metaai-spatial-frequency-transformer/README.md) | [Patchify 图像分块模块](svg/dit-patchify.svg) · [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [条件缩放与平移模块](svg/dit-scale-shift.svg) |
 | [LaVer · 视觉全注意力与文本因果注意力](../architecture/laver-mixed-attention/README.md) |  |
 | [LaVer · 二维旋转位置编码](../architecture/laver-2d-rope/README.md) |  |
+| [FNO · 傅里叶神经算子整体架构与频域层展开](../architecture/fno-fourier-neural-operator/README.md) | [正弦信号](svg/tabler-wave-sine.svg) · [函数运算](svg/tabler-math-function.svg) · [加法节点](svg/task5-add.svg) · [FC + ReLU 模块](svg/task5-fc-relu.svg) · [模型层堆叠](svg/bioicons-model-layers.svg) |
+| [DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构](../architecture/deeponet-branch-trunk-architecture/README.md) | [函数](svg/tabler-function.svg) · [函数运算](svg/tabler-math-function.svg) · [乘法节点](svg/task5-multiply.svg) · [FC + ReLU 模块](svg/task5-fc-relu.svg) · [模型层堆叠](svg/bioicons-model-layers.svg) |
+| [F-FNO · 可分离轴向傅里叶算子层与变形映射架构](../architecture/ffno-factorized-fourier-layer/README.md) | [正弦信号](svg/tabler-wave-sine.svg) · [逐位置前馈网络模块](svg/dit-feed-forward.svg) · [DiT 残差加法节点](svg/dit-residual-add.svg) · [加法节点](svg/task5-add.svg) · [功能模块](svg/isoflow-function-module.svg) |
+| [GNOT · 异构多输入归一化注意力与几何门控算子架构](../architecture/gnot-general-neural-operator-transformer/README.md) | [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [逐位置前馈网络模块](svg/dit-feed-forward.svg) · [DiT 残差加法节点](svg/dit-residual-add.svg) · [编码器块](svg/rust-encoder.svg) · [乘法节点](svg/task5-multiply.svg) · [点阵](svg/tabler-grid-dots.svg) |
+| [CNO · 带限函数空间改进 U-Net 卷积神经算子架构](../architecture/cno-convolutional-neural-operator/README.md) | [多尺度特征堆叠](svg/task5-feature-pyramid.svg) · [拼接节点](svg/task5-concat.svg) · [上采样节点](svg/task5-upsample.svg) · [卷积连接](svg/bioicons-convolutional-network.svg) · [自编码器](svg/bioicons-autoencoder.svg) |
+| [GINO · 不规则三维几何与规则潜网格混合算子架构](../architecture/gino-geometry-informed-neural-operator/README.md) | [三维坐标物体](svg/tabler-cube-3d-sphere.svg) · [四格网格](svg/tabler-layout-grid.svg) · [点阵](svg/tabler-grid-dots.svg) · [编码器块](svg/rust-encoder.svg) · [解码器块](svg/rust-decoder.svg) · [立方体](svg/isoflow-cube.svg) |
+| [Transolver · 物理感知切片注意力算子层架构](../architecture/transolver-physics-attention-layer/README.md) | [LayerNorm 模块](svg/dit-layer-norm.svg) · [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [逐位置前馈网络模块](svg/dit-feed-forward.svg) · [DiT 残差加法节点](svg/dit-residual-add.svg) · [线性映射与形状重排](svg/dit-linear-reshape.svg) · [立方体](svg/isoflow-cube.svg) |
+| [Transolver++ · 本征物理态自适应切片与三维流场可视化](../architecture/transolver-pp-eidetic-physics-attention/README.md) | [LayerNorm 模块](svg/dit-layer-norm.svg) · [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [逐位置前馈网络模块](svg/dit-feed-forward.svg) · [DiT 残差加法节点](svg/dit-residual-add.svg) · [三维坐标物体](svg/tabler-cube-3d-sphere.svg) · [块](svg/isoflow-block.svg) |
+| [GaussianVision · 从二维高斯图像表示到视觉语言模型](../architecture/gaussianvision-splat-input-architecture/README.md) | [点阵](svg/tabler-grid-dots.svg) · [堆叠](svg/tabler-stack.svg) |
+| [TAS-LoRA · 从专家混合展开子网路由器](../architecture/tas-lora-expert-router/README.md) | [分流箭头](svg/tabler-arrows-split.svg) · [堆叠](svg/tabler-stack.svg) |
+| [DepthSAM · 定位稀疏专家适配与几何语义融合](../architecture/depthsam-geometric-semantic-fusion/README.md) | [分流箭头](svg/tabler-arrows-split.svg) · [汇合箭头](svg/tabler-arrows-join.svg) |
+| [ScaleEdit · 将高分辨率细节注入编辑轨迹](../architecture/scaleedit-detail-transfer/README.md) | [汇合箭头](svg/tabler-arrows-join.svg) · [变换](svg/tabler-transform.svg) |
+| [HyperGaussians · 在人脸渲染流程中定位表示变化](../architecture/hypergaussians-avatar-offsets/README.md) | [水平双向箭头](svg/tabler-arrows-right-left.svg) · [相机](svg/tabler-camera.svg) |
 | [D2L · Transformer 编码器与解码器](../architecture/d2l-transformer/README.md) | [Self attention 块](svg/lightglue-self-attention.svg) · [残差加法节点](svg/lightglue-residual-add.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) · [单层特征块](svg/rust-feature-tile.svg) · [编码器块](svg/rust-encoder.svg) · [解码器块](svg/rust-decoder.svg) |
 | [D2L · Vision Transformer](../architecture/d2l-vit/README.md) | [Self attention 块](svg/lightglue-self-attention.svg) · [残差加法节点](svg/lightglue-residual-add.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) · [单层特征块](svg/rust-feature-tile.svg) · [多通道彩色张量](svg/task5-rgb-tensor.svg) |
 | [D2L · 编码器—解码器](../architecture/d2l-encoder-decoder/README.md) | [编码器块](svg/rust-encoder.svg) · [解码器块](svg/rust-decoder.svg) · [特征表示堆叠](svg/rust-feature-stack.svg) · [右向流程箭头](svg/rust-arrow-right.svg) |

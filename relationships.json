@@ -4,6 +4,25 @@
   "groups": {
     "teaser": [
       {
+        "id": "highlights",
+        "title": "全文成果总览 · Highlights",
+        "description": "按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。 想把已有方法的局限、本文方法与跨任务结果放在同一张图里，可看 AnyMo。",
+        "figures": [
+          "anymo-methods-and-results",
+          "riddled-basins-outcome-uncertainty",
+          "graphcast-forecast-scorecard",
+          "kan-paper-overview",
+          "dinov2-eight-task-scaling",
+          "moment-five-task-radar",
+          "clip-dataset-score-differences",
+          "yolov10-latency-size-accuracy",
+          "speedy-splat-quality-cost",
+          "tirex-forecast-behavior",
+          "creward-benchmark-model-applications",
+          "mac-clip-robustness-time-memory"
+        ]
+      },
+      {
         "id": "comparison",
         "title": "方法与范式对照",
         "figures": [
@@ -24,7 +43,9 @@
           "dpo-comparison",
           "k-lora",
           "rayder-concept",
-          "survey-graph-foundation-paradigm"
+          "survey-graph-foundation-paradigm",
+          "shape-of-you-geometric-correspondence",
+          "invad-reconstruction-inversion"
         ]
       },
       {
@@ -124,6 +145,9 @@
         "id": "framework",
         "title": "整体方法与训练流程",
         "figures": [
+          "anymo-surface-imu-simulation",
+          "anymo-cross-view-pretraining",
+          "anymo-instruction-tuning-inference",
           "flashtrace-span-recursive-attribution",
           "tokengeist-refund-provenance-trace",
           "vtrace-multihop-visual-attribution",
@@ -162,7 +186,23 @@
           "blip2-bridge-framework",
           "survey-agent-perception-brain-action",
           "survey-autonomous-agent-modules",
-          "survey-mllm-connector-framework"
+          "survey-mllm-connector-framework",
+          "pino-physics-informed-neural-operator",
+          "autogaze-patch-selection-training",
+          "spectralmoe-dual-gated-fusion",
+          "mv3dis-multiview-mask-matching",
+          "cps-prompt-sampling-decoupled-training",
+          "flare-failure-recovery-loop",
+          "ipro-identity-reward-video",
+          "compact-proxy-anchors-resolution",
+          "internvideo-next-two-stage-pretraining",
+          "fprl-endoscopic-static-temporal-features",
+          "hypdfs-defect-feature-synthesis",
+          "dvar-multiscale-super-resolution",
+          "gravialign-video-text-distributions",
+          "lofa-response-map-to-weights",
+          "polar-radar-metric-depth",
+          "dynavid-motion-guided-generation"
         ]
       },
       {
@@ -185,7 +225,20 @@
           "3detr-architecture",
           "metaai-spatial-frequency-transformer",
           "laver-mixed-attention",
-          "laver-2d-rope"
+          "laver-2d-rope",
+          "fno-fourier-neural-operator",
+          "deeponet-branch-trunk-architecture",
+          "ffno-factorized-fourier-layer",
+          "gnot-general-neural-operator-transformer",
+          "cno-convolutional-neural-operator",
+          "gino-geometry-informed-neural-operator",
+          "transolver-physics-attention-layer",
+          "transolver-pp-eidetic-physics-attention",
+          "gaussianvision-splat-input-architecture",
+          "tas-lora-expert-router",
+          "depthsam-geometric-semantic-fusion",
+          "scaleedit-detail-transfer",
+          "hypergaussians-avatar-offsets"
         ]
       },
       {
@@ -351,6 +404,12 @@
     [
       "metaai-current-diffusion-design-overview",
       "metaai-spatial-frequency-transformer"
+    ],
+    [
+      "anymo-methods-and-results",
+      "anymo-surface-imu-simulation",
+      "anymo-cross-view-pretraining",
+      "anymo-instruction-tuning-inference"
     ],
     [
       "laver-mixed-attention",
@@ -1303,6 +1362,219 @@
       "dit-patchify",
       "dit-self-attention",
       "dit-scale-shift"
+    ],
+    "fno-fourier-neural-operator": [
+      "tabler-wave-sine",
+      "tabler-math-function",
+      "task5-add",
+      "task5-fc-relu",
+      "bioicons-model-layers"
+    ],
+    "deeponet-branch-trunk-architecture": [
+      "tabler-function",
+      "tabler-math-function",
+      "task5-multiply",
+      "task5-fc-relu",
+      "bioicons-model-layers"
+    ],
+    "pino-physics-informed-neural-operator": [
+      "tabler-math-function",
+      "tabler-function",
+      "security-loss-calculation",
+      "task5-add",
+      "bioicons-model-layers"
+    ],
+    "ffno-factorized-fourier-layer": [
+      "tabler-wave-sine",
+      "dit-feed-forward",
+      "dit-residual-add",
+      "task5-add",
+      "isoflow-function-module"
+    ],
+    "gnot-general-neural-operator-transformer": [
+      "dit-self-attention",
+      "dit-feed-forward",
+      "dit-residual-add",
+      "rust-encoder",
+      "task5-multiply",
+      "tabler-grid-dots"
+    ],
+    "cno-convolutional-neural-operator": [
+      "task5-feature-pyramid",
+      "task5-concat",
+      "task5-upsample",
+      "bioicons-convolutional-network",
+      "bioicons-autoencoder"
+    ],
+    "gino-geometry-informed-neural-operator": [
+      "tabler-cube-3d-sphere",
+      "tabler-layout-grid",
+      "tabler-grid-dots",
+      "rust-encoder",
+      "rust-decoder",
+      "isoflow-cube"
+    ],
+    "transolver-physics-attention-layer": [
+      "dit-layer-norm",
+      "dit-self-attention",
+      "dit-feed-forward",
+      "dit-residual-add",
+      "dit-linear-reshape",
+      "isoflow-cube"
+    ],
+    "transolver-pp-eidetic-physics-attention": [
+      "dit-layer-norm",
+      "dit-self-attention",
+      "dit-feed-forward",
+      "dit-residual-add",
+      "tabler-cube-3d-sphere",
+      "isoflow-block"
+    ],
+    "graphcast-forecast-scorecard": [
+      "tabler-chart-line",
+      "tabler-chart-grid-dots"
+    ],
+    "kan-paper-overview": [
+      "tabler-chart-line",
+      "tabler-chart-infographic"
+    ],
+    "dinov2-eight-task-scaling": [
+      "tabler-chart-scatter",
+      "tabler-chart-line"
+    ],
+    "moment-five-task-radar": [
+      "tabler-chart-infographic"
+    ],
+    "clip-dataset-score-differences": [
+      "tabler-chart-bar"
+    ],
+    "yolov10-latency-size-accuracy": [
+      "tabler-chart-line",
+      "tabler-chart-scatter"
+    ],
+    "speedy-splat-quality-cost": [
+      "tabler-photo",
+      "tabler-camera"
+    ],
+    "tirex-forecast-behavior": [
+      "tabler-chart-line",
+      "tabler-chart-area"
+    ],
+    "riddled-basins-outcome-uncertainty": [
+      "tabler-chart-line",
+      "tabler-chart-scatter"
+    ],
+    "anymo-methods-and-results": [
+      "tabler-chart-infographic",
+      "tabler-arrow-down"
+    ],
+    "anymo-surface-imu-simulation": [
+      "tabler-wave-sine",
+      "tabler-graph"
+    ],
+    "anymo-cross-view-pretraining": [
+      "tabler-graph",
+      "lightglue-assignment-matrix"
+    ],
+    "anymo-instruction-tuning-inference": [
+      "tabler-arrows-split",
+      "lightglue-assignment-matrix"
+    ],
+    "creward-benchmark-model-applications": [
+      "tabler-chart-bar",
+      "tabler-photo"
+    ],
+    "mac-clip-robustness-time-memory": [
+      "tabler-clock",
+      "tabler-layout-grid"
+    ],
+    "shape-of-you-geometric-correspondence": [
+      "tabler-grid-dots",
+      "tabler-arrows-right-left"
+    ],
+    "autogaze-patch-selection-training": [
+      "tabler-layout-grid",
+      "tabler-arrow-right"
+    ],
+    "spectralmoe-dual-gated-fusion": [
+      "tabler-arrows-split",
+      "tabler-arrows-join"
+    ],
+    "mv3dis-multiview-mask-matching": [
+      "tabler-grid-dots",
+      "tabler-photo"
+    ],
+    "cps-prompt-sampling-decoupled-training": [
+      "tabler-grid-dots",
+      "tabler-arrows-split"
+    ],
+    "invad-reconstruction-inversion": [
+      "tabler-arrows-right-left",
+      "tabler-chart-dots"
+    ],
+    "flare-failure-recovery-loop": [
+      "tabler-arrows-split",
+      "tabler-arrows-join"
+    ],
+    "gaussianvision-splat-input-architecture": [
+      "tabler-grid-dots",
+      "tabler-stack"
+    ],
+    "ipro-identity-reward-video": [
+      "tabler-camera",
+      "tabler-arrow-right"
+    ],
+    "compact-proxy-anchors-resolution": [
+      "tabler-layout-grid",
+      "tabler-grid-dots"
+    ],
+    "tas-lora-expert-router": [
+      "tabler-arrows-split",
+      "tabler-stack"
+    ],
+    "internvideo-next-two-stage-pretraining": [
+      "tabler-layout-grid",
+      "tabler-stack"
+    ],
+    "fprl-endoscopic-static-temporal-features": [
+      "tabler-focus",
+      "tabler-photo"
+    ],
+    "hypdfs-defect-feature-synthesis": [
+      "tabler-chart-dots",
+      "tabler-target"
+    ],
+    "depthsam-geometric-semantic-fusion": [
+      "tabler-arrows-split",
+      "tabler-arrows-join"
+    ],
+    "dvar-multiscale-super-resolution": [
+      "tabler-stack",
+      "tabler-photo"
+    ],
+    "gravialign-video-text-distributions": [
+      "tabler-chart-dots",
+      "tabler-arrows-right-left"
+    ],
+    "scaleedit-detail-transfer": [
+      "tabler-arrows-join",
+      "tabler-transform"
+    ],
+    "lofa-response-map-to-weights": [
+      "tabler-layout-grid",
+      "tabler-arrow-right"
+    ],
+    "polar-radar-metric-depth": [
+      "tabler-arrows-join",
+      "tabler-stack"
+    ],
+    "dynavid-motion-guided-generation": [
+      "tabler-camera",
+      "tabler-arrow-right"
+    ],
+    "hypergaussians-avatar-offsets": [
+      "tabler-arrows-right-left",
+      "tabler-camera"
     ],
     "laver-mixed-attention": [],
     "laver-2d-rope": []

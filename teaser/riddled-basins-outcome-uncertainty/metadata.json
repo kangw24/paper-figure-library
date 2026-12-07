@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "riddled-basins-outcome-uncertainty",
+  "title": "分形吸引域 · 逐级放大后用一个指数概括训练结局",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "teaser",
+    "riddled-basins",
+    "initialization",
+    "reproducibility",
+    "highlight",
+    "results-overview"
+  ],
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "从白色十字处逐级放大，蓝橙两种训练结局在细尺度上仍然交错。下方用不确定比例的拟合和 A／B 分岔示意，解释提高初始化精度能改善多少可预测性。",
+  "publication": {
+    "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+    "venue": "Nature Machine Intelligence",
+    "year": 2026,
+    "published_date": "2026-11-05",
+    "presentation": "journal-article",
+    "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+    "source_version": "version of record"
+  },
+  "curation": {
+    "why_selected": "先让读者在放大图中发现现象，再用一个有定义的统计量回答“变化有多大”。右下角把同一个问题译成两个可能的训练结局，适合用作引言的成果总览。",
+    "reading_order": "a 从左侧大图出发，顺着箭头依次看 ×10、×10³、×10⁵，再看黑框引出的点状细节。b 的横轴是扰动尺度 ε，纵轴是训练结局改变的比例 f(ε)。在此取样下，拟合指数为 0.0050 ± 0.0006，曲线随尺度变化很缓慢。",
+    "layout_family": "引线与局部展开",
+    "panel_count": 2,
+    "panel_labels": "a、b"
+  },
+  "source": {
+    "authors": [
+      "Andrew Ly",
+      "Pulin Gong"
+    ],
+    "urls": [
+      "https://doi.org/10.1038/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+      "https://www.nature.com/articles/s42256-026-01336-3/figures/1",
+      "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig1_HTML.png"
+    ],
+    "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+    "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+    "full_pdf_bytes": 7466217,
+    "page_number": 2,
+    "figure_number": 1,
+    "crop_bbox_pt": [
+      116,
+      48,
+      487,
+      330
+    ],
+    "coordinate_system": "PDF points from top left",
+    "published_image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig1_HTML.png",
+    "published_image_sha256": "cdd70c71d92757f736e81fa8ac775a408ed9b0679e685f0ace2a2d08e99ce5be",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "status": "publication-license",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+    "scope": [
+      "publisher.png",
+      "figure.pdf",
+      "figure.svg",
+      "preview.png"
+    ],
+    "note": "正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "embedded_raster_images": 5,
+    "pdf_drawing_objects": 57,
+    "editable_text": true,
+    "pdf_text_words": 34,
+    "notes": [
+      "PDF 保留原有文字对象与绘图路径。SVG 文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "原样保存正式版网页图像。",
+    "PyMuPDF clip_to_rect 删除单图以外内容，设置 cropbox，清理后导出 PDF。",
+    "由单图 PDF 等比例渲染 PNG 并转换 SVG，SVG 文字转为轮廓。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-07",
+  "related_illustration": {
+    "path": "article-illustration.png",
+    "source_kind": "user-supplied-image",
+    "related_article_url": "https://mp.weixin.qq.com/s/w9o-NrNiTSvp3_6U04dvZA",
+    "attribution": "待核实",
+    "license_status": "未确认",
+    "description": "读者提供的报道配图，单独保存，不计入期刊图数。"
+  },
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 575,
+      "sha256": "10edadea3a8aac102c6297f099d9385a1816d0fbf029a2df4b23539e4fda24ed"
+    },
+    {
+      "path": "article-illustration.png",
+      "bytes": 898124,
+      "sha256": "4013e6ce4452c4a8d6fd5e3dbb582b611d6750d3e55a3c135ed5fb17116a6564"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 642290,
+      "sha256": "3ce1905ecd5910f63136a27befad5538cab9f23c25fad33c5dc93b3d99485de3"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 654079,
+      "sha256": "d958f3d258dd5df4db5a25fc9d6041d0679c19eeae258fd5033da34257ddef7a"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 1117509,
+      "sha256": "0d1ab59b2ae1004f4713599c8e17c20c357812ae9f536932cec1899720e01ed0"
+    },
+    {
+      "path": "publisher.png",
+      "bytes": 2564681,
+      "sha256": "cdd70c71d92757f736e81fa8ac775a408ed9b0679e685f0ace2a2d08e99ce5be"
+    }
+  ]
+}

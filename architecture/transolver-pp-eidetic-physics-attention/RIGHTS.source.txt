@@ -1,0 +1,9 @@
+Paper: Transolver++: An Accurate Neural Solver for PDEs on Million-Scale Geometries
+Authors: Luo, Huakun, Wu, Haixu, Zhou, Hang, Xing, Lanxiang, Di, Yichen, Wang, Jianmin, Long, Mingsheng
+Source version: 2502.02414v2
+Archive: https://arxiv.org/src/2502.02414v2
+Member: fig/eidetic_state.pdf
+Original SHA256: 5a68bcbfe1b60841bdf345a412348436b1ad85cd7029c4aaf6f49c107cbb6697
+Declared article license: https://creativecommons.org/licenses/by/4.0/
+所收录 arXiv 版本声明 CC BY 4.0 许可；复用或改编时须保留原作者署名、来源链接并注明修改。
+Author originals retain their exact source bytes. No redrawing or generated replacement art.

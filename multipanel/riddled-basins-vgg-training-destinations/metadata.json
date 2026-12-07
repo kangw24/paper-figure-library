@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "riddled-basins-vgg-training-destinations",
+  "title": "VGG-12 · 从训练轨迹到局部归宿图",
+  "category": "multipanel",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "multipanel",
+    "riddled-basins",
+    "initialization",
+    "reproducibility",
+    "multi-panel"
+  ],
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "上方把 VGG-12 的训练轨迹投影到三维，并用颜色标记训练轮次。下方依次呈现全部归宿、一个目标子空间和红点附近的放大图。",
+  "publication": {
+    "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+    "venue": "Nature Machine Intelligence",
+    "year": 2026,
+    "published_date": "2026-11-05",
+    "presentation": "journal-article",
+    "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+    "source_version": "version of record"
+  },
+  "curation": {
+    "why_selected": "类别多到无法逐一辨认时，用彩色图概括归宿数量，再围绕一个有物理含义的问题做二值筛选。红点保留放大位置，让读者能沿着底部三幅图走完比较。",
+    "reading_order": "a 的三个投影面用深浅显示轨迹经过的频次。b 用颜色区分 1,772 个训练归宿。c 沿用同一切片，将趋向选定不变子空间的位置标为黑色，其余标白。d 在 c 的红点周围重新取样，细看不同归宿如何交错。",
+    "layout_family": "同一对象的多种证据",
+    "panel_count": 4,
+    "panel_labels": "a–d"
+  },
+  "source": {
+    "authors": [
+      "Andrew Ly",
+      "Pulin Gong"
+    ],
+    "urls": [
+      "https://doi.org/10.1038/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+      "https://www.nature.com/articles/s42256-026-01336-3/figures/4",
+      "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig4_HTML.png"
+    ],
+    "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+    "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+    "full_pdf_bytes": 7466217,
+    "page_number": 6,
+    "figure_number": 4,
+    "crop_bbox_pt": [
+      110,
+      48,
+      489,
+      379
+    ],
+    "coordinate_system": "PDF points from top left",
+    "published_image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig4_HTML.png",
+    "published_image_sha256": "741e5fc66e47884aea0fac22a22cac3bec58a8783cb1a8712494044fe40db23c",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "status": "publication-license",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+    "scope": [
+      "publisher.png",
+      "figure.pdf",
+      "figure.svg",
+      "preview.png"
+    ],
+    "note": "正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "embedded_raster_images": 5,
+    "pdf_drawing_objects": 19696,
+    "editable_text": true,
+    "pdf_text_words": 67,
+    "notes": [
+      "PDF 保留原有文字对象与绘图路径。SVG 文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "原样保存正式版网页图像。",
+    "PyMuPDF clip_to_rect 删除单图以外内容，设置 cropbox，清理后导出 PDF。",
+    "由单图 PDF 等比例渲染 PNG 并转换 SVG，SVG 文字转为轮廓。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 480,
+      "sha256": "a0b61043dfd2032d00b88d3ee6a10065be8ab0b8d82fe50b72a41866bf122308"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 826652,
+      "sha256": "a944f576cc0b9580bdc1604b842f4c7ddfe3c220bdd192e5a9ac9b9299d51f84"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 3304600,
+      "sha256": "6393d0966d14b3d7d2d13d36552f53277f1beb456160ab2e2bfb81f3a971d425"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 571648,
+      "sha256": "045023e0893a9fc71408fd2062ecbfaf34334fe23b4f26292312e8188bd93566"
+    },
+    {
+      "path": "publisher.png",
+      "bytes": 1145582,
+      "sha256": "741e5fc66e47884aea0fac22a22cac3bec58a8783cb1a8712494044fe40db23c"
+    }
+  ]
+}

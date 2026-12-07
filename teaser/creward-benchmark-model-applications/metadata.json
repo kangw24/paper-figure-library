@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "creward-benchmark-model-applications",
+  "title": "CREward · 将评测基准、奖励模型和应用放在一张图里",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "benchmark",
+    "reward-model",
+    "CVPR",
+    "2026"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "从成对的图像选择出发，交代创造力评测基准 CREBench 的标注来源、奖励模型 CREward 的四种评分，以及怎样用这些评分评估、解释和筛选生成图像。",
+  "publication": {
+    "title": "CREward: A Type-Specific Creativity Reward Model",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2511.19995v2",
+    "evidence_url": "https://github.com/han-j-y/CREward"
+  },
+  "curation": {
+    "figure_subtype": "reward-model",
+    "why_selected": "从成对的图像选择出发，交代创造力评测基准 CREBench 的标注来源、奖励模型 CREward 的四种评分，以及怎样用这些评分评估、解释和筛选生成图像。",
+    "reading_order": "从左下角 (a) 的图像生成读到左上角 (b) 的成对比较。标注者分别判断几何、材质、纹理和整体创造力。中栏 (c) 用一对汽车图像和四色柱展示模型输出。右栏 (d) 把评估、解释和样本筛选各自落到一种读得懂的结果图。",
+    "what_to_borrow": [
+      "如果论文同时贡献数据、模型和应用，可给每项贡献配一个具体产物。这里的成对选择、分项评分和热图各回答一个问题，读者能沿着样例理解复杂流程。"
+    ],
+    "reviewed_from": "视频对应画面、原文图版和作者独立 PDF 的白底 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2511.19995v2",
+    "authors": [
+      "Han, Jiyeon",
+      "Mahdavi-Amiri, Ali",
+      "Zhang, Hao",
+      "Jeong, Haedong"
+    ],
+    "figure_number": 2,
+    "page_number": 2,
+    "urls": [
+      "https://arxiv.org/abs/2511.19995v2",
+      "https://arxiv.org/pdf/2511.19995v2",
+      "https://arxiv.org/src/2511.19995v2",
+      "https://github.com/han-j-y/CREward",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2511.19995v2",
+    "full_pdf_sha256": "fd3c2b88cf32c8cf5276f9d7c4ce00bd3b23a0a5b43ded851fa1afdc9be5cf80",
+    "archive_url": "https://arxiv.org/src/2511.19995v2",
+    "archive_sha256": "4d1faad53da16f2449ae02f648792cfcb9d51681bfce223923b6c306c6abd87d",
+    "archive_member": "figure/main_figure.pdf",
+    "original_sha256": "7f7b73184cd19403689ed7209ffa20eb5f09a4c652333414188c602d236b99f1",
+    "inclusion_member": "sec/1_intro.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2511.19995v2",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在该 arXiv 版本声明 CC BY 4.0。复用时保留署名、论文来源、许可和修改说明。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 40,
+    "pdf_drawing_objects": 256,
+    "pdf_text_words": 126,
+    "notes": [
+      "作者 PDF 保留矢量路径和文字，包含 40 处嵌入位图。"
+    ]
+  },
+  "changes": [
+    "从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。",
+    "由独立 PDF 等比例渲染白底 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 485,
+      "sha256": "204b2318cd8cfcd09a262a3835d2cbdd6a87a5e5d7fcf11f49c3633a6ab8e068"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 60,
+      "sha256": "da621d7453a28bf4236447ffdb939b183ff739a83a2ffc60bb69af0f18f3010c"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 313474,
+      "sha256": "7f7b73184cd19403689ed7209ffa20eb5f09a4c652333414188c602d236b99f1"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 958491,
+      "sha256": "ba4de4507ba3a8663251c676c5ba4f98ac3e2703d555b9885edd700a24167427"
+    }
+  ]
+}

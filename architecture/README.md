@@ -6,13 +6,43 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 整体方法与训练流程 | 39 | [浏览](#framework) |
-| 网络主干与模块展开 | 17 | [浏览](#network) |
+| 整体方法与训练流程 | 58 | [浏览](#framework) |
+| 网络主干与模块展开 | 30 | [浏览](#network) |
 | 基础结构与教材范例 | 16 | [浏览](#tutorial) |
 
 <a id="framework"></a>
 
 ## 整体方法与训练流程
+
+### [AnyMo · 从人体表面的传感器位置读到惯性信号](anymo-surface-imu-simulation/README.md)
+
+人体网格的重影表示连续姿态，虚线将同一身体部位连到局部坐标系，以及该处传感器随时间产生的信号。
+
+NeurIPS 2026 · 会议论文；未核实 Oral
+
+[![预览](anymo-surface-imu-simulation/preview.png)](anymo-surface-imu-simulation/README.md)
+
+[说明与源文件](anymo-surface-imu-simulation/README.md) · [同论文：AnyMo · 从四类方法对照读到三类任务的九项指标](../teaser/anymo-methods-and-results/README.md) · [同论文：AnyMo · 用两种传感器布局画出跨视图预训练](anymo-cross-view-pretraining/README.md) · [同论文：AnyMo · 将指令微调与推理并排画在一张图里](anymo-instruction-tuning-inference/README.md) · [关联元素](anymo-surface-imu-simulation/README.md#关联范例与元素)
+
+### [AnyMo · 用两种传感器布局画出跨视图预训练](anymo-cross-view-pretraining/README.md)
+
+同一段人体运动产生两种传感器布局。绿、蓝两路并排画出完整观测和遮蔽观测，再通过交叉箭头说明如何从一个视图预测另一视图的表示。
+
+NeurIPS 2026 · 会议论文；未核实 Oral
+
+[![预览](anymo-cross-view-pretraining/preview.png)](anymo-cross-view-pretraining/README.md)
+
+[说明与源文件](anymo-cross-view-pretraining/README.md) · [同论文：AnyMo · 从四类方法对照读到三类任务的九项指标](../teaser/anymo-methods-and-results/README.md) · [同论文：AnyMo · 从人体表面的传感器位置读到惯性信号](anymo-surface-imu-simulation/README.md) · [同论文：AnyMo · 将指令微调与推理并排画在一张图里](anymo-instruction-tuning-inference/README.md) · [关联元素](anymo-cross-view-pretraining/README.md#关联范例与元素)
+
+### [AnyMo · 将指令微调与推理并排画在一张图里](anymo-instruction-tuning-inference/README.md)
+
+左半幅画出惯性信号与文本的对比学习、指令微调及其训练目标，右半幅沿用同一个语言模型，展开活动识别、双向检索与动作描述三种用途。
+
+NeurIPS 2026 · 会议论文；未核实 Oral
+
+[![预览](anymo-instruction-tuning-inference/preview.png)](anymo-instruction-tuning-inference/README.md)
+
+[说明与源文件](anymo-instruction-tuning-inference/README.md) · [同论文：AnyMo · 从四类方法对照读到三类任务的九项指标](../teaser/anymo-methods-and-results/README.md) · [同论文：AnyMo · 从人体表面的传感器位置读到惯性信号](anymo-surface-imu-simulation/README.md) · [同论文：AnyMo · 用两种传感器布局画出跨视图预训练](anymo-cross-view-pretraining/README.md) · [关联元素](anymo-instruction-tuning-inference/README.md#关联范例与元素)
 
 ### [FlashTrace · 片段归因与多跳递归追踪](flashtrace-span-recursive-attribution/README.md)
 
@@ -446,6 +476,174 @@ National Science Review 2024 · 期刊论文 · 综述
 
 [说明与源文件](survey-mllm-connector-framework/README.md) · [同论文：多模态大模型发展 · 分段曲线时间线](../teaser/survey-mllm-timeline/README.md) · [关联元素](survey-mllm-connector-framework/README.md#关联范例与元素)
 
+### [PINO · 数据损失与偏微分方程残差联合训练架构](pino-physics-informed-neural-operator/README.md)
+
+以横向主干串联升维算子 P、多层线性积分算子、查询点注入与投影算子 Q，并在右侧以双路损失同时引出数据拟合损失与基于链式法则导数（Dv_L→DQ→Du）的 PDE 方程损失。
+
+ACM/IMS Journal of Data Science 2024 · 期刊论文
+
+**子图组织：** 单区横向流程加右侧双路监督闭环：左侧前向算子主干输出函数 u，右侧并行展开数据损失与显式微分链式求导的方程损失。 原论文 Figure 2。
+
+**整图位图，仅构图参考。**
+
+[![预览](pino-physics-informed-neural-operator/preview.png)](pino-physics-informed-neural-operator/README.md)
+
+[说明与源文件](pino-physics-informed-neural-operator/README.md) · [关联元素](pino-physics-informed-neural-operator/README.md#关联范例与元素)
+
+### [AutoGaze · 把图像块选择、停止条件和训练阶段画在一行](autogaze-patch-selection-training/README.md)
+
+左侧列出同一帧的四种图像块尺度，中间把连续选择画在逐帧时间线上，右侧注明下一 token 预测预训练与强化学习后训练两个阶段。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](autogaze-patch-selection-training/preview.png)](autogaze-patch-selection-training/README.md)
+
+[说明与源文件](autogaze-patch-selection-training/README.md) · [关联元素](autogaze-patch-selection-training/README.md#关联范例与元素)
+
+### [SpectralMoE · 在两条主干之间展开双门控融合](spectralmoe-dual-gated-fusion/README.md)
+
+上方是视觉模型，下方是深度模型，插在两者之间的模块接收两路特征。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](spectralmoe-dual-gated-fusion/preview.png)](spectralmoe-dual-gated-fusion/README.md)
+
+[说明与源文件](spectralmoe-dual-gated-fusion/README.md) · [关联元素](spectralmoe-dual-gated-fusion/README.md#关联范例与元素)
+
+### [MV3DIS · 用三维投影串起多视角掩码](mv3dis-multiview-mask-matching/README.md)
+
+输入点云和逐帧图像后，先构造粗三维分段，再用跨视角一致的掩码细化实例。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](mv3dis-multiview-mask-matching/preview.png)](mv3dis-multiview-mask-matching/README.md)
+
+[说明与源文件](mv3dis-multiview-mask-matching/README.md) · [关联元素](mv3dis-multiview-mask-matching/README.md#关联范例与元素)
+
+### [CPS-Prompt · 对照提示参数与分类器的训练输入](cps-prompt-sampling-decoupled-training/README.md)
+
+左栏解释关键图像块的评分与抽样，右栏并列提示训练和分类器训练两个阶段。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](cps-prompt-sampling-decoupled-training/preview.png)](cps-prompt-sampling-decoupled-training/README.md)
+
+[说明与源文件](cps-prompt-sampling-decoupled-training/README.md) · [关联元素](cps-prompt-sampling-decoupled-training/README.md#关联范例与元素)
+
+### [FLARE · 从操作失败分流到重试与复位](flare-failure-recovery-loop/README.md)
+
+把机器人操作失败的记录、错误分类、数据补充和闭环推理放在同一条流程上。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](flare-failure-recovery-loop/preview.png)](flare-failure-recovery-loop/README.md)
+
+[说明与源文件](flare-failure-recovery-loop/README.md) · [关联元素](flare-failure-recovery-loop/README.md#关联范例与元素)
+
+### [IPRO · 把人脸奖励接回视频生成过程](ipro-identity-reward-video/README.md)
+
+上排把视频去噪、解码和人脸奖励连成回路，下排展开正则项与人脸评分的计算。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](ipro-identity-reward-video/preview.png)](ipro-identity-reward-video/README.md)
+
+[说明与源文件](ipro-identity-reward-video/README.md) · [关联元素](ipro-identity-reward-video/README.md#关联范例与元素)
+
+### [代理锚点 · 用两种输出分辨率解释高斯渲染](compact-proxy-anchors-resolution/README.md)
+
+左侧从代理锚点预测特征，右侧用同一台挖掘机对照低分辨率和高分辨率的渲染过程。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+**整图位图，仅构图参考。**
+
+[![预览](compact-proxy-anchors-resolution/preview.png)](compact-proxy-anchors-resolution/README.md)
+
+[说明与源文件](compact-proxy-anchors-resolution/README.md) · [关联元素](compact-proxy-anchors-resolution/README.md#关联范例与元素)
+
+### [InternVideo-Next · 两阶段预训练的监督信号](internvideo-next-two-stage-pretraining/README.md)
+
+把以像素重建为目标的模型放在左侧，右侧并列展示新方法两个训练阶段的目标和监督来源。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](internvideo-next-two-stage-pretraining/preview.png)](internvideo-next-two-stage-pretraining/README.md)
+
+[说明与源文件](internvideo-next-two-stage-pretraining/README.md) · [关联元素](internvideo-next-two-stage-pretraining/README.md#关联范例与元素)
+
+### [FPRL · 从内镜单帧的关注区域到跨帧预测](fprl-endoscopic-static-temporal-features/README.md)
+
+主图把当前帧与前后帧分成两路，外围三个色块解释自适应遮蔽、时间预测和跨视图特征补全。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+**整图位图，仅构图参考。**
+
+[![预览](fprl-endoscopic-static-temporal-features/preview.png)](fprl-endoscopic-static-temporal-features/README.md)
+
+[说明与源文件](fprl-endoscopic-static-temporal-features/README.md) · [关联元素](fprl-endoscopic-static-temporal-features/README.md#关联范例与元素)
+
+### [HypDFS · 对照缺陷特征合成的训练与评估](hypdfs-defect-feature-synthesis/README.md)
+
+上排从支持集提取缺陷特征，在双曲空间中建模并采样；下排列出处理查询图像时使用的模块。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](hypdfs-defect-feature-synthesis/preview.png)](hypdfs-defect-feature-synthesis/README.md)
+
+[说明与源文件](hypdfs-defect-feature-synthesis/README.md) · [关联元素](hypdfs-defect-feature-synthesis/README.md#关联范例与元素)
+
+### [DVAR · 用两条路径说明多尺度图像超分辨率](dvar-multiscale-super-resolution/README.md)
+
+从同一张低分辨率鹦鹉图像出发，编码器生成条件与起始 token，多尺度自回归分支逐步补全后续尺度。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](dvar-multiscale-super-resolution/preview.png)](dvar-multiscale-super-resolution/README.md)
+
+[说明与源文件](dvar-multiscale-super-resolution/README.md) · [关联元素](dvar-multiscale-super-resolution/README.md#关联范例与元素)
+
+### [GraviAlign · 用两组分布解释视频文本匹配评分](gravialign-video-text-distributions/README.md)
+
+平行的视、文编码器输出高斯分布。右侧放大分布的中心位置与覆盖范围，说明它们如何参与计算匹配分数。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](gravialign-video-text-distributions/preview.png)](gravialign-video-text-distributions/README.md)
+
+[说明与源文件](gravialign-video-text-distributions/README.md) · [关联元素](gravialign-video-text-distributions/README.md#关联范例与元素)
+
+### [LoFA · 从响应图预测到个性化低秩权重](lofa-response-map-to-weights/README.md)
+
+两阶段共享基础模型权重和提示条件。先预测响应图，再将响应信息用于预测完整的 LoRA 权重。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](lofa-response-map-to-weights/preview.png)](lofa-response-map-to-weights/README.md)
+
+[说明与源文件](lofa-response-map-to-weights/README.md) · [关联元素](lofa-response-map-to-weights/README.md#关联范例与元素)
+
+### [POLAR · 两路输入如何决定深度标定系数](polar-radar-metric-depth/README.md)
+
+上路提取图像的相对深度，下路聚合雷达信息。两路特征相遇后产生多项式系数，右侧得到有尺度的深度。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](polar-radar-metric-depth/preview.png)](polar-radar-metric-depth/README.md)
+
+[说明与源文件](polar-radar-metric-depth/README.md) · [关联元素](polar-radar-metric-depth/README.md#关联范例与元素)
+
+### [DynaVid · 先生成运动，再用运动引导视频生成](dynavid-motion-guided-generation/README.md)
+
+左栏把运动生成器和视频生成器串联，右栏放大控制信号如何进入扩散模型。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](dynavid-motion-guided-generation/preview.png)](dynavid-motion-guided-generation/README.md)
+
+[说明与源文件](dynavid-motion-guided-generation/README.md) · [关联元素](dynavid-motion-guided-generation/README.md#关联范例与元素)
+
 
 <a id="network"></a>
 
@@ -618,6 +816,156 @@ Nature Machine Intelligence 2026 · 期刊论文
 [![预览](laver-2d-rope/preview.png)](laver-2d-rope/README.md)
 
 [说明与源文件](laver-2d-rope/README.md) · [同论文：LaVer · 视觉全注意力与文本因果注意力](laver-mixed-attention/README.md) · [关联元素](laver-2d-rope/README.md#关联范例与元素)
+
+### [FNO · 傅里叶神经算子整体架构与频域层展开](fno-fourier-neural-operator/README.md)
+
+上下两面板展开傅里叶神经算子：上行展示升维 P、多层傅里叶算子堆叠与投影 Q 的主干链路，下行局部放大单层内 FFT→低频线性变换 R→IFFT 与局部线性旁路 W 的并行残差结构。
+
+ICLR 2021 · Poster
+
+**子图组织：** 上下两区主干加局部放大：上方横向流水线呈现整体算子映射，下方大圆角框展开单个 Fourier Layer 的双支路计算图。 原论文 Figure 2。
+
+**整图位图，仅构图参考。**
+
+[![预览](fno-fourier-neural-operator/preview.png)](fno-fourier-neural-operator/README.md)
+
+[说明与源文件](fno-fourier-neural-operator/README.md) · [关联元素](fno-fourier-neural-operator/README.md#关联范例与元素)
+
+### [DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构](deeponet-branch-trunk-architecture/README.md)
+
+A–D 四面板纯矢量图：上方以输入/输出函数与采样传感器说明算子学习设定，下方左右并置对比 Stacked 与 Unstacked DeepONet 的 Branch Net / Trunk Net 内积融合结构。
+
+Nature Machine Intelligence 2021 · 期刊论文
+
+**子图组织：** 2×2 四面板网格：A、B 交代函数采样与训练数据设定，C、D 并排对照两种 Branch-Trunk 网络拓扑。 原论文 Figure 1。
+
+[![预览](deeponet-branch-trunk-architecture/preview.png)](deeponet-branch-trunk-architecture/README.md)
+
+[说明与源文件](deeponet-branch-trunk-architecture/README.md) · [关联元素](deeponet-branch-trunk-architecture/README.md#关联范例与元素)
+
+### [F-FNO · 可分离轴向傅里叶算子层与变形映射架构](ffno-factorized-fourier-layer/README.md)
+
+顶行展示不规则网格变形映射 φ_a^-1、升维 P、L 层算子堆叠、投影 Q 与逆变形 φ_a；下方放大第 ℓ 层，将 x/y 轴独立 FFT→模态线性映射 R→IFFT 汇合后接空间域 Feedforward 与残差连接，并附符号图例框。
+
+ICLR 2023 · Poster
+
+**子图组织：** 上下两层结构：顶行全链路端到端数据流并标出张量维度，下方虚线引出单层可分离频域—空间域混合块，右下角配虚线符号表。 原论文 Figure 2。
+
+[![预览](ffno-factorized-fourier-layer/preview.png)](ffno-factorized-fourier-layer/README.md)
+
+[说明与源文件](ffno-factorized-fourier-layer/README.md) · [关联元素](ffno-factorized-fourier-layer/README.md#关联范例与元素)
+
+### [GNOT · 异构多输入归一化注意力与几何门控算子架构](gnot-general-neural-operator-transformer/README.md)
+
+以查询点云为主通道、下方独立编码框汇入向量/几何形状/函数/图边等异构多模态条件（K_i, V_i），在 ×N 注意力块中依次经异构归一化交叉注意力、几何门控多专家 FFN 与归一化自注意力输出目标场特征。
+
+ICML 2023 · 会议论文；未核实 Oral
+
+**子图组织：** 主干加底部异构输入面板：上行展示查询点编码与 ×N 堆叠注意力块，左下角圆角框并排编码多种物理输入条件并向上汇入 Cross-Attention。 原论文 Figure 2。
+
+[![预览](gnot-general-neural-operator-transformer/preview.png)](gnot-general-neural-operator-transformer/README.md)
+
+[说明与源文件](gnot-general-neural-operator-transformer/README.md) · [关联元素](gnot-general-neural-operator-transformer/README.md#关联范例与元素)
+
+### [CNO · 带限函数空间改进 U-Net 卷积神经算子架构](cno-convolutional-neural-operator/README.md)
+
+左中右三区布局：左侧以竖向刻度标识空间分辨率尺度，中间展示带升维 P、投影 Q、多尺度跳跃连接与不变残差块的改进 U-Net 主干，右侧图例统一定义 D/U/I/R/Σ 等带限连续算子原语。
+
+NeurIPS 2023 · 会议论文；未核实 Oral
+
+**子图组织：** 左刻度尺 + 中央多尺度 U-Net 主干 + 右侧算子原语图例栏的三栏结构，用矩形高宽直观编码分辨率与通道数。 原论文 Figure 1。
+
+**整图位图，仅构图参考。**
+
+[![预览](cno-convolutional-neural-operator/preview.png)](cno-convolutional-neural-operator/README.md)
+
+[说明与源文件](cno-convolutional-neural-operator/README.md) · [关联元素](cno-convolutional-neural-operator/README.md#关联范例与元素)
+
+### [GINO · 不规则三维几何与规则潜网格混合算子架构](gino-geometry-informed-neural-operator/README.md)
+
+上下双轨道对应呈现：上行以简洁方框链给出 Input Samples → GNO → FNO → GNO → Prediction 的抽象算子流，下行用真实三维汽车网格、球邻域点云编码、规则三维潜网格与表面压力场预测逐一具象化。
+
+NeurIPS 2023 · 会议论文；未核实 Oral
+
+**子图组织：** 上下双行对齐架构：顶行抽象模块链与底行三维物理几何可视化一一竖向对应。 原论文 Figure 1。
+
+[![预览](gino-geometry-informed-neural-operator/preview.png)](gino-geometry-informed-neural-operator/README.md)
+
+[说明与源文件](gino-geometry-informed-neural-operator/README.md) · [关联元素](gino-geometry-informed-neural-operator/README.md#关联范例与元素)
+
+### [Transolver · 物理感知切片注意力算子层架构](transolver-physics-attention-layer/README.md)
+
+左右两栏呈现 Physics-Attention：左栏以标准 Transformer 块引出多头内部 Slice→Attention for Tokens→Deslice 逻辑结构；右栏用等轴测立体图展开 N×C 网格点经软切片权重聚合为 M 个物理感知 Token、计算线性复杂度注意力后再广播还原的全过程。
+
+ICML 2024 · 会议论文；未核实 Oral
+
+**子图组织：** 左右分栏“二维模块逻辑图 + 三维张量数据流图”：左侧交代 Transformer 块内嵌关系，右侧以等轴测切片可视化物理状态聚类与还原。 原论文 Figure 3。
+
+[![预览](transolver-physics-attention-layer/preview.png)](transolver-physics-attention-layer/README.md)
+
+[说明与源文件](transolver-physics-attention-layer/README.md) · [关联元素](transolver-physics-attention-layer/README.md#关联范例与元素)
+
+### [Transolver++ · 本征物理态自适应切片与三维流场可视化](transolver-pp-eidetic-physics-attention/README.md)
+
+三面板联合展示架构改进与物理机理验证：(a) 以红框高亮 Eidetic Slice 内部的 Ada-Temp 与 Rep-Slice 增量改动，(b) 在三维整车上对比 Transolver 与 Transolver++ 切片权重分布，(c) 结合局部曲线插图对比慢变区与快变区的物理量变化率。
+
+ICML 2025 · Poster
+
+**子图组织：** 左中右三面板：(a) 层级递进展开的架构改进框图，(b) 上下对比的 3D 切片权重网格，(c) 3D 表面热力图叠加双放大曲线插图。 原论文 Figure 2。
+
+[![预览](transolver-pp-eidetic-physics-attention/preview.png)](transolver-pp-eidetic-physics-attention/README.md)
+
+[说明与源文件](transolver-pp-eidetic-physics-attention/README.md) · [关联元素](transolver-pp-eidetic-physics-attention/README.md#关联范例与元素)
+
+### [GaussianVision · 从二维高斯图像表示到视觉语言模型](gaussianvision-splat-input-architecture/README.md)
+
+上排交代图像如何表示为二维高斯，以及这种输入如何接入模型；下排放大适配后的 CLIP 结构。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](gaussianvision-splat-input-architecture/preview.png)](gaussianvision-splat-input-architecture/README.md)
+
+[说明与源文件](gaussianvision-splat-input-architecture/README.md) · [关联元素](gaussianvision-splat-input-architecture/README.md#关联范例与元素)
+
+### [TAS-LoRA · 从专家混合展开子网路由器](tas-lora-expert-router/README.md)
+
+左边画出低秩适配专家与预训练权重的关系，右边把为各个 Transformer 块分配专家权重的路由器展开。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](tas-lora-expert-router/preview.png)](tas-lora-expert-router/README.md)
+
+[说明与源文件](tas-lora-expert-router/README.md) · [关联元素](tas-lora-expert-router/README.md#关联范例与元素)
+
+### [DepthSAM · 定位稀疏专家适配与几何语义融合](depthsam-geometric-semantic-fusion/README.md)
+
+从冻结的深度模型开始，左部展开放入编码器的稀疏专家适配器，中部画出多尺度融合，右部画出空间与频率细化模块。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](depthsam-geometric-semantic-fusion/preview.png)](depthsam-geometric-semantic-fusion/README.md)
+
+[说明与源文件](depthsam-geometric-semantic-fusion/README.md) · [关联元素](depthsam-geometric-semantic-fusion/README.md#关联范例与元素)
+
+### [ScaleEdit · 将高分辨率细节注入编辑轨迹](scaleedit-detail-transfer/README.md)
+
+左侧并列源图和编辑轨迹，标出传递函数的优化与使用位置。右侧展开它如何作用于模型的中间特征。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](scaleedit-detail-transfer/preview.png)](scaleedit-detail-transfer/README.md)
+
+[说明与源文件](scaleedit-detail-transfer/README.md) · [关联元素](scaleedit-detail-transfer/README.md#关联范例与元素)
+
+### [HyperGaussians · 在人脸渲染流程中定位表示变化](hypergaussians-avatar-offsets/README.md)
+
+从人脸的规范空间位置与表情编码出发，沿用原有流程，在渲染前并列画出高维高斯和直接预测偏移的两种路径。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](hypergaussians-avatar-offsets/preview.png)](hypergaussians-avatar-offsets/README.md)
+
+[说明与源文件](hypergaussians-avatar-offsets/README.md) · [关联元素](hypergaussians-avatar-offsets/README.md#关联范例与元素)
 
 
 <a id="tutorial"></a>

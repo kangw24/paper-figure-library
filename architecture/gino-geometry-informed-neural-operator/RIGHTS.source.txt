@@ -1,0 +1,9 @@
+Paper: Geometry-Informed Neural Operator for Large-Scale 3D PDEs
+Authors: Li, Zongyi, Kovachki, Nikola Borislavov, Choy, Chris, Li, Boyi, Kossaifi, Jean, Otta, Shourya Prakash, Nabian, Mohammad Amin, Stadler, Maximilian, Hundt, Christian, Azizzadenesheli, Kamyar, Anandkumar, Anima
+Source version: 2309.00583v1
+Archive: https://arxiv.org/src/2309.00583v1
+Member: Figs/main_fig.pdf
+Original SHA256: 0ddcfe6f17789bad1f89909b65130f4fdbd2e46bb82ecb2e763fe7b4f9e1ff5a
+Declared article license: https://arxiv.org/licenses/nonexclusive-distrib/1.0/
+所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。
+Author originals retain their exact source bytes. No redrawing or generated replacement art.

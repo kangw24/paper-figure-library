@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "gino-geometry-informed-neural-operator",
+  "title": "GINO · 不规则三维几何与规则潜网格混合算子架构",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "neural-operator",
+    "pde",
+    "3d-geometry",
+    "graph-operator",
+    "fno",
+    "pdf",
+    "svg"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "上下双轨道对应呈现：上行以简洁方框链给出 Input Samples → GNO → FNO → GNO → Prediction 的抽象算子流，下行用真实三维汽车网格、球邻域点云编码、规则三维潜网格与表面压力场预测逐一具象化。",
+  "publication": {
+    "title": "Geometry-Informed Neural Operator for Large-Scale 3D PDEs",
+    "venue": "NeurIPS",
+    "year": 2023,
+    "presentation": "conference-paper",
+    "article_type": "research",
+    "evidence_url": "https://arxiv.org/abs/2309.00583v1",
+    "source_version": "2309.00583v1",
+    "checked_date": "2026-12-03",
+    "source_version_note": "The figure is from the fixed arXiv source version (2309.00583v1); accepted at NeurIPS 2023."
+  },
+  "curation": {
+    "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+    "panel_layout": {
+      "summary": "上下双行对齐架构：顶行抽象模块链与底行三维物理几何可视化一一竖向对应。",
+      "panel_groups": 2,
+      "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+    },
+    "why_selected": "三维复杂几何神经算子最具代表性的“抽象模块流 + 3D 几何/潜空间具象流”双轨对照构图，极好地传达了不规则点云与规则潜网格之间的编码—解码桥梁。",
+    "what_to_borrow": [
+      "用上下双轨对齐（顶行抽象模块名 + 底行真实 3D 网格/点云/潜网格渲染）同时兼顾形式严谨与物理直观。",
+      "在局部几何到潜网格的过渡处绘制球邻域聚合示意，直观交代离散无关映射机制。"
+    ],
+    "reference_neighbors": [
+      "survey-ai-pde-scope-map",
+      "survey-ai-pde-physics-data-paradigms"
+    ],
+    "version_notes": "",
+    "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+  },
+  "source": {
+    "project": "https://github.com/neuraloperator/neuraloperator",
+    "authors": [
+      "Li, Zongyi",
+      "Kovachki, Nikola Borislavov",
+      "Choy, Chris",
+      "Li, Boyi",
+      "Kossaifi, Jean",
+      "Otta, Shourya Prakash",
+      "Nabian, Mohammad Amin",
+      "Stadler, Maximilian",
+      "Hundt, Christian",
+      "Azizzadenesheli, Kamyar",
+      "Anandkumar, Anima"
+    ],
+    "urls": [
+      "https://github.com/neuraloperator/neuraloperator",
+      "https://arxiv.org/abs/2309.00583v1",
+      "https://arxiv.org/pdf/2309.00583v1",
+      "https://arxiv.org/src/2309.00583v1"
+    ],
+    "arxiv_id": "2309.00583v1",
+    "full_pdf_url": "https://arxiv.org/pdf/2309.00583v1",
+    "full_pdf_sha256": "d39234e06de75ca58b2e6f0f7069ae16305193c30173bb1c7a9b6aade5c7262a",
+    "full_pdf_bytes": 14892697,
+    "page_number": 2,
+    "figure_number": 1,
+    "original_sha256": "0ddcfe6f17789bad1f89909b65130f4fdbd2e46bb82ecb2e763fe7b4f9e1ff5a",
+    "original_bytes": 1441643,
+    "native_origin": "author-tex-source-archive",
+    "archive_url": "https://arxiv.org/src/2309.00583v1",
+    "archive_sha256": "3d62a226eebf816956cfa2032876a74b138c45f551ebe5e73e6562d6b440938a",
+    "archive_bytes": 15447361,
+    "archive_member": "Figs/main_fig.pdf",
+    "inclusion_member": "Sections/1-Introduction.tex",
+    "retrieved_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "作者保留权利 / 私有参考",
+    "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "native_format": "author independent PDF",
+    "vector_shapes": true,
+    "editable_text": false,
+    "editable_text_by_format": {
+      "pdf": "original vector shapes and text/outlines retained",
+      "svg": "PDF conversion via pdftocairo -svg, text outlined"
+    },
+    "embedded_raster_images": 14,
+    "svg_object_counts": {
+      "svg": 1,
+      "defs": 1,
+      "filter": 2,
+      "feColorMatrix": 2,
+      "g": 180,
+      "path": 71,
+      "clipPath": 11,
+      "image": 14,
+      "mask": 4,
+      "use": 162
+    },
+    "conversion_tool": "pdftocairo -svg (Poppler / MiKTeX)",
+    "notes": [
+      "作者独立 PDF 保留原有矢量图形与文字轮廓；SVG 转换件含 71 个 path、14 个嵌入位图对象（文字已转为轮廓）。",
+      "桌面 Illustrator 尚未逐项实测。"
+    ]
+  },
+  "changes": [
+    "按原字节复制作者固定版本 TeX 归档中的独立 PDF。",
+    "使用 pdftocairo 生成预览 PNG 与自包含 SVG 转换件；SVG 文字转轮廓，原有位图保留。",
+    "按用途分类并与现有可复用元素互链；未重绘。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-03",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 844,
+      "sha256": "b36f7eec5a717987d7945a00512b2aa3ded745421c60978ff3daaf4fcdc6c751"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 736,
+      "sha256": "33d8f9fcd92295171512a88f360519f5d52454a811f04fbd2ed0f031006f3dff"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 1441643,
+      "sha256": "0ddcfe6f17789bad1f89909b65130f4fdbd2e46bb82ecb2e763fe7b4f9e1ff5a"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 576451,
+      "sha256": "99f139546d90cd2380bd9ddfcac6003ba5d38b5faa2dcbb0110d997741ec4181"
+    },
+    {
+      "path": "source.svg",
+      "bytes": 1545271,
+      "sha256": "803f97df9de832049950ddb5f7fa74c11a9eb7f138b4d90332d965280d66fd76"
+    }
+  ]
+}

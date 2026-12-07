@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "anymo-surface-imu-simulation",
+  "title": "AnyMo · 从人体表面的传感器位置读到惯性信号",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "anymo",
+    "NeurIPS",
+    "2026",
+    "imu",
+    "simulation",
+    "body-mesh",
+    "sensor-frame"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "人体网格的重影表示连续姿态，虚线将同一身体部位连到局部坐标系，以及该处传感器随时间产生的信号。",
+  "publication": {
+    "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2605.22715v3",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+  },
+  "curation": {
+    "figure_subtype": "imu",
+    "why_selected": "人体网格的重影表示连续姿态，虚线将同一身体部位连到局部坐标系，以及该处传感器随时间产生的信号。",
+    "reading_order": "先沿时间箭头看人体姿态变化，再看右上角的惯性测量单元（IMU）。体表法向与两个切向方向给出局部参考系。右侧蓝、橙、绿分别对应三个轴，每个轴都画出加速度和角速度。",
+    "what_to_borrow": [
+      "需要把测点位置和多通道曲线放在一幅图里时，保留一个完整对象作为定位图。用引线指明测点，再让坐标轴与曲线共享颜色，读者就能追溯每条信号的空间来源。"
+    ],
+    "reviewed_from": "原论文第 4 页、作者独立 PDF 和白底 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2605.22715v3",
+    "authors": [
+      "Chen, Baiyu",
+      "Li, Zechen",
+      "Wongso, Wilson",
+      "Li, Lihuan",
+      "Lin, Xiachong",
+      "Xue, Hao",
+      "Tag, Benjamin",
+      "Salim, Flora"
+    ],
+    "figure_number": 2,
+    "page_number": 4,
+    "urls": [
+      "https://arxiv.org/abs/2605.22715v3",
+      "https://arxiv.org/pdf/2605.22715v3",
+      "https://arxiv.org/src/2605.22715v3",
+      "https://anymo-project.github.io/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+    "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+    "archive_url": "https://arxiv.org/src/2605.22715v3",
+    "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+    "archive_member": "sec/figure/Simulation.pdf",
+    "original_sha256": "c01a3f9e8d78c6c13b8b18b5df3aa13aa47199d69a4a3ec803d3cef97a3f7fde",
+    "inclusion_member": "sec/3_method.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 4,
+    "pdf_drawing_objects": 27604,
+    "pdf_text_words": 10,
+    "notes": [
+      "作者 PDF 保留矢量路径和文字对象，另含 4 处嵌入位图。"
+    ]
+  },
+  "changes": [
+    "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+    "将单图 PDF 等比渲染为白底 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 576,
+      "sha256": "aa6065c7e762ec811095ba9ae3269763d61bc1d55698429940a771cc168c26c3"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 66,
+      "sha256": "4ffca46c5d6609f4db5b1d74d2790fd74282ea0c2cbb8cf770ee59ff0725696a"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 5341462,
+      "sha256": "c01a3f9e8d78c6c13b8b18b5df3aa13aa47199d69a4a3ec803d3cef97a3f7fde"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 869198,
+      "sha256": "917f8a12af0ee3dc3fbe39cb721f05fda3c4fea012720b4d72a9dd9640653411"
+    }
+  ]
+}

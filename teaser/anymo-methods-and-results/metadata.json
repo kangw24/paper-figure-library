@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "anymo-methods-and-results",
+  "title": "AnyMo · 从四类方法对照读到三类任务的九项指标",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "anymo",
+    "NeurIPS",
+    "2026",
+    "highlight",
+    "results-overview",
+    "radar",
+    "zero-shot"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "左栏并列四类已有方法，中栏画出 AnyMo 从模拟惯性信号到语言模型的流程，右栏用九轴雷达图汇总活动识别、双向检索和动作描述的结果。",
+  "publication": {
+    "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2605.22715v3",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+  },
+  "curation": {
+    "figure_subtype": "methods-and-results",
+    "why_selected": "左栏并列四类已有方法，中栏画出 AnyMo 从模拟惯性信号到语言模型的流程，右栏用九轴雷达图汇总活动识别、双向检索和动作描述的结果。",
+    "reading_order": "沿雷达图外圈读三段颜色。蓝灰色三轴汇总 14 个数据集的零样本活动识别，橙色两轴比较 EgoExo4D 上两个方向的检索，绿色四轴比较同一数据集上的动作描述。作者对每条轴独立缩放，刻度标注原指标值。比较方法时沿同一条轴读数，精确数值见论文表 2–4 和附录 A.7。",
+    "what_to_borrow": [
+      "当论文要同时讲方法贡献和多项结果时，可让三个区域分别回答“已有方法受什么限制”“本文怎样处理”“哪些任务有实验支持”。用外圈颜色分任务、折线颜色分方法，把两套图例分开。"
+    ],
+    "reviewed_from": "原论文第 2 页、作者独立 PDF 和白底 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2605.22715v3",
+    "authors": [
+      "Chen, Baiyu",
+      "Li, Zechen",
+      "Wongso, Wilson",
+      "Li, Lihuan",
+      "Lin, Xiachong",
+      "Xue, Hao",
+      "Tag, Benjamin",
+      "Salim, Flora"
+    ],
+    "figure_number": 1,
+    "page_number": 2,
+    "urls": [
+      "https://arxiv.org/abs/2605.22715v3",
+      "https://arxiv.org/pdf/2605.22715v3",
+      "https://arxiv.org/src/2605.22715v3",
+      "https://anymo-project.github.io/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+    "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+    "archive_url": "https://arxiv.org/src/2605.22715v3",
+    "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+    "archive_member": "sec/figure/Method_Families.pdf",
+    "original_sha256": "f5116024df0e91a97afde4f9bf0d2423db84a42109d8231700abc713acd4cbf1",
+    "inclusion_member": "sec/1_introduction.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 7,
+    "pdf_drawing_objects": 279,
+    "pdf_text_words": 120,
+    "notes": [
+      "作者 PDF 保留矢量路径和文字对象，另含 7 处嵌入位图。"
+    ]
+  },
+  "changes": [
+    "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+    "将单图 PDF 等比渲染为白底 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 576,
+      "sha256": "97bcff94abb66df17b07009df6914ef37c7be2f83f3515a529c964e1f00462fb"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 72,
+      "sha256": "31a6ff7969b8196bddeec9656d95265d1dcad8a59eeb87dd1cf39791d1157147"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 1104721,
+      "sha256": "f5116024df0e91a97afde4f9bf0d2423db84a42109d8231700abc713acd4cbf1"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 444286,
+      "sha256": "1dacc54622957bb6598a76f0b1dcb8cc5744c6168e295183e826f2dd6b2c5950"
+    }
+  ]
+}

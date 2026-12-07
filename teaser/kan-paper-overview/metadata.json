@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "kan-paper-overview",
+  "title": "KAN · 把理论、精度与可解释性连到正文",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "contribution-map",
+    "kan",
+    "ICLR",
+    "2025"
+  ],
+  "formats": [
+    "png"
+  ],
+  "primary_file": "original.png",
+  "preview": "preview.png",
+  "summary": "右上把误差曲线与学得的函数结构并排，右下用三条彩色分支把数学基础、拟合精度和可解释性对应到具体章节。",
+  "publication": {
+    "title": "KAN: Kolmogorov-Arnold Networks",
+    "venue": "ICLR",
+    "year": 2025,
+    "presentation": "conference-paper",
+    "source_version": "2404.19756v5",
+    "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html"
+  },
+  "curation": {
+    "figure_subtype": "contribution-map",
+    "why_selected": "右上把误差曲线与学得的函数结构并排，右下用三条彩色分支把数学基础、拟合精度和可解释性对应到具体章节。",
+    "reading_order": "先看右上框的两种证据，一侧显示误差如何随模型规模变化，另一侧显示学到的结构。再沿下方三条分支找到定理、网格扩展、简化和应用实验的位置。图号使用作者 arXiv v5 的章节编号。",
+    "what_to_borrow": [
+      "如果论文贡献同时包含推导、实验和解释，可为每类贡献挑一个可见的证据，并在旁边写出读者能查证的章节。"
+    ],
+    "reviewed_from": "原论文对应页、作者原件与 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2404.19756v5",
+    "urls": [
+      "https://arxiv.org/abs/2404.19756v5",
+      "https://arxiv.org/pdf/2404.19756v5",
+      "https://arxiv.org/src/2404.19756v5",
+      "https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Liu, Ziming",
+      "Wang, Yixuan",
+      "Vaidya, Sachin",
+      "Ruehle, Fabian",
+      "Halverson, James",
+      "Soljačić, Marin",
+      "Hou, Thomas Y.",
+      "Tegmark, Max"
+    ],
+    "page_number": 3,
+    "figure_number": "2.1",
+    "full_pdf_url": "https://arxiv.org/pdf/2404.19756v5",
+    "full_pdf_sha256": "c04339e34ac3f4a8695a74c59e2a0a4f332cfdcb3831a12696d5192cec2ed713",
+    "archive_url": "https://arxiv.org/src/2404.19756v5",
+    "archive_sha256": "05bc86699ce99fdb3d97e329524d6cc9bc0212c630a92023bf1fe8097098bdfb",
+    "archive_members": [
+      {
+        "archive_member": "figs/flowchart.png",
+        "path": "original.png",
+        "sha256": "be3cfdc22298b428273cb2fc6afeaae4ea881ea1a2a84c0249603e04d8835b65"
+      }
+    ],
+    "inclusion_member": "kan.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07",
+    "archive_member": "figs/flowchart.png",
+    "original_sha256": "be3cfdc22298b428273cb2fc6afeaae4ea881ea1a2a84c0249603e04d8835b65"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2404.19756v5",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。 图中历史人物照片的独立授权未核实。"
+  },
+  "editability": {
+    "level": "raster-reference",
+    "vector_shapes": false,
+    "editable_text": false,
+    "embedded_raster_images": 1,
+    "pixel_dimensions": [
+      3090,
+      1146
+    ],
+    "notes": [
+      "作者整图为 3090 × 1146 像素的 PNG。文字、曲线与照片都在同一位图内。"
+    ]
+  },
+  "changes": [
+    "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+    "从原始 PNG 等比例缩小生成浏览预览。"
+  ],
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 758,
+      "sha256": "e625f951a31f4bbe049ac64e9789f99972ed2c6df6a7f42223eb2cca8342ce86"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 60,
+      "sha256": "a2bbc54fbb3a42f8b107f86a8e6a3ec418f44d6a043826fc75baeeb625f2c3a6"
+    },
+    {
+      "path": "original.png",
+      "bytes": 714503,
+      "sha256": "be3cfdc22298b428273cb2fc6afeaae4ea881ea1a2a84c0249603e04d8835b65"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 253946,
+      "sha256": "b51faa0e4c5199d46fb9bc0f440bc6a8db8badc9cb7aee67529a9705095ac38d"
+    }
+  ],
+  "visual_reviewed": true
+}

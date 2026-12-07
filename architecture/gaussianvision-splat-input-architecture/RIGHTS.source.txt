@@ -1,0 +1,12 @@
+GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting
+Yasmine Omri, Connor Ding, Tsachy Weissman, Thierry Tambe
+CVPR 2026 · Fig. 1, PDF page 1
+https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html
+
+图版复用许可待核
+会议公开提供论文。单图的另行复用许可待核，按构图参考收录。
+https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html
+https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html
+
+从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。
+由单图 PDF 等比例生成 PNG 预览。

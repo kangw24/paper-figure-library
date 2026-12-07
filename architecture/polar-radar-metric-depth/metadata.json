@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "polar-radar-metric-depth",
+  "title": "POLAR · 两路输入如何决定深度标定系数",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "POLAR"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "上路提取图像的相对深度，下路聚合雷达信息。两路特征相遇后产生多项式系数，右侧得到有尺度的深度。",
+  "publication": {
+    "title": "Radar-Guided Polynomial Fitting for Metric Depth Estimation",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "上路提取图像的相对深度，下路聚合雷达信息。两路特征相遇后产生多项式系数，右侧得到有尺度的深度。",
+    "reading_order": "先沿上路读出相对深度及其各次幂，再沿下路追踪雷达特征和拟合系数，最后在右侧对齐相同的指数。",
+    "what_to_borrow": [
+      "将基函数和系数分别沿两路画出，用相同的序号说明最后一步如何组合。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2503.17182"
+    ],
+    "authors": [
+      "Rim, Patrick",
+      "Park, Hyoungseob",
+      "Ezhov, Vadim",
+      "Moon, Jeffrey",
+      "Wong, Alex"
+    ],
+    "page_number": 4,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "f0a131d74d53291695e67fa619ddad1610726615a19eac000d2a713b7cfea116",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      47.22,
+      66.85,
+      563.8,
+      256.14
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 69,
+    "pdf_text_words": 29,
+    "embedded_raster_images": 3,
+    "notes": [
+      "PDF 含矢量绘图对象和 3 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 839,
+      "sha256": "538227febd32c60f316523a1b1cced9b109b3e9f9b702e04bd18ab0a1b8fb812"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 54190,
+      "sha256": "c98bb054c8062f9e625f4281154e471dfbf257566d60f14b68eda52129025791"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 83843,
+      "sha256": "094cfbba5905c86cc8d536e27cd5098bf94b5a4f47015f50f5cb3bdff78e686f"
+    }
+  ]
+}

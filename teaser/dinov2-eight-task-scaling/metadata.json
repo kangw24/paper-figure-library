@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "dinov2-eight-task-scaling",
+  "title": "DINOv2 · 八类视觉任务的规模趋势",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "small-multiples",
+    "dinov2",
+    "TMLR",
+    "2024"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "两行四列分别放置八类视觉任务，用相同的横轴表示计算量（FLOPs），纵轴保留每项任务自己的评价指标。",
+  "publication": {
+    "title": "DINOv2: Learning Robust Visual Features without Supervision",
+    "venue": "TMLR",
+    "year": 2024,
+    "presentation": "journal-article",
+    "source_version": "2304.07193v2",
+    "evidence_url": "https://openreview.net/forum?id=a68SUt6zFt"
+  },
+  "curation": {
+    "figure_subtype": "small-multiples",
+    "why_selected": "两行四列分别放置八类视觉任务，用相同的横轴表示计算量（FLOPs），纵轴保留每项任务自己的评价指标。",
+    "reading_order": "先在单个面板比较蓝色 DINOv2 曲线和两组基线点，再跨面板看趋势。深度估计的误差越低越好。虚线标记各面板中最好的弱监督基线。",
+    "what_to_borrow": [
+      "多任务的指标单位各异时，可以统一横轴、方法颜色和图例，让每个纵轴保留自己的单位和优劣方向。"
+    ],
+    "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+  },
+  "source": {
+    "arxiv_id": "2304.07193v2",
+    "urls": [
+      "https://arxiv.org/abs/2304.07193v2",
+      "https://arxiv.org/pdf/2304.07193v2",
+      "https://arxiv.org/src/2304.07193v2",
+      "https://openreview.net/forum?id=a68SUt6zFt",
+      "https://www.jmlr.org/tmlr/author-guide.html",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Oquab, Maxime",
+      "Darcet, Timothée",
+      "Moutakanni, Théo",
+      "Vo, Huy",
+      "Szafraniec, Marc",
+      "Khalidov, Vasil",
+      "Fernandez, Pierre",
+      "Haziza, Daniel",
+      "Massa, Francisco",
+      "El-Nouby, Alaaeldin",
+      "Assran, Mahmoud",
+      "Ballas, Nicolas",
+      "Galuba, Wojciech",
+      "Howes, Russell",
+      "Huang, Po-Yao",
+      "Li, Shang-Wen",
+      "Misra, Ishan",
+      "Rabbat, Michael",
+      "Sharma, Vasu",
+      "Synnaeve, Gabriel",
+      "Xu, Hu",
+      "Jegou, Hervé",
+      "Mairal, Julien",
+      "Labatut, Patrick",
+      "Joulin, Armand",
+      "Bojanowski, Piotr"
+    ],
+    "page_number": 3,
+    "figure_number": 2,
+    "full_pdf_url": "https://arxiv.org/pdf/2304.07193v2",
+    "full_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+    "archive_url": "https://arxiv.org/src/2304.07193v2",
+    "archive_sha256": "31c442a905b86d1f9b2b99e5fcf5df9fa58d71831764020fd713ed340457c35e",
+    "archive_members": [
+      {
+        "archive_member": "pullfigure_5.pdf",
+        "path": "original.pdf",
+        "sha256": "fb0f2f38b0a2efd29b507549eb55df50cdd77be7f247a76a92c3e151250f5e00"
+      }
+    ],
+    "inclusion_member": "related.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "retrieved_date": "2026-12-07",
+    "archive_member": "pullfigure_5.pdf",
+    "original_sha256": "fb0f2f38b0a2efd29b507549eb55df50cdd77be7f247a76a92c3e151250f5e00"
+  },
+  "license": {
+    "status": "publication-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://www.jmlr.org/tmlr/author-guide.html",
+    "file": "RIGHTS.source.txt",
+    "note": "发表版图文依据 TMLR 的出版条款使用 CC BY 4.0。此处保存同图的作者源件。arXiv 页面另列非排他分发许可。"
+  },
+  "editability": {
+    "level": "vector",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 0,
+    "pdf_drawing_objects": 581,
+    "pdf_text_words": 91,
+    "notes": [
+      "PDF 保留矢量对象和原有文字，检测到 0 处位图。 SVG 将文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+    "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+    "由单图 PDF 等比例渲染 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 1031,
+      "sha256": "de3054e30ef958bb7078446e801503b5b62e83b6c5dd73fa73543197b2ce6de8"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 37,
+      "sha256": "2bd7515be98a3f08af2f1b2a05efe4e3735928b950ef64dc49f341fa71ea33c6"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 254455,
+      "sha256": "f8ebafd8c564a20719b3af7bcea5b816fec6e00a9cfd0d6d02c1e9cdd12c2f53"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 36291,
+      "sha256": "fb0f2f38b0a2efd29b507549eb55df50cdd77be7f247a76a92c3e151250f5e00"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 132659,
+      "sha256": "af7db1a2d0c0acad7dcd66222cd55857c2af8fc8cabbd2d53ae3671de52d1c59"
+    }
+  ],
+  "visual_reviewed": true
+}

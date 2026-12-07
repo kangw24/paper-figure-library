@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "clip-dataset-score-differences",
+  "title": "CLIP · 27 个数据集共用一条零差值线",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "diverging-bars",
+    "clip",
+    "ICML",
+    "2021"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "每行一个数据集，以零为界排列零样本 CLIP 相对 ResNet-50 特征上线性分类器的分数差。27 行同时呈现 16 项领先和 11 项落后。",
+  "publication": {
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "venue": "ICML",
+    "year": 2021,
+    "presentation": "conference-paper",
+    "source_version": "2103.00020v1",
+    "evidence_url": "https://proceedings.mlr.press/v139/radford21a.html"
+  },
+  "curation": {
+    "figure_subtype": "diverging-bars",
+    "why_selected": "每行一个数据集，以零为界排列零样本 CLIP 相对 ResNet-50 特征上线性分类器的分数差。27 行同时呈现 16 项领先和 11 项落后。",
+    "reading_order": "从零线向外读差值大小，再看两端的数据集。StanfordCars 为 +28.9，EuroSAT 为 −37.1。作者预印本是第 8 页图 5，ICML 正式版是 PDF 第 5 页图 4。",
+    "what_to_borrow": [
+      "有统一基线、数据集很多时，将差值按大小排序，并把任务名与差值直接放在条形旁边。汇总胜场的同时仍可看到具体输在哪里。"
+    ],
+    "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+  },
+  "source": {
+    "arxiv_id": "2103.00020v1",
+    "urls": [
+      "https://arxiv.org/abs/2103.00020v1",
+      "https://arxiv.org/pdf/2103.00020v1",
+      "https://arxiv.org/src/2103.00020v1",
+      "https://proceedings.mlr.press/v139/radford21a.html",
+      "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Radford, Alec",
+      "Kim, Jong Wook",
+      "Hallacy, Chris",
+      "Ramesh, Aditya",
+      "Goh, Gabriel",
+      "Agarwal, Sandhini",
+      "Sastry, Girish",
+      "Askell, Amanda",
+      "Mishkin, Pamela",
+      "Clark, Jack",
+      "Krueger, Gretchen",
+      "Sutskever, Ilya"
+    ],
+    "page_number": 8,
+    "figure_number": 5,
+    "full_pdf_url": "https://arxiv.org/pdf/2103.00020v1",
+    "full_pdf_sha256": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+    "archive_url": "https://arxiv.org/src/2103.00020v1",
+    "archive_sha256": "3654458fb40bfa2b027a3f8d2118e1ae47eb29926d3974ea38128cdaa2013b93",
+    "archive_members": [
+      {
+        "archive_member": "zs-clip-vs-rn50.pdf",
+        "path": "original.pdf",
+        "sha256": "97effef77a8c07a7301d887e12a64cea93aa85a35f33573e1554b6a570a0d82d"
+      }
+    ],
+    "inclusion_member": "clip_paper.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "retrieved_date": "2026-12-07",
+    "published_figure_number": 4,
+    "published_pdf_page": 5,
+    "archive_member": "zs-clip-vs-rn50.pdf",
+    "original_sha256": "97effef77a8c07a7301d887e12a64cea93aa85a35f33573e1554b6a570a0d82d"
+  },
+  "license": {
+    "status": "publication-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+    "file": "RIGHTS.source.txt",
+    "note": "发表版图文依据 ICML 的出版条款使用 CC BY 4.0。此处保存同图的作者源件。arXiv 页面另列非排他分发许可。"
+  },
+  "editability": {
+    "level": "vector",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 0,
+    "pdf_drawing_objects": 44,
+    "pdf_text_words": 73,
+    "notes": [
+      "PDF 保留矢量对象和原有文字，检测到 0 处位图。 SVG 将文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+    "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+    "由单图 PDF 等比例渲染 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 846,
+      "sha256": "3a4fff98c5e30cdad7e60b6bda22765bcfc34370d66086eb95a4398a5f4e8e22"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 74,
+      "sha256": "2807c74ad32330e3e815ef643ad9dc84c2c5898b1a2233cdfec1f9280682d77f"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 79915,
+      "sha256": "1673a6218e04a0ea1cf1c6d9a2b651f40760e4095dece9c592ccb5e88c3d3c73"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 22356,
+      "sha256": "97effef77a8c07a7301d887e12a64cea93aa85a35f33573e1554b6a570a0d82d"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 198481,
+      "sha256": "eb8225f5e7fdb00f7131c4e141b1237905d1f5a33605ca67aa5645c7c64a3511"
+    }
+  ],
+  "visual_reviewed": true
+}

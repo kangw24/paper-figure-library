@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "pino-physics-informed-neural-operator",
+  "title": "PINO · 数据损失与偏微分方程残差联合训练架构",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "neural-operator",
+    "pde",
+    "physics-informed",
+    "training-framework",
+    "png",
+    "raster-reference"
+  ],
+  "formats": [
+    "png"
+  ],
+  "primary_file": "original.png",
+  "preview": "preview.png",
+  "summary": "以横向主干串联升维算子 P、多层线性积分算子、查询点注入与投影算子 Q，并在右侧以双路损失同时引出数据拟合损失与基于链式法则导数（Dv_L→DQ→Du）的 PDE 方程损失。",
+  "publication": {
+    "title": "Physics-Informed Neural Operator for Learning Partial Differential Equations",
+    "venue": "ACM/IMS Journal of Data Science",
+    "year": 2024,
+    "presentation": "journal-article",
+    "article_type": "research",
+    "evidence_url": "https://doi.org/10.1145/3648506",
+    "source_version": "2111.03794v4",
+    "checked_date": "2026-12-03",
+    "source_version_note": "The figure is from the fixed arXiv source version (2111.03794v4); venue and year describe the published ACM/IMS Journal of Data Science article."
+  },
+  "curation": {
+    "figure_role": "解释神经算子内部架构、处理步骤或数据流，按主要表达用途归入 Architecture。",
+    "panel_layout": {
+      "summary": "单区横向流程加右侧双路监督闭环：左侧前向算子主干输出函数 u，右侧并行展开数据损失与显式微分链式求导的方程损失。",
+      "panel_groups": 2,
+      "counting_note": "按主题、处理阶段或比较分区计数；嵌入图像对象数不代表子图数。"
+    },
+    "why_selected": "清晰演示如何把神经算子前向结构和物理方程微分约束画在同一张训练框架图中，直观呈现“数据驱动 + 物理方程残差”的双重监督路径。",
+    "what_to_borrow": [
+      "在输出端上下分叉引出 Data Loss 与 Equation Loss，明确区分监督信号来源。",
+      "将算子导数链式法则（Dv_L → DQ → Du）作为独立支路标出，避免物理约束沦为黑盒文字标签。"
+    ],
+    "reference_neighbors": [
+      "survey-ai-pde-scope-map",
+      "survey-ai-pde-physics-data-paradigms"
+    ],
+    "version_notes": "",
+    "reviewed_from": "fixed-version paper and caption; original author figure and inclusion source; visually inspected rendered preview and converted SVG where available"
+  },
+  "source": {
+    "project": "https://github.com/neuraloperator/physics_informed",
+    "authors": [
+      "Li, Zongyi",
+      "Zheng, Hongkai",
+      "Kovachki, Nikola",
+      "Jin, David",
+      "Chen, Haoxuan",
+      "Liu, Burigede",
+      "Azizzadenesheli, Kamyar",
+      "Anandkumar, Anima"
+    ],
+    "urls": [
+      "https://github.com/neuraloperator/physics_informed",
+      "https://arxiv.org/abs/2111.03794v4",
+      "https://arxiv.org/pdf/2111.03794v4",
+      "https://arxiv.org/src/2111.03794v4",
+      "https://doi.org/10.1145/3648506"
+    ],
+    "arxiv_id": "2111.03794v4",
+    "full_pdf_url": "https://arxiv.org/pdf/2111.03794v4",
+    "full_pdf_sha256": "bc7fbaddfc6f87d5afeb8af7fe757d2224b30ff0d7e9e8f5be38495f46b9985d",
+    "full_pdf_bytes": 8382546,
+    "page_number": 3,
+    "figure_number": 2,
+    "original_sha256": "ab9379bd64fadcb44dadf1c863fd2232296b0d6415fcaca6b59b7920a0fbf9af",
+    "original_bytes": 1409979,
+    "native_origin": "author-tex-source-archive",
+    "archive_url": "https://arxiv.org/src/2111.03794v4",
+    "archive_sha256": "00f5bcf09b1084ea52d86a2279de9312629cd6565554adeb66278ac246bb6d59",
+    "archive_bytes": 34727882,
+    "archive_member": "fig/pino-arch7.png",
+    "inclusion_member": "sections/1-introduction.tex",
+    "retrieved_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "作者保留权利 / 私有参考",
+    "note": "所收录 arXiv 版本采用非独占分发许可，该许可不等同第三方重用授权。本条用于私有参考，保留署名与来源；图中第三方插图和渲染按原始权利核对。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "raster-reference",
+    "native_format": "author PNG",
+    "vector_shapes": false,
+    "editable_text": false,
+    "notes": [
+      "作者 TeX 归档仅提供位图 PNG 原件，不提供矢量版式；本条明确标为整图位图构图参考，未转换为 SVG 或重绘。"
+    ]
+  },
+  "changes": [
+    "按原字节复制作者固定版本 TeX 归档中的原始 PNG。",
+    "保留整图位图属性作为构图与模块组织参考，未伪造 SVG 或重绘。",
+    "按用途分类并与现有可复用元素互链。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-03",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 787,
+      "sha256": "10b43e6dbe1890743af28ae6a2b9afff21e3426577bba935ddbe19b2fc62c119"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 798,
+      "sha256": "ce354a4968651e9772a459080e0dc4fd67d0c90b49ad466a0f1b7613475e18ca"
+    },
+    {
+      "path": "original.png",
+      "bytes": 1409979,
+      "sha256": "ab9379bd64fadcb44dadf1c863fd2232296b0d6415fcaca6b59b7920a0fbf9af"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 1409979,
+      "sha256": "ab9379bd64fadcb44dadf1c863fd2232296b0d6415fcaca6b59b7920a0fbf9af"
+    }
+  ]
+}

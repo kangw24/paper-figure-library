@@ -1,0 +1,12 @@
+Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts
+Xi Chen, Maojun Zhang, Yu Liu, Shen Yan
+CVPR 2026 · Fig. 3, PDF page 4
+https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.html
+
+CC BY 4.0
+本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。
+https://arxiv.org/abs/2603.13352v3
+https://creativecommons.org/licenses/by/4.0/
+
+从作者固定版本的源包中原样提取独立图件，保留原文插图命令。
+以白底等比例生成 PNG 预览。

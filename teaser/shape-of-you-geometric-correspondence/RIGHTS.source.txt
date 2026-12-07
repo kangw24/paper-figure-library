@@ -1,0 +1,11 @@
+Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild
+Jiin Im, Sisung Liu, Je Hyeong Hong
+CVPR 2026 · Figure 1 · arXiv 2603.11618v2
+https://arxiv.org/abs/2603.11618v2
+
+arXiv 非独占传播许可，图版复用权待核
+https://arxiv.org/licenses/nonexclusive-distrib/1.0/
+该 arXiv 版本声明非独占传播许可。条目作构图参考，单图的另行复用授权待核。
+
+从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。
+由独立 PDF 等比例渲染白底 PNG 预览。

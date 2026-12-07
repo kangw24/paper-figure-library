@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "id": "anymo-motion-caption-examples",
+  "title": "AnyMo · 对照惯性信号、模型描述与人工参考",
+  "category": "multipanel",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "multipanel",
+    "anymo",
+    "NeurIPS",
+    "2026",
+    "imu",
+    "motion-captioning",
+    "qualitative-comparison"
+  ],
+  "formats": [
+    "png"
+  ],
+  "primary_file": "original.png",
+  "preview": "preview.png",
+  "summary": "两个案例都把多通道惯性信号和同一时间窗的文本放在一起。绿色突出作者判断正确的动作细节，红色指出错误，末行给出人工参考。",
+  "publication": {
+    "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2605.22715v3",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+  },
+  "curation": {
+    "figure_subtype": "imu",
+    "why_selected": "两个案例都把多通道惯性信号和同一时间窗的文本放在一起。绿色突出作者判断正确的动作细节，红色指出错误，末行给出人工参考。",
+    "reading_order": "Nymeria 的留出样例可以核对“行走、右转、继续前进”的顺序。EgoExo4D 的零样本样例可以核对“用右手关柜门”这一细节。逐句对照各模型输出与 GT；这两个选例之外的总体表现见表 4。",
+    "what_to_borrow": [
+      "比较生成文本时，让所有方法看到同一段输入，并把人工参考紧贴输出。只标出影响判断的动作词、方向和对象，读者可以定位模型差异。窄屏可按案例上下排，每组保持信号在左、描述在右。"
+    ],
+    "layout_family": "多工况与方法对照",
+    "panel_count": 2,
+    "panel_labels": "Nymeria、EgoExo4D 两组（原图未编号）",
+    "reviewed_from": "原论文第 9 页、作者横排 PNG 和上下排列的浏览预览"
+  },
+  "source": {
+    "arxiv_id": "2605.22715v3",
+    "authors": [
+      "Chen, Baiyu",
+      "Li, Zechen",
+      "Wongso, Wilson",
+      "Li, Lihuan",
+      "Lin, Xiachong",
+      "Xue, Hao",
+      "Tag, Benjamin",
+      "Salim, Flora"
+    ],
+    "figure_number": 5,
+    "page_number": 9,
+    "urls": [
+      "https://arxiv.org/abs/2605.22715v3",
+      "https://arxiv.org/pdf/2605.22715v3",
+      "https://arxiv.org/src/2605.22715v3",
+      "https://anymo-project.github.io/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+    "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+    "archive_url": "https://arxiv.org/src/2605.22715v3",
+    "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+    "archive_member": "sec/figure/Caption_Qualitative.png",
+    "original_sha256": "01b7677449605778a76f3ecdfb014203f696f25a4b59e679a4df4659f1918077",
+    "inclusion_member": "sec/4_experiments.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+  },
+  "editability": {
+    "level": "raster-reference",
+    "vector_shapes": false,
+    "editable_text": false,
+    "embedded_raster_images": 1,
+    "pixel_dimensions": [
+      8212,
+      1288
+    ],
+    "notes": [
+      "作者原件是 8212 × 1288 像素的透明 PNG，文字与曲线均为位图。原图将两个案例左右并排。下方预览按案例上下排列，便于逐行阅读。"
+    ]
+  },
+  "changes": [
+    "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+    "PNG 预览合成白底，从原图横坐标 4000 像素处的空白分隔两个完整案例，左例在上、右例在下，等比缩放。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 666,
+      "sha256": "6139d776a7dc269e41622cb421718f9597cbf25243c763a928dfd0b38844e6bd"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 71,
+      "sha256": "ae80b9fe76c296c0c4fd39041c0d28854c6044b847fa3abac9266965ac47e084"
+    },
+    {
+      "path": "original.png",
+      "bytes": 1154724,
+      "sha256": "01b7677449605778a76f3ecdfb014203f696f25a4b59e679a4df4659f1918077"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 1230513,
+      "sha256": "e3d69b6ebedba65b9697fd8a86ac3c0a04dd83f9c71abe2fd12610cba9fdec1f"
+    }
+  ]
+}

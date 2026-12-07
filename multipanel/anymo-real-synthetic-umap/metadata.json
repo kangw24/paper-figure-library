@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "id": "anymo-real-synthetic-umap",
+  "title": "AnyMo · 用三幅 UMAP 对照真实与合成信号的表示",
+  "category": "multipanel",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "multipanel",
+    "anymo",
+    "NeurIPS",
+    "2026",
+    "umap",
+    "ablation",
+    "sim-to-real"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "三幅投影共用图例。十种颜色区分动作类别，圆点和三角区分真实与合成信号，读者可分别观察类别聚集和两种来源的混合程度。",
+  "publication": {
+    "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2605.22715v3",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+  },
+  "curation": {
+    "figure_subtype": "umap",
+    "why_selected": "三幅投影共用图例。十种颜色区分动作类别，圆点和三角区分真实与合成信号，读者可分别观察类别聚集和两种来源的混合程度。",
+    "reading_order": "从左至右是完整 AnyMo、替换几何感知模拟、替换遮蔽跨视图预训练目标。每类活动抽取 100 个真实窗口与 100 个合成窗口。中图的圆点与三角分居两侧，右图的多种类别颜色混在一起。各图是二维 UMAP 投影，识别性能的变化见同页表 5。",
+    "what_to_borrow": [
+      "比较消融实验时，固定点形、配色和图例的含义，只在面板标题写清变化条件。读者可在每个面板内分别检查同色点的聚集，以及圆点和三角的重合。"
+    ],
+    "layout_family": "同一输入的干预对照",
+    "panel_count": 3,
+    "panel_labels": "完整模型与两个消融条件（原图未编号）",
+    "reviewed_from": "原论文第 10 页、作者独立 PDF 的 PNG 预览及独立渲染的 SVG"
+  },
+  "source": {
+    "arxiv_id": "2605.22715v3",
+    "authors": [
+      "Chen, Baiyu",
+      "Li, Zechen",
+      "Wongso, Wilson",
+      "Li, Lihuan",
+      "Lin, Xiachong",
+      "Xue, Hao",
+      "Tag, Benjamin",
+      "Salim, Flora"
+    ],
+    "figure_number": 6,
+    "page_number": 10,
+    "urls": [
+      "https://arxiv.org/abs/2605.22715v3",
+      "https://arxiv.org/pdf/2605.22715v3",
+      "https://arxiv.org/src/2605.22715v3",
+      "https://anymo-project.github.io/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+    "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+    "archive_url": "https://arxiv.org/src/2605.22715v3",
+    "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+    "archive_member": "sec/figure/umap.pdf",
+    "original_sha256": "9ef384adf80903c4ca47b754e6d70e150517b5a2ceb06c22a9f5eeb3cf6950c0",
+    "inclusion_member": "sec/4_experiments.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+  },
+  "editability": {
+    "level": "vector",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 0,
+    "pdf_drawing_objects": 9028,
+    "pdf_text_words": 44,
+    "notes": [
+      "作者 PDF 中的散点、引线和文字均为矢量对象。SVG 保留路径，文字已转为轮廓。"
+    ]
+  },
+  "changes": [
+    "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+    "将单图 PDF 等比渲染为白底 PNG 预览。",
+    "从同一 PDF 导出 SVG，文字转为轮廓。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 625,
+      "sha256": "74f3e29160a0d5f2599e8b60e7c13f3e1ea625461ec4291e96d66498128b9927"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 60,
+      "sha256": "a40b293e8251fd8f7326707095e14d7abb3b7bb5dc499e759e14d3ebc0654d63"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 4233535,
+      "sha256": "438ce9a3d6b0fad98385edbc0900d292eae8885a6b5204f4aa1e52824b8fc163"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 204729,
+      "sha256": "9ef384adf80903c4ca47b754e6d70e150517b5a2ceb06c22a9f5eeb3cf6950c0"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 492618,
+      "sha256": "1bd82d48d8dac079b92a65b7c44324dbc84fce5482c2032d2cd3f6f458102cfc"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild
+Baiyu Chen, Zechen Li, Wilson Wongso, Lihuan Li, Xiachong Lin, Hao Xue, Benjamin Tag, Flora Salim
+NeurIPS 2026 · arXiv 2605.22715v3 · Figure 3
+https://arxiv.org/abs/2605.22715v3
+
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。
+
+从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。
+将单图 PDF 等比渲染为白底 PNG 预览。

@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "speedy-splat-quality-cost",
+  "title": "Speedy-Splat · 局部画质、基元数量与帧率同屏",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "qualitative-quantitative",
+    "speedysplat",
+    "CVPR",
+    "2025"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "在同一视角并排展示参考图、3DGS 与 Speedy-Splat。相同位置的圆形放大图用于检查细节，底部直接列出高斯基元数、PSNR 和渲染帧率。",
+  "publication": {
+    "title": "Speedy-Splat: Fast 3D Gaussian Splatting with Sparse Pixels and Sparse Primitives",
+    "venue": "CVPR",
+    "year": 2025,
+    "presentation": "conference-paper",
+    "source_version": "2412.00578v3",
+    "evidence_url": "https://speedysplat.github.io/"
+  },
+  "curation": {
+    "figure_subtype": "qualitative-quantitative",
+    "why_selected": "在同一视角并排展示参考图、3DGS 与 Speedy-Splat。相同位置的圆形放大图用于检查细节，底部直接列出高斯基元数、PSNR 和渲染帧率。",
+    "reading_order": "先比两处放大细节，再读每种方法下方的数值。在 Tanks & Temples 的 truck 场景，作者方法将基元数从 2.6M 降至 0.26M，帧率从 184.87 升至 1148.77 FPS，PSNR 从 25.39 变为 25.34 dB。",
+    "what_to_borrow": [
+      "对生成、重建或压缩方法，把可见误差与速度、体积等代价贴在对应样例旁。场景名与测量单位也随图保留。"
+    ],
+    "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+  },
+  "source": {
+    "arxiv_id": "2412.00578v3",
+    "urls": [
+      "https://arxiv.org/abs/2412.00578v3",
+      "https://arxiv.org/pdf/2412.00578v3",
+      "https://arxiv.org/src/2412.00578v3",
+      "https://speedysplat.github.io/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Hanson, Alex",
+      "Tu, Allen",
+      "Lin, Geng",
+      "Singla, Vasu",
+      "Zwicker, Matthias",
+      "Goldstein, Tom"
+    ],
+    "page_number": 1,
+    "figure_number": 1,
+    "full_pdf_url": "https://arxiv.org/pdf/2412.00578v3",
+    "full_pdf_sha256": "c4fa061f4a981fb4ab62f9d152b04c725b8c5f9986f3c1d44fd3d25b12b227bb",
+    "archive_url": "https://arxiv.org/src/2412.00578v3",
+    "archive_sha256": "36d45639040d120e48c39c8f37f6e0edc3bca179f8d191577fd54ab143262f39",
+    "archive_members": [
+      {
+        "archive_member": "figures/speedy_splat_cover.pdf",
+        "path": "original.pdf",
+        "sha256": "0845df6e11f396821c230167246a3cebb276490e2356e39e2711c619ddf973cc"
+      }
+    ],
+    "inclusion_member": "main.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07",
+    "archive_member": "figures/speedy_splat_cover.pdf",
+    "original_sha256": "0845df6e11f396821c230167246a3cebb276490e2356e39e2711c619ddf973cc"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2412.00578v3",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。 truck 场景来自 Tanks & Temples，场景图像的权利以其来源声明为准。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 3,
+    "pdf_drawing_objects": 13,
+    "pdf_text_words": 15,
+    "notes": [
+      "PDF 保留矢量对象和原有文字，检测到 3 处位图。 SVG 将文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+    "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+    "由单图 PDF 等比例渲染 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 769,
+      "sha256": "db8eb5716ee70999bd4d94f7e3e881cf19ac5b38217b31d8cd341c8a3b52933d"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 71,
+      "sha256": "fa01995b951fd005c554ec00ca4c3af54048be3993c2dbb75ea80d1dc2a808d1"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 474567,
+      "sha256": "e5f1efeb443bb10cb89140abe838e0bbcf2d35c6dd31fa6243b53661b7be84ea"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 330397,
+      "sha256": "0845df6e11f396821c230167246a3cebb276490e2356e39e2711c619ddf973cc"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 985611,
+      "sha256": "fea11d3710d113d24f88f5c9f914cbd21b0e859f5e3eb75fdf21952f78a89e1e"
+    }
+  ],
+  "visual_reviewed": true
+}

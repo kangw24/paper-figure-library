@@ -6,7 +6,7 @@
 
 [整体方法与训练流程](../README.md#framework) · CVPR 2026 · arXiv 2603.12254v1 第 4 页，图 3
 
-[视频 00:36 · 全部 25 幅图](../../sources/video-figures-2026-12-07/README.md)
+[视频原帧 · 00:36](video-frame.png)
 
 ![AutoGaze · 把图像块选择、停止条件和训练阶段画在一行](preview.png)
 

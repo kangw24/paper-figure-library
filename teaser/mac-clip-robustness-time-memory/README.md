@@ -6,7 +6,7 @@
 
 [全文成果总览 · Highlights](../README.md#highlights) · CVPR 2026 · arXiv 2606.06938v1 第 1 页，图 1
 
-[视频 00:40 · 全部 25 幅图](../../sources/video-figures-2026-12-07/README.md)
+[视频原帧 · 00:40](video-frame.png)
 
 ![MAC · 在方法示意图下对齐鲁棒性、耗时和显存](preview.png)
 

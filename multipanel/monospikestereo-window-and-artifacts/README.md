@@ -1,6 +1,6 @@
 # 单目脉冲立体视觉 · 从采样窗口追到重建伪影
 
-CVPR 2026 · 图 2 · PDF 第 3 页 · [视频 00:42](../../sources/video-figures-2026-12-07/README.md)
+CVPR 2026 · 图 2 · PDF 第 3 页 · [视频原帧 · 00:42](video-frame.png)
 
 ![单目脉冲立体视觉 · 从采样窗口追到重建伪影](preview.png)
 

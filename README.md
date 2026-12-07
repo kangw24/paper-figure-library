@@ -13,8 +13,6 @@
 | **大图 · Multipanel** | 一张正文图内怎样安排多个子图，贯穿实验、分析与结果 | [看多面板原图](multipanel/README.md) · [引线与局部展开](multipanel/README.md#cross-panel-links) · [共用数据与坐标](multipanel/README.md#linked-data) |
 | **Element** | 模块、张量、矩阵、运算、箭头和对象等独立 SVG | [按内容分类浏览](element/README.md) |
 
-[按视频时间浏览 25 幅 CVPR 2026 论文图](sources/video-figures-2026-12-07/README.md)
-
 根目录直接提供四个素材文件夹：
 
 ```text

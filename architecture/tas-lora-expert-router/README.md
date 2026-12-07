@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 5 页 · [视频 00:20](../../sources/video-figures-2026-12-07/README.md)
+CVPR 2026 · 图 2 · PDF 第 5 页 · [视频原帧 · 00:20](video-frame.png)
 
 ![TAS-LoRA · 从专家混合展开子网路由器](preview.png)
 

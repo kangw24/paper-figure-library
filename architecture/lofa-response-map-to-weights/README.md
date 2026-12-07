@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 3 · PDF 第 4 页 · [视频 00:38](../../sources/video-figures-2026-12-07/README.md)
+CVPR 2026 · 图 3 · PDF 第 4 页 · [视频原帧 · 00:38](video-frame.png)
 
 ![LoFA · 从响应图预测到个性化低秩权重](preview.png)
 

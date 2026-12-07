@@ -6,7 +6,7 @@
 
 [方法与范式对照](../README.md#comparison) · CVPR 2026 · arXiv 2603.11618v2 第 1 页，图 1
 
-[视频 00:00 · 全部 25 幅图](../../sources/video-figures-2026-12-07/README.md)
+[视频原帧 · 00:00](video-frame.png)
 
 ![Shape-of-You · 用两只猫解释局部匹配的歧义](preview.png)
 

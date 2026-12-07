@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 3 页 · [视频 00:32](../../sources/video-figures-2026-12-07/README.md)
+CVPR 2026 · 图 2 · PDF 第 3 页 · [视频原帧 · 00:32](video-frame.png)
 
 ![GraviAlign · 用两组分布解释视频文本匹配评分](preview.png)
 

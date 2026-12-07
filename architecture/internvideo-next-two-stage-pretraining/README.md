@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 2 页 · [视频 00:22](../../sources/video-figures-2026-12-07/README.md)
+CVPR 2026 · 图 2 · PDF 第 2 页 · [视频原帧 · 00:22](video-frame.png)
 
 ![InternVideo-Next · 两阶段预训练的监督信号](preview.png)
 

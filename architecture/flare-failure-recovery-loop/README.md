@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 4 页 · [视频 00:10](../../sources/video-figures-2026-12-07/README.md)
+CVPR 2026 · 图 2 · PDF 第 4 页 · [视频原帧 · 00:10](video-frame.png)
 
 ![FLARE · 从操作失败分流到重试与复位](preview.png)
 

@@ -6,7 +6,7 @@
 
 [全文成果总览 · Highlights](../README.md#highlights) · CVPR 2026 · arXiv 2511.19995v2 第 2 页，图 2
 
-[视频 00:18 · 全部 25 幅图](../../sources/video-figures-2026-12-07/README.md)
+[视频原帧 · 00:18](video-frame.png)
 
 ![CREward · 将评测基准、奖励模型和应用放在一张图里](preview.png)
 

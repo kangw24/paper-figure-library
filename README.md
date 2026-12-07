@@ -4,11 +4,11 @@
 
 从读图目标、子图关系和黑白草图，到定稿与导出，见[通用论文绘图指南](docs/figure-design-guide.md)。
 
-**77 个 teaser · 79 个 architecture · 392 个独立 element · 58 幅大图**。
+**85 个 teaser · 79 个 architecture · 392 个独立 element · 58 幅大图**。
 
 | 分类 | 用来找什么 | 入口 |
 |---|---|---|
-| **Teaser** | 问题动机、核心想法、能力展示、领域全景与演进 | [按表达目的浏览](teaser/README.md) |
+| **Teaser** | 问题动机、核心想法、能力展示、领域全景与演进 | [按表达目的浏览](teaser/README.md) · [全文成果总览（Highlights）](teaser/README.md#highlights) |
 | **Architecture** | 整体流程、网络主干、训练框架和模块展开 | [按结构用途浏览](architecture/README.md) |
 | **大图 · Multipanel** | 一张正文图内怎样安排多个子图，贯穿实验、分析与结果 | [看多面板原图](multipanel/README.md) · [引线与局部展开](multipanel/README.md#cross-panel-links) · [共用数据与坐标](multipanel/README.md#linked-data) |
 | **Element** | 模块、张量、矩阵、运算、箭头和对象等独立 SVG | [按内容分类浏览](element/README.md) |

@@ -4,6 +4,21 @@
   "groups": {
     "teaser": [
       {
+        "id": "highlights",
+        "title": "全文成果总览 · Highlights",
+        "description": "按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。",
+        "figures": [
+          "graphcast-forecast-scorecard",
+          "kan-paper-overview",
+          "dinov2-eight-task-scaling",
+          "moment-five-task-radar",
+          "clip-dataset-score-differences",
+          "yolov10-latency-size-accuracy",
+          "speedy-splat-quality-cost",
+          "tirex-forecast-behavior"
+        ]
+      },
+      {
         "id": "comparison",
         "title": "方法与范式对照",
         "figures": [
@@ -1373,6 +1388,36 @@
       "dit-residual-add",
       "tabler-cube-3d-sphere",
       "isoflow-block"
+    ],
+    "graphcast-forecast-scorecard": [
+      "tabler-chart-line",
+      "tabler-chart-grid-dots"
+    ],
+    "kan-paper-overview": [
+      "tabler-chart-line",
+      "tabler-chart-infographic"
+    ],
+    "dinov2-eight-task-scaling": [
+      "tabler-chart-scatter",
+      "tabler-chart-line"
+    ],
+    "moment-five-task-radar": [
+      "tabler-chart-infographic"
+    ],
+    "clip-dataset-score-differences": [
+      "tabler-chart-bar"
+    ],
+    "yolov10-latency-size-accuracy": [
+      "tabler-chart-line",
+      "tabler-chart-scatter"
+    ],
+    "speedy-splat-quality-cost": [
+      "tabler-photo",
+      "tabler-camera"
+    ],
+    "tirex-forecast-behavior": [
+      "tabler-chart-line",
+      "tabler-chart-area"
     ]
   }
 }

@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "graphcast-forecast-scorecard",
+  "title": "GraphCast · 从一个代表变量读到 1,380 个预报目标",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "scorecard",
+    "graphcast",
+    "Science",
+    "2023"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "上排用 500 hPa 位势的三条评测曲线解释怎样比较预报，下排用同一套相对误差配色展开 69 个变量与气压层组合、20 个预报时效，共 1,380 个目标。",
+  "publication": {
+    "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+    "venue": "Science",
+    "year": 2023,
+    "presentation": "journal-article",
+    "source_version": "2212.12794v2",
+    "evidence_url": "https://doi.org/10.1126/science.adi2336"
+  },
+  "curation": {
+    "figure_subtype": "scorecard",
+    "why_selected": "上排用 500 hPa 位势的三条评测曲线解释怎样比较预报，下排用同一套相对误差配色展开 69 个变量与气压层组合、20 个预报时效，共 1,380 个目标。",
+    "reading_order": "先读 a–c 的均方根误差（RMSE）、相对 RMSE 差和距平相关系数（ACC）。再读 d 的色块，蓝色表示 GraphCast 误差较小，红色表示 HRES 误差较小。2018 年评测中，GraphCast 在 90.3% 的目标上取得较低 RMSE。",
+    "what_to_borrow": [
+      "当正文有上千个评测条件时，先用一个熟悉的变量解释指标方向，再把完整矩阵放在下面。保留少数反向色块，读者可以直接定位优势的边界。"
+    ],
+    "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+  },
+  "source": {
+    "arxiv_id": "2212.12794v2",
+    "urls": [
+      "https://arxiv.org/abs/2212.12794v2",
+      "https://arxiv.org/pdf/2212.12794v2",
+      "https://arxiv.org/src/2212.12794v2",
+      "https://doi.org/10.1126/science.adi2336",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Lam, Remi",
+      "Sanchez-Gonzalez, Alvaro",
+      "Willson, Matthew",
+      "Wirnsberger, Peter",
+      "Fortunato, Meire",
+      "Alet, Ferran",
+      "Ravuri, Suman",
+      "Ewalds, Timo",
+      "Eaton-Rosen, Zach",
+      "Hu, Weihua",
+      "Merose, Alexander",
+      "Hoyer, Stephan",
+      "Holland, George",
+      "Vinyals, Oriol",
+      "Stott, Jacklynn",
+      "Pritzel, Alexander",
+      "Mohamed, Shakir",
+      "Battaglia, Peter"
+    ],
+    "page_number": 6,
+    "figure_number": 2,
+    "full_pdf_url": "https://arxiv.org/pdf/2212.12794v2",
+    "full_pdf_sha256": "71ce5f63fb0b67955d38df35b766d9cd4ef27b4cd6188c7cbe4f9307b0e758c3",
+    "archive_url": "https://arxiv.org/src/2212.12794v2",
+    "archive_sha256": "42f952c83e28c84c12690b9650568a28030c342ccf033ec808033549f9e6630c",
+    "archive_members": [
+      {
+        "archive_member": "figures/fig2.pdf",
+        "path": "original.pdf",
+        "sha256": "f65a47ce852287e9c0988e3936190e20b669f4639507536140234de0ea130b7c"
+      }
+    ],
+    "inclusion_member": "main.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07",
+    "archive_member": "figures/fig2.pdf",
+    "original_sha256": "f65a47ce852287e9c0988e3936190e20b669f4639507536140234de0ea130b7c"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2212.12794v2",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 9,
+    "pdf_drawing_objects": 208,
+    "pdf_text_words": 187,
+    "notes": [
+      "PDF 保留矢量对象和原有文字，检测到 9 处位图。 SVG 将文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+    "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+    "由单图 PDF 等比例渲染 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 892,
+      "sha256": "d6c80f8c81444b60b429e5c4cdc023421f47d3e91663ea5c3f73a7904e8b797e"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 55,
+      "sha256": "e70ee50b507bc947d59c74d2ab98370efc76ff0d90c613236d32d19d447ea535"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 157277,
+      "sha256": "26291ba1b695f3d983b2c147fefef2c8c867528dd95e8b4bf764128f6ffe627e"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 35586,
+      "sha256": "f65a47ce852287e9c0988e3936190e20b669f4639507536140234de0ea130b7c"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 139420,
+      "sha256": "8d23eeae67c689d721d576c875e2646eef60bf7da839614fc46b8bbcad6a482c"
+    }
+  ],
+  "visual_reviewed": true
+}

@@ -1,0 +1,12 @@
+TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning
+Andreas Auer, Patrick Podest, Daniel Klotz, Sebastian Böck, Günter Klambauer, Sepp Hochreiter
+NeurIPS 2025 — https://papers.nips.cc/paper_files/paper/2025/hash/5356603f9c47399adfd372f77a677057-Abstract-Conference.html
+Figure 1, arXiv:2505.23719v2, p. 2
+https://arxiv.org/abs/2505.23719v2
+
+作者在此版本采用 CC BY-NC-ND 4.0。按非商业、署名及禁止分发改编作品的条件使用。保留整幅原件，PNG 仅作等比例格式转换。
+CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/
+许可依据 https://arxiv.org/abs/2505.23719v2
+
+从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。
+由单图 PDF 等比例渲染 PNG 预览。

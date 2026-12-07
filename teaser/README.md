@@ -6,12 +6,102 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
+| 全文成果总览 · Highlights | 8 | [浏览](#highlights) |
 | 方法与范式对照 | 18 | [浏览](#comparison) |
 | 多子图主题与应用总览 | 19 | [浏览](#multi-panel) |
 | 领域全景、演进与综述路线图 | 26 | [浏览](#landscape) |
 | 任务、动机与能力展示 | 9 | [浏览](#capabilities) |
 | 控制效果与优化过程 | 3 | [浏览](#control-progress) |
 | 速度与精度权衡 | 2 | [浏览](#tradeoff) |
+
+<a id="highlights"></a>
+
+## 全文成果总览 · Highlights
+
+按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。
+
+### [GraphCast · 从一个代表变量读到 1,380 个预报目标](graphcast-forecast-scorecard/README.md)
+
+上排用 500 hPa 位势的三条评测曲线解释怎样比较预报，下排用同一套相对误差配色展开 69 个变量与气压层组合、20 个预报时效，共 1,380 个目标。
+
+Science 2023 · 期刊论文
+
+[![预览](graphcast-forecast-scorecard/preview.png)](graphcast-forecast-scorecard/README.md)
+
+[说明与源文件](graphcast-forecast-scorecard/README.md) · [关联元素](graphcast-forecast-scorecard/README.md#关联范例与元素)
+
+### [KAN · 把理论、精度与可解释性连到正文](kan-paper-overview/README.md)
+
+右上把误差曲线与学得的函数结构并排，右下用三条彩色分支把数学基础、拟合精度和可解释性对应到具体章节。
+
+ICLR 2025 · 会议论文；未核实 Oral
+
+**整图位图，仅构图参考。**
+
+[![预览](kan-paper-overview/preview.png)](kan-paper-overview/README.md)
+
+[说明与源文件](kan-paper-overview/README.md) · [关联元素](kan-paper-overview/README.md#关联范例与元素)
+
+### [DINOv2 · 八类视觉任务的规模趋势](dinov2-eight-task-scaling/README.md)
+
+两行四列分别放置八类视觉任务，用相同的横轴表示计算量（FLOPs），纵轴保留每项任务自己的评价指标。
+
+TMLR 2024 · 期刊论文
+
+[![预览](dinov2-eight-task-scaling/preview.png)](dinov2-eight-task-scaling/README.md)
+
+[说明与源文件](dinov2-eight-task-scaling/README.md) · [关联元素](dinov2-eight-task-scaling/README.md#关联范例与元素)
+
+### [MOMENT · 用五条辐轴概括时间序列任务](moment-five-task-radar/README.md)
+
+用五条辐轴排列长程预测、短程预测、插补、分类和异常检测，叠加 MOMENT、GPT4TS、TimesNet 的结果。
+
+ICML 2024 · 会议论文；未核实 Oral
+
+[![预览](moment-five-task-radar/preview.png)](moment-five-task-radar/README.md)
+
+[说明与源文件](moment-five-task-radar/README.md) · [关联元素](moment-five-task-radar/README.md#关联范例与元素)
+
+### [CLIP · 27 个数据集共用一条零差值线](clip-dataset-score-differences/README.md)
+
+每行一个数据集，以零为界排列零样本 CLIP 相对 ResNet-50 特征上线性分类器的分数差。27 行同时呈现 16 项领先和 11 项落后。
+
+ICML 2021 · 会议论文；未核实 Oral
+
+[![预览](clip-dataset-score-differences/preview.png)](clip-dataset-score-differences/README.md)
+
+[说明与源文件](clip-dataset-score-differences/README.md) · [关联元素](clip-dataset-score-differences/README.md#关联范例与元素)
+
+### [YOLOv10 · 同一准确度下比较时延与参数量](yolov10-latency-size-accuracy/README.md)
+
+两张图使用相同的 COCO 平均精度（AP）纵轴与方法配色，横轴分别是端到端时延和参数量。沿同一 AP 水平可以读取两种成本。
+
+NeurIPS 2024 · 会议论文；未核实 Oral
+
+[![预览](yolov10-latency-size-accuracy/preview.png)](yolov10-latency-size-accuracy/README.md)
+
+[说明与源文件](yolov10-latency-size-accuracy/README.md) · [关联元素](yolov10-latency-size-accuracy/README.md#关联范例与元素)
+
+### [Speedy-Splat · 局部画质、基元数量与帧率同屏](speedy-splat-quality-cost/README.md)
+
+在同一视角并排展示参考图、3DGS 与 Speedy-Splat。相同位置的圆形放大图用于检查细节，底部直接列出高斯基元数、PSNR 和渲染帧率。
+
+CVPR 2025 · 会议论文；未核实 Oral
+
+[![预览](speedy-splat-quality-cost/preview.png)](speedy-splat-quality-cost/README.md)
+
+[说明与源文件](speedy-splat-quality-cost/README.md) · [关联元素](speedy-splat-quality-cost/README.md#关联范例与元素)
+
+### [TiRex · 两段序列展示尖峰预测与不确定性](tirex-forecast-behavior/README.md)
+
+两组预测各用一幅全时段曲线交代上下文，再放大四种模型的预测窗口。左组比较周期性短尖峰，右组比较较长预测区间内的不确定性估计。
+
+NeurIPS 2025 · 会议论文；未核实 Oral
+
+[![预览](tirex-forecast-behavior/preview.png)](tirex-forecast-behavior/README.md)
+
+[说明与源文件](tirex-forecast-behavior/README.md) · [关联元素](tirex-forecast-behavior/README.md#关联范例与元素)
+
 
 <a id="comparison"></a>
 

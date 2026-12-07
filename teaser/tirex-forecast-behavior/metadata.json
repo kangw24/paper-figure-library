@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "id": "tirex-forecast-behavior",
+  "title": "TiRex · 两段序列展示尖峰预测与不确定性",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "forecast-examples",
+    "tirex",
+    "NeurIPS",
+    "2025"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "两组预测各用一幅全时段曲线交代上下文，再放大四种模型的预测窗口。左组比较周期性短尖峰，右组比较较长预测区间内的不确定性估计。",
+  "publication": {
+    "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+    "venue": "NeurIPS",
+    "year": 2025,
+    "presentation": "conference-paper",
+    "source_version": "2505.23719v2",
+    "evidence_url": "https://papers.nips.cc/paper_files/paper/2025/hash/5356603f9c47399adfd372f77a677057-Abstract-Conference.html"
+  },
+  "curation": {
+    "figure_subtype": "forecast-examples",
+    "why_selected": "两组预测各用一幅全时段曲线交代上下文，再放大四种模型的预测窗口。左组比较周期性短尖峰，右组比较较长预测区间内的不确定性估计。",
+    "reading_order": "对照蓝色真实值、橙色中位数预测与灰色预测区间。左组观察尖峰的时间和幅度，右组观察预测区间是否随预报步数塌缩。两组都是作者从 GIFT-Eval 选出的具体样例。",
+    "what_to_borrow": [
+      "两个结论涉及不同的时序行为时，可各选一段代表序列，保留相同的预测窗口、颜色和模型顺序，让读者直接比较。"
+    ],
+    "reviewed_from": "原论文对应页、作者原件与 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2505.23719v2",
+    "urls": [
+      "https://arxiv.org/abs/2505.23719v2",
+      "https://arxiv.org/pdf/2505.23719v2",
+      "https://arxiv.org/src/2505.23719v2",
+      "https://papers.nips.cc/paper_files/paper/2025/hash/5356603f9c47399adfd372f77a677057-Abstract-Conference.html",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    ],
+    "authors": [
+      "Auer, Andreas",
+      "Podest, Patrick",
+      "Klotz, Daniel",
+      "Böck, Sebastian",
+      "Klambauer, Günter",
+      "Hochreiter, Sepp"
+    ],
+    "page_number": 2,
+    "figure_number": 1,
+    "full_pdf_url": "https://arxiv.org/pdf/2505.23719v2",
+    "full_pdf_sha256": "0497772375f595d72f2405862cbdbb3295e7d91c6baa29f3b5ba93e48d1fb121",
+    "archive_url": "https://arxiv.org/src/2505.23719v2",
+    "archive_sha256": "182f67a316c97f2fa8e8fb0e9efcc3bd15f9d78d29c11dab026718906bd43116",
+    "archive_members": [
+      {
+        "archive_member": "qualtative_examples/main_comp.pdf",
+        "path": "original.pdf",
+        "sha256": "31922ba415c25329878ee9ae408ee4fedeeb02871e92b63a325ca332e02f5db2"
+      }
+    ],
+    "inclusion_member": "main.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "retrieved_date": "2026-12-07",
+    "archive_member": "qualtative_examples/main_comp.pdf",
+    "original_sha256": "31922ba415c25329878ee9ae408ee4fedeeb02871e92b63a325ca332e02f5db2"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2505.23719v2",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在此版本采用 CC BY-NC-ND 4.0。按非商业、署名及禁止分发改编作品的条件使用。保留整幅原件，PNG 仅作等比例格式转换。"
+  },
+  "editability": {
+    "level": "vector",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 0,
+    "pdf_drawing_objects": 122,
+    "pdf_text_words": 59,
+    "notes": [
+      "PDF 保留矢量对象和原有文字，检测到 0 处位图。"
+    ]
+  },
+  "changes": [
+    "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+    "由单图 PDF 等比例渲染 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 802,
+      "sha256": "d2b78cd716872e354f86963a898fb21e9d4b288d66b18748efd9d786c4218acb"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 74,
+      "sha256": "80211f4c607fb870c4ead302975c00f7c446b66f00edeab73993d5c52b4f8c40"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 155654,
+      "sha256": "31922ba415c25329878ee9ae408ee4fedeeb02871e92b63a325ca332e02f5db2"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 154535,
+      "sha256": "efc6e43978d14aed076823fc94b26272eaabb21b3f0828f5e2b1d4967d3fa645"
+    }
+  ],
+  "visual_reviewed": true
+}

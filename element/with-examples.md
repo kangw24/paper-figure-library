@@ -30,6 +30,14 @@
 
 | 范例 | 现有元素 |
 |---|---|
+| [GraphCast · 从一个代表变量读到 1,380 个预报目标](../teaser/graphcast-forecast-scorecard/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [网格图符号](svg/tabler-chart-grid-dots.svg) |
+| [KAN · 把理论、精度与可解释性连到正文](../teaser/kan-paper-overview/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [信息图符号](svg/tabler-chart-infographic.svg) |
+| [DINOv2 · 八类视觉任务的规模趋势](../teaser/dinov2-eight-task-scaling/README.md) | [散点图符号](svg/tabler-chart-scatter.svg) · [折线图符号](svg/tabler-chart-line.svg) |
+| [MOMENT · 用五条辐轴概括时间序列任务](../teaser/moment-five-task-radar/README.md) | [信息图符号](svg/tabler-chart-infographic.svg) |
+| [CLIP · 27 个数据集共用一条零差值线](../teaser/clip-dataset-score-differences/README.md) | [柱状图符号](svg/tabler-chart-bar.svg) |
+| [YOLOv10 · 同一准确度下比较时延与参数量](../teaser/yolov10-latency-size-accuracy/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [散点图符号](svg/tabler-chart-scatter.svg) |
+| [Speedy-Splat · 局部画质、基元数量与帧率同屏](../teaser/speedy-splat-quality-cost/README.md) | [图像](svg/tabler-photo.svg) · [相机](svg/tabler-camera.svg) |
+| [TiRex · 两段序列展示尖峰预测与不确定性](../teaser/tirex-forecast-behavior/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [面积图符号](svg/tabler-chart-area.svg) |
 | [HippoRAG · 普通 RAG、人类记忆与海马索引对照](../teaser/hipporag-human-memory-comparison/README.md) | [大脑](svg/tabler-brain.svg) · [网络](svg/tabler-network.svg) · [数据库](svg/tabler-database.svg) · [勾选](svg/tabler-check.svg) · [大脑侧视图（Servier）](svg/bioicons-brain-servier-1.svg) · [大脑与脑干（Servier）](svg/bioicons-brain-servier-2.svg) · [脑冠状面与海马定位](svg/bioicons-brain-hippocampus.svg) · [锥体神经元](svg/bioicons-pyramidal-neuron.svg) |
 | [MemOS · LLM 记忆、人类类比与可管理记忆三阶段](../teaser/memos-memory-evolution-three-stages/README.md) | [大脑](svg/tabler-brain.svg) · [数据库](svg/tabler-database.svg) · [回环箭头](svg/tabler-arrow-loop-right.svg) · [pencil](svg/bioicons-pencil.svg) · [大脑侧视图（Servier）](svg/bioicons-brain-servier-1.svg) · [大脑与脑干（Servier）](svg/bioicons-brain-servier-2.svg) · [脑冠状面与海马定位](svg/bioicons-brain-hippocampus.svg) · [锥体神经元](svg/bioicons-pyramidal-neuron.svg) |
 | [MemOS · 文本、激活与参数记忆的双向转化](../teaser/memos-three-memory-consolidation-paths/README.md) | [数据库](svg/tabler-database.svg) · [大脑](svg/tabler-brain.svg) · [水平双向箭头](svg/tabler-arrows-right-left.svg) · [文本文件](svg/tabler-file-text.svg) |

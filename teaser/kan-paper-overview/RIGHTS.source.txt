@@ -1,0 +1,12 @@
+KAN: Kolmogorov-Arnold Networks
+Ziming Liu, Yixuan Wang, Sachin Vaidya, Fabian Ruehle, James Halverson, Marin Soljačić, Thomas Y. Hou, Max Tegmark
+ICLR 2025 — https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html
+Figure 2.1, arXiv:2404.19756v5, p. 3
+https://arxiv.org/abs/2404.19756v5
+
+作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。 图中历史人物照片的独立授权未核实。
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+许可依据 https://arxiv.org/abs/2404.19756v5
+
+从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。
+从原始 PNG 等比例缩小生成浏览预览。

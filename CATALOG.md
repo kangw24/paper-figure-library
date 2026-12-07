@@ -6,7 +6,7 @@
 
 | 类别 | 数量 | 入口 |
 |---|---:|---|
-| Teaser 范例 | 77 | [浏览](teaser/README.md) |
+| Teaser 范例 | 85 | [浏览](teaser/README.md) |
 | Architecture 范例 | 79 | [浏览](architecture/README.md) |
 | 多面板大图 | 58 | [浏览](multipanel/README.md) |
 | Element 最小可复用元素 | 392 | [按内容与来源浏览](element/README.md) |
@@ -34,6 +34,17 @@ ICCV 2021 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：MIT（来源仓库）；照片与实验结果按原来源保留。。
 [原文件](teaser/birefractive-rgbd/source.svg) · [来源记录](teaser/birefractive-rgbd/metadata.json)
+
+### [CLIP · 27 个数据集共用一条零差值线](teaser/clip-dataset-score-differences/README.md)
+
+每行一个数据集，以零为界排列零样本 CLIP 相对 ResNet-50 特征上线性分类器的分数差。27 行同时呈现 16 项领先和 11 项落后。
+
+ICML 2021 · 会议论文，未核实 Oral · 矢量结构
+
+[<img src="teaser/clip-dataset-score-differences/preview.png" width="760" alt="CLIP · 27 个数据集共用一条零差值线">](teaser/clip-dataset-score-differences/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/clip-dataset-score-differences/original.pdf) · [来源记录](teaser/clip-dataset-score-differences/metadata.json)
 
 ### [Cortex · 生物系统巩固与模型记忆巩固类比](teaser/cortex-memory-consolidation/README.md)
 
@@ -65,6 +76,17 @@ CVPR 2025 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：MIT。
 [原文件](teaser/decollage/source.svg) · [来源记录](teaser/decollage/metadata.json)
+
+### [DINOv2 · 八类视觉任务的规模趋势](teaser/dinov2-eight-task-scaling/README.md)
+
+两行四列分别放置八类视觉任务，用相同的横轴表示计算量（FLOPs），纵轴保留每项任务自己的评价指标。
+
+TMLR 2024 · 期刊论文 · 矢量结构
+
+[<img src="teaser/dinov2-eight-task-scaling/preview.png" width="760" alt="DINOv2 · 八类视觉任务的规模趋势">](teaser/dinov2-eight-task-scaling/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/dinov2-eight-task-scaling/original.pdf) · [来源记录](teaser/dinov2-eight-task-scaling/metadata.json)
 
 ### [DPO · RLHF 与直接偏好优化的流程简化](teaser/dpo-comparison/README.md)
 
@@ -99,6 +121,17 @@ ICML 2024 · Oral · 矢量 + 原有位图
 来源类型：论文范例。许可：作者保留权利 / 参考收录。
 [原文件](teaser/genie-interaction/source.svg) · [来源记录](teaser/genie-interaction/metadata.json)
 
+### [GraphCast · 从一个代表变量读到 1,380 个预报目标](teaser/graphcast-forecast-scorecard/README.md)
+
+上排用 500 hPa 位势的三条评测曲线解释怎样比较预报，下排用同一套相对误差配色展开 69 个变量与气压层组合、20 个预报时效，共 1,380 个目标。
+
+Science 2023 · 期刊论文 · 矢量 + 原有位图
+
+[<img src="teaser/graphcast-forecast-scorecard/preview.png" width="760" alt="GraphCast · 从一个代表变量读到 1,380 个预报目标">](teaser/graphcast-forecast-scorecard/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/graphcast-forecast-scorecard/original.pdf) · [来源记录](teaser/graphcast-forecast-scorecard/metadata.json)
+
 ### [HippoRAG · 普通 RAG、人类记忆与海马索引对照](teaser/hipporag-human-memory-comparison/README.md)
 
 三行共享同一索引与问答任务，比较普通 RAG、人类记忆和 HippoRAG；脑区高亮、知识关联和答案对错一起解释方法动机。
@@ -118,6 +151,17 @@ NeurIPS 2024 · 会议论文，未核实 Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者 README 声明 CC BY-NC 4.0；内嵌示例素材保留原出处。。
 [原文件](teaser/k-lora/source.svg) · [来源记录](teaser/k-lora/metadata.json)
+
+### [KAN · 把理论、精度与可解释性连到正文](teaser/kan-paper-overview/README.md)
+
+右上把误差曲线与学得的函数结构并排，右下用三条彩色分支把数学基础、拟合精度和可解释性对应到具体章节。
+
+ICLR 2025 · 会议论文，未核实 Oral · 整图位图，仅构图参考
+
+[<img src="teaser/kan-paper-overview/preview.png" width="760" alt="KAN · 把理论、精度与可解释性连到正文">](teaser/kan-paper-overview/original.png)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/kan-paper-overview/original.png) · [来源记录](teaser/kan-paper-overview/metadata.json)
 
 ### [LightGlue：速度与精度权衡](teaser/lightglue-tradeoff/README.md)
 
@@ -183,6 +227,17 @@ Nature Machine Intelligence 2026 · 期刊论文 · 整图位图，仅构图参�
 来源类型：论文范例。许可：© 2025 The Author(s), under exclusive licence to Springer Nature Limited。
 [原文件](teaser/metaai-current-diffusion-design-overview/original.png) · [来源记录](teaser/metaai-current-diffusion-design-overview/metadata.json)
 
+### [MOMENT · 用五条辐轴概括时间序列任务](teaser/moment-five-task-radar/README.md)
+
+用五条辐轴排列长程预测、短程预测、插补、分类和异常检测，叠加 MOMENT、GPT4TS、TimesNet 的结果。
+
+ICML 2024 · 会议论文，未核实 Oral · 矢量结构
+
+[<img src="teaser/moment-five-task-radar/preview.png" width="760" alt="MOMENT · 用五条辐轴概括时间序列任务">](teaser/moment-five-task-radar/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/moment-five-task-radar/original.pdf) · [来源记录](teaser/moment-five-task-radar/metadata.json)
+
 ### [MVSplat · 重建质量、速度与参数量的并列对照](teaser/mvsplat-comparison/README.md)
 
 用同一输入将两种方法的三维外观和深度排在两侧，中央小图直接补充速度与参数量，使定性效果和成本在同一个版式中对齐。
@@ -240,6 +295,17 @@ ICLR 2025 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：MIT（来源仓库）；渲染素材保留原论文出处。。
 [原文件](teaser/shaddr/source.svg) · [来源记录](teaser/shaddr/metadata.json)
+
+### [Speedy-Splat · 局部画质、基元数量与帧率同屏](teaser/speedy-splat-quality-cost/README.md)
+
+在同一视角并排展示参考图、3DGS 与 Speedy-Splat。相同位置的圆形放大图用于检查细节，底部直接列出高斯基元数、PSNR 和渲染帧率。
+
+CVPR 2025 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="teaser/speedy-splat-quality-cost/preview.png" width="760" alt="Speedy-Splat · 局部画质、基元数量与帧率同屏">](teaser/speedy-splat-quality-cost/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/speedy-splat-quality-cost/original.pdf) · [来源记录](teaser/speedy-splat-quality-cost/metadata.json)
 
 ### [3D 生成概念地图 · 表示、学习目标与生成范式](teaser/survey-3d-representation-generators/README.md)
 
@@ -824,6 +890,17 @@ arXiv 2026 · 预印本 · 综述 · 矢量 + 原有位图
 来源类型：论文范例。许可：CC-BY-4.0。
 [原文件](teaser/survey-world-model-capability-ladder/original.pdf) · [来源记录](teaser/survey-world-model-capability-ladder/metadata.json)
 
+### [TiRex · 两段序列展示尖峰预测与不确定性](teaser/tirex-forecast-behavior/README.md)
+
+两组预测各用一幅全时段曲线交代上下文，再放大四种模型的预测窗口。左组比较周期性短尖峰，右组比较较长预测区间内的不确定性估计。
+
+NeurIPS 2025 · 会议论文，未核实 Oral · 矢量结构
+
+[<img src="teaser/tirex-forecast-behavior/preview.png" width="760" alt="TiRex · 两段序列展示尖峰预测与不确定性">](teaser/tirex-forecast-behavior/original.pdf)
+
+来源类型：论文范例。许可：CC BY-NC-ND 4.0。
+[原文件](teaser/tirex-forecast-behavior/original.pdf) · [来源记录](teaser/tirex-forecast-behavior/metadata.json)
+
 ### [VAR · 从逐 token 到逐尺度生成的范式对照](teaser/var-paradigm/README.md)
 
 同一张图比较语言自回归、图像逐 token 生成和逐尺度生成，核心差异直接表现为生成顺序与尺度变化。
@@ -845,6 +922,17 @@ CVPR 2025 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者保留权利 / 参考收录。
 [原文件](teaser/vggt-capabilities/source.svg) · [来源记录](teaser/vggt-capabilities/metadata.json)
+
+### [YOLOv10 · 同一准确度下比较时延与参数量](teaser/yolov10-latency-size-accuracy/README.md)
+
+两张图使用相同的 COCO 平均精度（AP）纵轴与方法配色，横轴分别是端到端时延和参数量。沿同一 AP 水平可以读取两种成本。
+
+NeurIPS 2024 · 会议论文，未核实 Oral · 矢量结构
+
+[<img src="teaser/yolov10-latency-size-accuracy/preview.png" width="760" alt="YOLOv10 · 同一准确度下比较时延与参数量">](teaser/yolov10-latency-size-accuracy/figure.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/yolov10-latency-size-accuracy/figure.pdf) · [来源记录](teaser/yolov10-latency-size-accuracy/metadata.json)
 
 ## Architecture 范例
 

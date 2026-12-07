@@ -1,0 +1,13 @@
+MOMENT: A Family of Open Time-series Foundation Models
+Mononito Goswami, Konrad Szafer, Arjun Choudhry, Yifu Cai, Shuo Li, Artur Dubrawski
+ICML 2024 — https://proceedings.mlr.press/v235/goswami24a.html
+Figure 1, arXiv:2402.03885v3, p. 1
+https://arxiv.org/abs/2402.03885v3
+
+作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+许可依据 https://arxiv.org/abs/2402.03885v3
+
+从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。
+由单图 PDF 导出自包含 SVG，文字转为轮廓。
+由单图 PDF 等比例渲染 PNG 预览。

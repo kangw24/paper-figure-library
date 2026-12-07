@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "counts": {
-    "teaser": 77,
+    "teaser": 85,
     "architecture": 79,
     "multipanel": 58,
     "element": 392,
@@ -239,6 +239,151 @@
       "readme_path": "teaser/birefractive-rgbd/README.md",
       "primary_path": "teaser/birefractive-rgbd/source.svg",
       "preview_path": "teaser/birefractive-rgbd/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "clip-dataset-score-differences",
+      "title": "CLIP · 27 个数据集共用一条零差值线",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "diverging-bars",
+        "clip",
+        "ICML",
+        "2021"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "每行一个数据集，以零为界排列零样本 CLIP 相对 ResNet-50 特征上线性分类器的分数差。27 行同时呈现 16 项领先和 11 项落后。",
+      "publication": {
+        "title": "Learning Transferable Visual Models From Natural Language Supervision",
+        "venue": "ICML",
+        "year": 2021,
+        "presentation": "conference-paper",
+        "source_version": "2103.00020v1",
+        "evidence_url": "https://proceedings.mlr.press/v139/radford21a.html"
+      },
+      "curation": {
+        "figure_subtype": "diverging-bars",
+        "why_selected": "每行一个数据集，以零为界排列零样本 CLIP 相对 ResNet-50 特征上线性分类器的分数差。27 行同时呈现 16 项领先和 11 项落后。",
+        "reading_order": "从零线向外读差值大小，再看两端的数据集。StanfordCars 为 +28.9，EuroSAT 为 −37.1。作者预印本是第 8 页图 5，ICML 正式版是 PDF 第 5 页图 4。",
+        "what_to_borrow": [
+          "有统一基线、数据集很多时，将差值按大小排序，并把任务名与差值直接放在条形旁边。汇总胜场的同时仍可看到具体输在哪里。"
+        ],
+        "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+      },
+      "source": {
+        "arxiv_id": "2103.00020v1",
+        "urls": [
+          "https://arxiv.org/abs/2103.00020v1",
+          "https://arxiv.org/pdf/2103.00020v1",
+          "https://arxiv.org/src/2103.00020v1",
+          "https://proceedings.mlr.press/v139/radford21a.html",
+          "https://proceedings.mlr.press/pmlr-license-agreement.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Radford, Alec",
+          "Kim, Jong Wook",
+          "Hallacy, Chris",
+          "Ramesh, Aditya",
+          "Goh, Gabriel",
+          "Agarwal, Sandhini",
+          "Sastry, Girish",
+          "Askell, Amanda",
+          "Mishkin, Pamela",
+          "Clark, Jack",
+          "Krueger, Gretchen",
+          "Sutskever, Ilya"
+        ],
+        "page_number": 8,
+        "figure_number": 5,
+        "full_pdf_url": "https://arxiv.org/pdf/2103.00020v1",
+        "full_pdf_sha256": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+        "archive_url": "https://arxiv.org/src/2103.00020v1",
+        "archive_sha256": "3654458fb40bfa2b027a3f8d2118e1ae47eb29926d3974ea38128cdaa2013b93",
+        "archive_members": [
+          {
+            "archive_member": "zs-clip-vs-rn50.pdf",
+            "path": "original.pdf",
+            "sha256": "97effef77a8c07a7301d887e12a64cea93aa85a35f33573e1554b6a570a0d82d"
+          }
+        ],
+        "inclusion_member": "clip_paper.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "retrieved_date": "2026-12-07",
+        "published_figure_number": 4,
+        "published_pdf_page": 5,
+        "archive_member": "zs-clip-vs-rn50.pdf",
+        "original_sha256": "97effef77a8c07a7301d887e12a64cea93aa85a35f33573e1554b6a570a0d82d"
+      },
+      "license": {
+        "status": "publication-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+        "file": "RIGHTS.source.txt",
+        "note": "发表版图文依据 ICML 的出版条款使用 CC BY 4.0。此处保存同图的作者源件。arXiv 页面另列非排他分发许可。"
+      },
+      "editability": {
+        "level": "vector",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 0,
+        "pdf_drawing_objects": 44,
+        "pdf_text_words": 73,
+        "notes": [
+          "PDF 保留矢量对象和原有文字，检测到 0 处位图。 SVG 将文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+        "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+        "由单图 PDF 等比例渲染 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 846,
+          "sha256": "3a4fff98c5e30cdad7e60b6bda22765bcfc34370d66086eb95a4398a5f4e8e22"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 74,
+          "sha256": "2807c74ad32330e3e815ef643ad9dc84c2c5898b1a2233cdfec1f9280682d77f"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 79915,
+          "sha256": "1673a6218e04a0ea1cf1c6d9a2b651f40760e4095dece9c592ccb5e88c3d3c73"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 22356,
+          "sha256": "97effef77a8c07a7301d887e12a64cea93aa85a35f33573e1554b6a570a0d82d"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 198481,
+          "sha256": "eb8225f5e7fdb00f7131c4e141b1237905d1f5a33605ca67aa5645c7c64a3511"
+        }
+      ],
+      "visual_reviewed": true,
+      "path": "teaser/clip-dataset-score-differences",
+      "metadata_path": "teaser/clip-dataset-score-differences/metadata.json",
+      "readme_path": "teaser/clip-dataset-score-differences/README.md",
+      "primary_path": "teaser/clip-dataset-score-differences/original.pdf",
+      "preview_path": "teaser/clip-dataset-score-differences/preview.png"
     },
     {
       "schema_version": 1,
@@ -627,6 +772,163 @@
       "readme_path": "teaser/decollage/README.md",
       "primary_path": "teaser/decollage/source.svg",
       "preview_path": "teaser/decollage/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "dinov2-eight-task-scaling",
+      "title": "DINOv2 · 八类视觉任务的规模趋势",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "small-multiples",
+        "dinov2",
+        "TMLR",
+        "2024"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "两行四列分别放置八类视觉任务，用相同的横轴表示计算量（FLOPs），纵轴保留每项任务自己的评价指标。",
+      "publication": {
+        "title": "DINOv2: Learning Robust Visual Features without Supervision",
+        "venue": "TMLR",
+        "year": 2024,
+        "presentation": "journal-article",
+        "source_version": "2304.07193v2",
+        "evidence_url": "https://openreview.net/forum?id=a68SUt6zFt"
+      },
+      "curation": {
+        "figure_subtype": "small-multiples",
+        "why_selected": "两行四列分别放置八类视觉任务，用相同的横轴表示计算量（FLOPs），纵轴保留每项任务自己的评价指标。",
+        "reading_order": "先在单个面板比较蓝色 DINOv2 曲线和两组基线点，再跨面板看趋势。深度估计的误差越低越好。虚线标记各面板中最好的弱监督基线。",
+        "what_to_borrow": [
+          "多任务的指标单位各异时，可以统一横轴、方法颜色和图例，让每个纵轴保留自己的单位和优劣方向。"
+        ],
+        "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+      },
+      "source": {
+        "arxiv_id": "2304.07193v2",
+        "urls": [
+          "https://arxiv.org/abs/2304.07193v2",
+          "https://arxiv.org/pdf/2304.07193v2",
+          "https://arxiv.org/src/2304.07193v2",
+          "https://openreview.net/forum?id=a68SUt6zFt",
+          "https://www.jmlr.org/tmlr/author-guide.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Oquab, Maxime",
+          "Darcet, Timothée",
+          "Moutakanni, Théo",
+          "Vo, Huy",
+          "Szafraniec, Marc",
+          "Khalidov, Vasil",
+          "Fernandez, Pierre",
+          "Haziza, Daniel",
+          "Massa, Francisco",
+          "El-Nouby, Alaaeldin",
+          "Assran, Mahmoud",
+          "Ballas, Nicolas",
+          "Galuba, Wojciech",
+          "Howes, Russell",
+          "Huang, Po-Yao",
+          "Li, Shang-Wen",
+          "Misra, Ishan",
+          "Rabbat, Michael",
+          "Sharma, Vasu",
+          "Synnaeve, Gabriel",
+          "Xu, Hu",
+          "Jegou, Hervé",
+          "Mairal, Julien",
+          "Labatut, Patrick",
+          "Joulin, Armand",
+          "Bojanowski, Piotr"
+        ],
+        "page_number": 3,
+        "figure_number": 2,
+        "full_pdf_url": "https://arxiv.org/pdf/2304.07193v2",
+        "full_pdf_sha256": "3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91",
+        "archive_url": "https://arxiv.org/src/2304.07193v2",
+        "archive_sha256": "31c442a905b86d1f9b2b99e5fcf5df9fa58d71831764020fd713ed340457c35e",
+        "archive_members": [
+          {
+            "archive_member": "pullfigure_5.pdf",
+            "path": "original.pdf",
+            "sha256": "fb0f2f38b0a2efd29b507549eb55df50cdd77be7f247a76a92c3e151250f5e00"
+          }
+        ],
+        "inclusion_member": "related.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "retrieved_date": "2026-12-07",
+        "archive_member": "pullfigure_5.pdf",
+        "original_sha256": "fb0f2f38b0a2efd29b507549eb55df50cdd77be7f247a76a92c3e151250f5e00"
+      },
+      "license": {
+        "status": "publication-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.jmlr.org/tmlr/author-guide.html",
+        "file": "RIGHTS.source.txt",
+        "note": "发表版图文依据 TMLR 的出版条款使用 CC BY 4.0。此处保存同图的作者源件。arXiv 页面另列非排他分发许可。"
+      },
+      "editability": {
+        "level": "vector",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 0,
+        "pdf_drawing_objects": 581,
+        "pdf_text_words": 91,
+        "notes": [
+          "PDF 保留矢量对象和原有文字，检测到 0 处位图。 SVG 将文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+        "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+        "由单图 PDF 等比例渲染 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 1031,
+          "sha256": "de3054e30ef958bb7078446e801503b5b62e83b6c5dd73fa73543197b2ce6de8"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 37,
+          "sha256": "2bd7515be98a3f08af2f1b2a05efe4e3735928b950ef64dc49f341fa71ea33c6"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 254455,
+          "sha256": "f8ebafd8c564a20719b3af7bcea5b816fec6e00a9cfd0d6d02c1e9cdd12c2f53"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 36291,
+          "sha256": "fb0f2f38b0a2efd29b507549eb55df50cdd77be7f247a76a92c3e151250f5e00"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 132659,
+          "sha256": "af7db1a2d0c0acad7dcd66222cd55857c2af8fc8cabbd2d53ae3671de52d1c59"
+        }
+      ],
+      "visual_reviewed": true,
+      "path": "teaser/dinov2-eight-task-scaling",
+      "metadata_path": "teaser/dinov2-eight-task-scaling/metadata.json",
+      "readme_path": "teaser/dinov2-eight-task-scaling/README.md",
+      "primary_path": "teaser/dinov2-eight-task-scaling/original.pdf",
+      "preview_path": "teaser/dinov2-eight-task-scaling/preview.png"
     },
     {
       "schema_version": 1,
@@ -1065,6 +1367,154 @@
     },
     {
       "schema_version": 1,
+      "id": "graphcast-forecast-scorecard",
+      "title": "GraphCast · 从一个代表变量读到 1,380 个预报目标",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "scorecard",
+        "graphcast",
+        "Science",
+        "2023"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "上排用 500 hPa 位势的三条评测曲线解释怎样比较预报，下排用同一套相对误差配色展开 69 个变量与气压层组合、20 个预报时效，共 1,380 个目标。",
+      "publication": {
+        "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+        "venue": "Science",
+        "year": 2023,
+        "presentation": "journal-article",
+        "source_version": "2212.12794v2",
+        "evidence_url": "https://doi.org/10.1126/science.adi2336"
+      },
+      "curation": {
+        "figure_subtype": "scorecard",
+        "why_selected": "上排用 500 hPa 位势的三条评测曲线解释怎样比较预报，下排用同一套相对误差配色展开 69 个变量与气压层组合、20 个预报时效，共 1,380 个目标。",
+        "reading_order": "先读 a–c 的均方根误差（RMSE）、相对 RMSE 差和距平相关系数（ACC）。再读 d 的色块，蓝色表示 GraphCast 误差较小，红色表示 HRES 误差较小。2018 年评测中，GraphCast 在 90.3% 的目标上取得较低 RMSE。",
+        "what_to_borrow": [
+          "当正文有上千个评测条件时，先用一个熟悉的变量解释指标方向，再把完整矩阵放在下面。保留少数反向色块，读者可以直接定位优势的边界。"
+        ],
+        "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+      },
+      "source": {
+        "arxiv_id": "2212.12794v2",
+        "urls": [
+          "https://arxiv.org/abs/2212.12794v2",
+          "https://arxiv.org/pdf/2212.12794v2",
+          "https://arxiv.org/src/2212.12794v2",
+          "https://doi.org/10.1126/science.adi2336",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Lam, Remi",
+          "Sanchez-Gonzalez, Alvaro",
+          "Willson, Matthew",
+          "Wirnsberger, Peter",
+          "Fortunato, Meire",
+          "Alet, Ferran",
+          "Ravuri, Suman",
+          "Ewalds, Timo",
+          "Eaton-Rosen, Zach",
+          "Hu, Weihua",
+          "Merose, Alexander",
+          "Hoyer, Stephan",
+          "Holland, George",
+          "Vinyals, Oriol",
+          "Stott, Jacklynn",
+          "Pritzel, Alexander",
+          "Mohamed, Shakir",
+          "Battaglia, Peter"
+        ],
+        "page_number": 6,
+        "figure_number": 2,
+        "full_pdf_url": "https://arxiv.org/pdf/2212.12794v2",
+        "full_pdf_sha256": "71ce5f63fb0b67955d38df35b766d9cd4ef27b4cd6188c7cbe4f9307b0e758c3",
+        "archive_url": "https://arxiv.org/src/2212.12794v2",
+        "archive_sha256": "42f952c83e28c84c12690b9650568a28030c342ccf033ec808033549f9e6630c",
+        "archive_members": [
+          {
+            "archive_member": "figures/fig2.pdf",
+            "path": "original.pdf",
+            "sha256": "f65a47ce852287e9c0988e3936190e20b669f4639507536140234de0ea130b7c"
+          }
+        ],
+        "inclusion_member": "main.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07",
+        "archive_member": "figures/fig2.pdf",
+        "original_sha256": "f65a47ce852287e9c0988e3936190e20b669f4639507536140234de0ea130b7c"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2212.12794v2",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 9,
+        "pdf_drawing_objects": 208,
+        "pdf_text_words": 187,
+        "notes": [
+          "PDF 保留矢量对象和原有文字，检测到 9 处位图。 SVG 将文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+        "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+        "由单图 PDF 等比例渲染 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 892,
+          "sha256": "d6c80f8c81444b60b429e5c4cdc023421f47d3e91663ea5c3f73a7904e8b797e"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 55,
+          "sha256": "e70ee50b507bc947d59c74d2ab98370efc76ff0d90c613236d32d19d447ea535"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 157277,
+          "sha256": "26291ba1b695f3d983b2c147fefef2c8c867528dd95e8b4bf764128f6ffe627e"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 35586,
+          "sha256": "f65a47ce852287e9c0988e3936190e20b669f4639507536140234de0ea130b7c"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 139420,
+          "sha256": "8d23eeae67c689d721d576c875e2646eef60bf7da839614fc46b8bbcad6a482c"
+        }
+      ],
+      "visual_reviewed": true,
+      "path": "teaser/graphcast-forecast-scorecard",
+      "metadata_path": "teaser/graphcast-forecast-scorecard/metadata.json",
+      "readme_path": "teaser/graphcast-forecast-scorecard/README.md",
+      "primary_path": "teaser/graphcast-forecast-scorecard/original.pdf",
+      "preview_path": "teaser/graphcast-forecast-scorecard/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "hipporag-human-memory-comparison",
       "title": "HippoRAG · 普通 RAG、人类记忆与海马索引对照",
       "category": "teaser",
@@ -1314,6 +1764,139 @@
       "readme_path": "teaser/k-lora/README.md",
       "primary_path": "teaser/k-lora/source.svg",
       "preview_path": "teaser/k-lora/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "kan-paper-overview",
+      "title": "KAN · 把理论、精度与可解释性连到正文",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "contribution-map",
+        "kan",
+        "ICLR",
+        "2025"
+      ],
+      "formats": [
+        "png"
+      ],
+      "primary_file": "original.png",
+      "preview": "preview.png",
+      "summary": "右上把误差曲线与学得的函数结构并排，右下用三条彩色分支把数学基础、拟合精度和可解释性对应到具体章节。",
+      "publication": {
+        "title": "KAN: Kolmogorov-Arnold Networks",
+        "venue": "ICLR",
+        "year": 2025,
+        "presentation": "conference-paper",
+        "source_version": "2404.19756v5",
+        "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html"
+      },
+      "curation": {
+        "figure_subtype": "contribution-map",
+        "why_selected": "右上把误差曲线与学得的函数结构并排，右下用三条彩色分支把数学基础、拟合精度和可解释性对应到具体章节。",
+        "reading_order": "先看右上框的两种证据，一侧显示误差如何随模型规模变化，另一侧显示学到的结构。再沿下方三条分支找到定理、网格扩展、简化和应用实验的位置。图号使用作者 arXiv v5 的章节编号。",
+        "what_to_borrow": [
+          "如果论文贡献同时包含推导、实验和解释，可为每类贡献挑一个可见的证据，并在旁边写出读者能查证的章节。"
+        ],
+        "reviewed_from": "原论文对应页、作者原件与 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2404.19756v5",
+        "urls": [
+          "https://arxiv.org/abs/2404.19756v5",
+          "https://arxiv.org/pdf/2404.19756v5",
+          "https://arxiv.org/src/2404.19756v5",
+          "https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Liu, Ziming",
+          "Wang, Yixuan",
+          "Vaidya, Sachin",
+          "Ruehle, Fabian",
+          "Halverson, James",
+          "Soljačić, Marin",
+          "Hou, Thomas Y.",
+          "Tegmark, Max"
+        ],
+        "page_number": 3,
+        "figure_number": "2.1",
+        "full_pdf_url": "https://arxiv.org/pdf/2404.19756v5",
+        "full_pdf_sha256": "c04339e34ac3f4a8695a74c59e2a0a4f332cfdcb3831a12696d5192cec2ed713",
+        "archive_url": "https://arxiv.org/src/2404.19756v5",
+        "archive_sha256": "05bc86699ce99fdb3d97e329524d6cc9bc0212c630a92023bf1fe8097098bdfb",
+        "archive_members": [
+          {
+            "archive_member": "figs/flowchart.png",
+            "path": "original.png",
+            "sha256": "be3cfdc22298b428273cb2fc6afeaae4ea881ea1a2a84c0249603e04d8835b65"
+          }
+        ],
+        "inclusion_member": "kan.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07",
+        "archive_member": "figs/flowchart.png",
+        "original_sha256": "be3cfdc22298b428273cb2fc6afeaae4ea881ea1a2a84c0249603e04d8835b65"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2404.19756v5",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。 图中历史人物照片的独立授权未核实。"
+      },
+      "editability": {
+        "level": "raster-reference",
+        "vector_shapes": false,
+        "editable_text": false,
+        "embedded_raster_images": 1,
+        "pixel_dimensions": [
+          3090,
+          1146
+        ],
+        "notes": [
+          "作者整图为 3090 × 1146 像素的 PNG。文字、曲线与照片都在同一位图内。"
+        ]
+      },
+      "changes": [
+        "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+        "从原始 PNG 等比例缩小生成浏览预览。"
+      ],
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 758,
+          "sha256": "e625f951a31f4bbe049ac64e9789f99972ed2c6df6a7f42223eb2cca8342ce86"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 60,
+          "sha256": "a2bbc54fbb3a42f8b107f86a8e6a3ec418f44d6a043826fc75baeeb625f2c3a6"
+        },
+        {
+          "path": "original.png",
+          "bytes": 714503,
+          "sha256": "be3cfdc22298b428273cb2fc6afeaae4ea881ea1a2a84c0249603e04d8835b65"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 253946,
+          "sha256": "b51faa0e4c5199d46fb9bc0f440bc6a8db8badc9cb7aee67529a9705095ac38d"
+        }
+      ],
+      "visual_reviewed": true,
+      "path": "teaser/kan-paper-overview",
+      "metadata_path": "teaser/kan-paper-overview/metadata.json",
+      "readme_path": "teaser/kan-paper-overview/README.md",
+      "primary_path": "teaser/kan-paper-overview/original.png",
+      "preview_path": "teaser/kan-paper-overview/preview.png"
     },
     {
       "schema_version": 1,
@@ -2236,6 +2819,142 @@
     },
     {
       "schema_version": 1,
+      "id": "moment-five-task-radar",
+      "title": "MOMENT · 用五条辐轴概括时间序列任务",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "radar",
+        "moment",
+        "ICML",
+        "2024"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "用五条辐轴排列长程预测、短程预测、插补、分类和异常检测，叠加 MOMENT、GPT4TS、TimesNet 的结果。",
+      "publication": {
+        "title": "MOMENT: A Family of Open Time-series Foundation Models",
+        "venue": "ICML",
+        "year": 2024,
+        "presentation": "conference-paper",
+        "source_version": "2402.03885v3",
+        "evidence_url": "https://proceedings.mlr.press/v235/goswami24a.html"
+      },
+      "curation": {
+        "figure_subtype": "radar",
+        "why_selected": "用五条辐轴排列长程预测、短程预测、插补、分类和异常检测，叠加 MOMENT、GPT4TS、TimesNet 的结果。",
+        "reading_order": "附录 I 解释了刻度。作者按任务归一化，并对预测和插补的误差调整方向。分类使用准确率，异常检测使用 VUS-ROC。读每条轴上三种模型的相对位置，总面积没有单独定义的评测含义。",
+        "what_to_borrow": [
+          "当任务数量有限、读者需要先看强弱分布时，用雷达图作入口。把每条轴的原始指标、归一化方法和详细结果放在可追溯的位置。"
+        ],
+        "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+      },
+      "source": {
+        "arxiv_id": "2402.03885v3",
+        "urls": [
+          "https://arxiv.org/abs/2402.03885v3",
+          "https://arxiv.org/pdf/2402.03885v3",
+          "https://arxiv.org/src/2402.03885v3",
+          "https://proceedings.mlr.press/v235/goswami24a.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Goswami, Mononito",
+          "Szafer, Konrad",
+          "Choudhry, Arjun",
+          "Cai, Yifu",
+          "Li, Shuo",
+          "Dubrawski, Artur"
+        ],
+        "page_number": 1,
+        "figure_number": 1,
+        "full_pdf_url": "https://arxiv.org/pdf/2402.03885v3",
+        "full_pdf_sha256": "037108e4be01e9ae7643bbe54bd4f65c9b5710d53f336c05054e68be645124e2",
+        "archive_url": "https://arxiv.org/src/2402.03885v3",
+        "archive_sha256": "4d3c72bfa3b1d4b8f535737a209b5e9eb70f74447d865b169efd4ad48f3fb1ee",
+        "archive_members": [
+          {
+            "archive_member": "figures/model_comparison.pdf",
+            "path": "original.pdf",
+            "sha256": "87d9ea6136e481a573f8ea371525f2c88bfb91111843fc5fa529353a57a36ca2"
+          }
+        ],
+        "inclusion_member": "icml2024_sections/01_Introduction.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07",
+        "archive_member": "figures/model_comparison.pdf",
+        "original_sha256": "87d9ea6136e481a573f8ea371525f2c88bfb91111843fc5fa529353a57a36ca2"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2402.03885v3",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。"
+      },
+      "editability": {
+        "level": "vector",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 0,
+        "pdf_drawing_objects": 22,
+        "pdf_text_words": 11,
+        "notes": [
+          "PDF 保留矢量对象和原有文字，检测到 0 处位图。 SVG 将文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+        "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+        "由单图 PDF 等比例渲染 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 682,
+          "sha256": "f2e5724672768bc8bc07bcb5a97a74fcfbdec8ef1d5478a36408370ca2337d83"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 68,
+          "sha256": "d0ed8d8218770fc60e3f7c31f2b725eaf7b66b523423a10a0e4826b9b5089c77"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 40234,
+          "sha256": "37f22d62e2dfcfe5f6904f8a2d5c72deb906a50005ef6b53bc96cccba50de3e9"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 14819,
+          "sha256": "87d9ea6136e481a573f8ea371525f2c88bfb91111843fc5fa529353a57a36ca2"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 175887,
+          "sha256": "d0ad120d3c544de09c5bc9e6f99b48cbfa5b94a083c7f93e1f4df495345c2c84"
+        }
+      ],
+      "visual_reviewed": true,
+      "path": "teaser/moment-five-task-radar",
+      "metadata_path": "teaser/moment-five-task-radar/metadata.json",
+      "readme_path": "teaser/moment-five-task-radar/README.md",
+      "primary_path": "teaser/moment-five-task-radar/original.pdf",
+      "preview_path": "teaser/moment-five-task-radar/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "mvsplat-comparison",
       "title": "MVSplat · 重建质量、速度与参数量的并列对照",
       "category": "teaser",
@@ -2915,6 +3634,142 @@
       "readme_path": "teaser/shaddr/README.md",
       "primary_path": "teaser/shaddr/source.svg",
       "preview_path": "teaser/shaddr/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "speedy-splat-quality-cost",
+      "title": "Speedy-Splat · 局部画质、基元数量与帧率同屏",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "qualitative-quantitative",
+        "speedysplat",
+        "CVPR",
+        "2025"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "在同一视角并排展示参考图、3DGS 与 Speedy-Splat。相同位置的圆形放大图用于检查细节，底部直接列出高斯基元数、PSNR 和渲染帧率。",
+      "publication": {
+        "title": "Speedy-Splat: Fast 3D Gaussian Splatting with Sparse Pixels and Sparse Primitives",
+        "venue": "CVPR",
+        "year": 2025,
+        "presentation": "conference-paper",
+        "source_version": "2412.00578v3",
+        "evidence_url": "https://speedysplat.github.io/"
+      },
+      "curation": {
+        "figure_subtype": "qualitative-quantitative",
+        "why_selected": "在同一视角并排展示参考图、3DGS 与 Speedy-Splat。相同位置的圆形放大图用于检查细节，底部直接列出高斯基元数、PSNR 和渲染帧率。",
+        "reading_order": "先比两处放大细节，再读每种方法下方的数值。在 Tanks & Temples 的 truck 场景，作者方法将基元数从 2.6M 降至 0.26M，帧率从 184.87 升至 1148.77 FPS，PSNR 从 25.39 变为 25.34 dB。",
+        "what_to_borrow": [
+          "对生成、重建或压缩方法，把可见误差与速度、体积等代价贴在对应样例旁。场景名与测量单位也随图保留。"
+        ],
+        "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+      },
+      "source": {
+        "arxiv_id": "2412.00578v3",
+        "urls": [
+          "https://arxiv.org/abs/2412.00578v3",
+          "https://arxiv.org/pdf/2412.00578v3",
+          "https://arxiv.org/src/2412.00578v3",
+          "https://speedysplat.github.io/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Hanson, Alex",
+          "Tu, Allen",
+          "Lin, Geng",
+          "Singla, Vasu",
+          "Zwicker, Matthias",
+          "Goldstein, Tom"
+        ],
+        "page_number": 1,
+        "figure_number": 1,
+        "full_pdf_url": "https://arxiv.org/pdf/2412.00578v3",
+        "full_pdf_sha256": "c4fa061f4a981fb4ab62f9d152b04c725b8c5f9986f3c1d44fd3d25b12b227bb",
+        "archive_url": "https://arxiv.org/src/2412.00578v3",
+        "archive_sha256": "36d45639040d120e48c39c8f37f6e0edc3bca179f8d191577fd54ab143262f39",
+        "archive_members": [
+          {
+            "archive_member": "figures/speedy_splat_cover.pdf",
+            "path": "original.pdf",
+            "sha256": "0845df6e11f396821c230167246a3cebb276490e2356e39e2711c619ddf973cc"
+          }
+        ],
+        "inclusion_member": "main.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07",
+        "archive_member": "figures/speedy_splat_cover.pdf",
+        "original_sha256": "0845df6e11f396821c230167246a3cebb276490e2356e39e2711c619ddf973cc"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2412.00578v3",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。 truck 场景来自 Tanks & Temples，场景图像的权利以其来源声明为准。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 3,
+        "pdf_drawing_objects": 13,
+        "pdf_text_words": 15,
+        "notes": [
+          "PDF 保留矢量对象和原有文字，检测到 3 处位图。 SVG 将文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+        "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+        "由单图 PDF 等比例渲染 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 769,
+          "sha256": "db8eb5716ee70999bd4d94f7e3e881cf19ac5b38217b31d8cd341c8a3b52933d"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 71,
+          "sha256": "fa01995b951fd005c554ec00ca4c3af54048be3993c2dbb75ea80d1dc2a808d1"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 474567,
+          "sha256": "e5f1efeb443bb10cb89140abe838e0bbcf2d35c6dd31fa6243b53661b7be84ea"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 330397,
+          "sha256": "0845df6e11f396821c230167246a3cebb276490e2356e39e2711c619ddf973cc"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 985611,
+          "sha256": "fea11d3710d113d24f88f5c9f914cbd21b0e859f5e3eb75fdf21952f78a89e1e"
+        }
+      ],
+      "visual_reviewed": true,
+      "path": "teaser/speedy-splat-quality-cost",
+      "metadata_path": "teaser/speedy-splat-quality-cost/metadata.json",
+      "readme_path": "teaser/speedy-splat-quality-cost/README.md",
+      "primary_path": "teaser/speedy-splat-quality-cost/original.pdf",
+      "preview_path": "teaser/speedy-splat-quality-cost/preview.png"
     },
     {
       "schema_version": 1,
@@ -12298,6 +13153,135 @@
     },
     {
       "schema_version": 1,
+      "id": "tirex-forecast-behavior",
+      "title": "TiRex · 两段序列展示尖峰预测与不确定性",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "forecast-examples",
+        "tirex",
+        "NeurIPS",
+        "2025"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "两组预测各用一幅全时段曲线交代上下文，再放大四种模型的预测窗口。左组比较周期性短尖峰，右组比较较长预测区间内的不确定性估计。",
+      "publication": {
+        "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+        "venue": "NeurIPS",
+        "year": 2025,
+        "presentation": "conference-paper",
+        "source_version": "2505.23719v2",
+        "evidence_url": "https://papers.nips.cc/paper_files/paper/2025/hash/5356603f9c47399adfd372f77a677057-Abstract-Conference.html"
+      },
+      "curation": {
+        "figure_subtype": "forecast-examples",
+        "why_selected": "两组预测各用一幅全时段曲线交代上下文，再放大四种模型的预测窗口。左组比较周期性短尖峰，右组比较较长预测区间内的不确定性估计。",
+        "reading_order": "对照蓝色真实值、橙色中位数预测与灰色预测区间。左组观察尖峰的时间和幅度，右组观察预测区间是否随预报步数塌缩。两组都是作者从 GIFT-Eval 选出的具体样例。",
+        "what_to_borrow": [
+          "两个结论涉及不同的时序行为时，可各选一段代表序列，保留相同的预测窗口、颜色和模型顺序，让读者直接比较。"
+        ],
+        "reviewed_from": "原论文对应页、作者原件与 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2505.23719v2",
+        "urls": [
+          "https://arxiv.org/abs/2505.23719v2",
+          "https://arxiv.org/pdf/2505.23719v2",
+          "https://arxiv.org/src/2505.23719v2",
+          "https://papers.nips.cc/paper_files/paper/2025/hash/5356603f9c47399adfd372f77a677057-Abstract-Conference.html",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        ],
+        "authors": [
+          "Auer, Andreas",
+          "Podest, Patrick",
+          "Klotz, Daniel",
+          "Böck, Sebastian",
+          "Klambauer, Günter",
+          "Hochreiter, Sepp"
+        ],
+        "page_number": 2,
+        "figure_number": 1,
+        "full_pdf_url": "https://arxiv.org/pdf/2505.23719v2",
+        "full_pdf_sha256": "0497772375f595d72f2405862cbdbb3295e7d91c6baa29f3b5ba93e48d1fb121",
+        "archive_url": "https://arxiv.org/src/2505.23719v2",
+        "archive_sha256": "182f67a316c97f2fa8e8fb0e9efcc3bd15f9d78d29c11dab026718906bd43116",
+        "archive_members": [
+          {
+            "archive_member": "qualtative_examples/main_comp.pdf",
+            "path": "original.pdf",
+            "sha256": "31922ba415c25329878ee9ae408ee4fedeeb02871e92b63a325ca332e02f5db2"
+          }
+        ],
+        "inclusion_member": "main.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "retrieved_date": "2026-12-07",
+        "archive_member": "qualtative_examples/main_comp.pdf",
+        "original_sha256": "31922ba415c25329878ee9ae408ee4fedeeb02871e92b63a325ca332e02f5db2"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY-NC-ND 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2505.23719v2",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在此版本采用 CC BY-NC-ND 4.0。按非商业、署名及禁止分发改编作品的条件使用。保留整幅原件，PNG 仅作等比例格式转换。"
+      },
+      "editability": {
+        "level": "vector",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 0,
+        "pdf_drawing_objects": 122,
+        "pdf_text_words": 59,
+        "notes": [
+          "PDF 保留矢量对象和原有文字，检测到 0 处位图。"
+        ]
+      },
+      "changes": [
+        "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+        "由单图 PDF 等比例渲染 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 802,
+          "sha256": "d2b78cd716872e354f86963a898fb21e9d4b288d66b18748efd9d786c4218acb"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 74,
+          "sha256": "80211f4c607fb870c4ead302975c00f7c446b66f00edeab73993d5c52b4f8c40"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 155654,
+          "sha256": "31922ba415c25329878ee9ae408ee4fedeeb02871e92b63a325ca332e02f5db2"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 154535,
+          "sha256": "efc6e43978d14aed076823fc94b26272eaabb21b3f0828f5e2b1d4967d3fa645"
+        }
+      ],
+      "visual_reviewed": true,
+      "path": "teaser/tirex-forecast-behavior",
+      "metadata_path": "teaser/tirex-forecast-behavior/metadata.json",
+      "readme_path": "teaser/tirex-forecast-behavior/README.md",
+      "primary_path": "teaser/tirex-forecast-behavior/original.pdf",
+      "preview_path": "teaser/tirex-forecast-behavior/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "var-paradigm",
       "title": "VAR · 从逐 token 到逐尺度生成的范式对照",
       "category": "teaser",
@@ -12582,6 +13566,163 @@
       "readme_path": "teaser/vggt-capabilities/README.md",
       "primary_path": "teaser/vggt-capabilities/source.svg",
       "preview_path": "teaser/vggt-capabilities/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "yolov10-latency-size-accuracy",
+      "title": "YOLOv10 · 同一准确度下比较时延与参数量",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "assembled-from-author-panels",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "paired-tradeoffs",
+        "yolov10",
+        "NeurIPS",
+        "2024"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "两张图使用相同的 COCO 平均精度（AP）纵轴与方法配色，横轴分别是端到端时延和参数量。沿同一 AP 水平可以读取两种成本。",
+      "publication": {
+        "title": "YOLOv10: Real-Time End-to-End Object Detection",
+        "venue": "NeurIPS",
+        "year": 2024,
+        "presentation": "conference-paper",
+        "source_version": "2405.14458v2",
+        "evidence_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c34ddd05eb089991f06f3c5dc36836e0-Abstract-Conference.html"
+      },
+      "curation": {
+        "figure_subtype": "paired-tradeoffs",
+        "why_selected": "两张图使用相同的 COCO 平均精度（AP）纵轴与方法配色，横轴分别是端到端时延和参数量。沿同一 AP 水平可以读取两种成本。",
+        "reading_order": "在左图选定一个 AP 水平，比较模型系列达到该精度所需的时延。再在右图沿同一高度比较参数量。每个点对应具体模型规格，红线连接 YOLOv10 的不同规格。",
+        "what_to_borrow": [
+          "需要同时论证运行速度和模型大小时，把两种成本分面展示，保留共同的任务指标和刻度。"
+        ],
+        "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+      },
+      "source": {
+        "arxiv_id": "2405.14458v2",
+        "urls": [
+          "https://arxiv.org/abs/2405.14458v2",
+          "https://arxiv.org/pdf/2405.14458v2",
+          "https://arxiv.org/src/2405.14458v2",
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c34ddd05eb089991f06f3c5dc36836e0-Abstract-Conference.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Wang, Ao",
+          "Chen, Hui",
+          "Liu, Lihao",
+          "Chen, Kai",
+          "Lin, Zijia",
+          "Han, Jungong",
+          "Ding, Guiguang"
+        ],
+        "page_number": 1,
+        "figure_number": 1,
+        "full_pdf_url": "https://arxiv.org/pdf/2405.14458v2",
+        "full_pdf_sha256": "db381148c9c2f5d8c45617e1ab05d581280963f44f84b358da2462fa84c2f36d",
+        "archive_url": "https://arxiv.org/src/2405.14458v2",
+        "archive_sha256": "18877a88c902ac07446f188fb21f8d719fc5bc2b852861cc9240b7a7f200746c",
+        "archive_members": [
+          {
+            "archive_member": "figures/latency.pdf",
+            "path": "latency.pdf",
+            "sha256": "2293e839c03fd84b45e4a47a13d39b57fda7d0274fdae203bbc3376b1d4d1ef5"
+          },
+          {
+            "archive_member": "figures/params.pdf",
+            "path": "params.pdf",
+            "sha256": "996a97d76ed3ad54327b0f0d2a30622b6c1fb08190e2bd0727e32fd470a66695"
+          }
+        ],
+        "inclusion_member": "camera_ready.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07",
+        "placement_in_paper_pt": {
+          "scale": 0.38672,
+          "left_origin_x": 126.556,
+          "right_offset_x": 180.689,
+          "baseline_y_from_bottom": 396.339
+        }
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2405.14458v2",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。"
+      },
+      "editability": {
+        "level": "vector",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 0,
+        "pdf_drawing_objects": 184,
+        "pdf_text_words": 64,
+        "notes": [
+          "PDF 保留矢量对象和原有文字，检测到 0 处位图。 SVG 将文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+        "按论文 PDF 中两面板的宽度与间距等比合版，另保留左右两份作者原件。",
+        "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+        "由单图 PDF 等比例渲染 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 833,
+          "sha256": "bee2011e6b2c48552e36f4619ad015b01806060e1c5f648a2c68236795d36134"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 127,
+          "sha256": "7590c3ebe7339052084c1c64fa7df0b4b8891ea41af3e2ed700e2ab0b96ff370"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 32364,
+          "sha256": "55559579ed24581274ac90685256bff875693e7ad0bc590ef874676ad793a538"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 152896,
+          "sha256": "766076a4c157304f5333aa00c55dba472d503aad256b1beadb46b4505211c9d2"
+        },
+        {
+          "path": "latency.pdf",
+          "bytes": 25509,
+          "sha256": "2293e839c03fd84b45e4a47a13d39b57fda7d0274fdae203bbc3376b1d4d1ef5"
+        },
+        {
+          "path": "params.pdf",
+          "bytes": 25541,
+          "sha256": "996a97d76ed3ad54327b0f0d2a30622b6c1fb08190e2bd0727e32fd470a66695"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 140096,
+          "sha256": "2d55172710930a8ab234aeb879d545611cd46aaf6dea842fd5225fed943021f0"
+        }
+      ],
+      "visual_reviewed": true,
+      "path": "teaser/yolov10-latency-size-accuracy",
+      "metadata_path": "teaser/yolov10-latency-size-accuracy/metadata.json",
+      "readme_path": "teaser/yolov10-latency-size-accuracy/README.md",
+      "primary_path": "teaser/yolov10-latency-size-accuracy/figure.pdf",
+      "preview_path": "teaser/yolov10-latency-size-accuracy/preview.png"
     },
     {
       "schema_version": 1,

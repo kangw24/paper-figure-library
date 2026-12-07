@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "yolov10-latency-size-accuracy",
+  "title": "YOLOv10 · 同一准确度下比较时延与参数量",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "assembled-from-author-panels",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "paired-tradeoffs",
+    "yolov10",
+    "NeurIPS",
+    "2024"
+  ],
+  "formats": [
+    "pdf",
+    "svg"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "两张图使用相同的 COCO 平均精度（AP）纵轴与方法配色，横轴分别是端到端时延和参数量。沿同一 AP 水平可以读取两种成本。",
+  "publication": {
+    "title": "YOLOv10: Real-Time End-to-End Object Detection",
+    "venue": "NeurIPS",
+    "year": 2024,
+    "presentation": "conference-paper",
+    "source_version": "2405.14458v2",
+    "evidence_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c34ddd05eb089991f06f3c5dc36836e0-Abstract-Conference.html"
+  },
+  "curation": {
+    "figure_subtype": "paired-tradeoffs",
+    "why_selected": "两张图使用相同的 COCO 平均精度（AP）纵轴与方法配色，横轴分别是端到端时延和参数量。沿同一 AP 水平可以读取两种成本。",
+    "reading_order": "在左图选定一个 AP 水平，比较模型系列达到该精度所需的时延。再在右图沿同一高度比较参数量。每个点对应具体模型规格，红线连接 YOLOv10 的不同规格。",
+    "what_to_borrow": [
+      "需要同时论证运行速度和模型大小时，把两种成本分面展示，保留共同的任务指标和刻度。"
+    ],
+    "reviewed_from": "原论文对应页、作者原件与 PNG 预览，以及单独渲染的 SVG"
+  },
+  "source": {
+    "arxiv_id": "2405.14458v2",
+    "urls": [
+      "https://arxiv.org/abs/2405.14458v2",
+      "https://arxiv.org/pdf/2405.14458v2",
+      "https://arxiv.org/src/2405.14458v2",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c34ddd05eb089991f06f3c5dc36836e0-Abstract-Conference.html",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Wang, Ao",
+      "Chen, Hui",
+      "Liu, Lihao",
+      "Chen, Kai",
+      "Lin, Zijia",
+      "Han, Jungong",
+      "Ding, Guiguang"
+    ],
+    "page_number": 1,
+    "figure_number": 1,
+    "full_pdf_url": "https://arxiv.org/pdf/2405.14458v2",
+    "full_pdf_sha256": "db381148c9c2f5d8c45617e1ab05d581280963f44f84b358da2462fa84c2f36d",
+    "archive_url": "https://arxiv.org/src/2405.14458v2",
+    "archive_sha256": "18877a88c902ac07446f188fb21f8d719fc5bc2b852861cc9240b7a7f200746c",
+    "archive_members": [
+      {
+        "archive_member": "figures/latency.pdf",
+        "path": "latency.pdf",
+        "sha256": "2293e839c03fd84b45e4a47a13d39b57fda7d0274fdae203bbc3376b1d4d1ef5"
+      },
+      {
+        "archive_member": "figures/params.pdf",
+        "path": "params.pdf",
+        "sha256": "996a97d76ed3ad54327b0f0d2a30622b6c1fb08190e2bd0727e32fd470a66695"
+      }
+    ],
+    "inclusion_member": "camera_ready.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07",
+    "placement_in_paper_pt": {
+      "scale": 0.38672,
+      "left_origin_x": 126.556,
+      "right_offset_x": 180.689,
+      "baseline_y_from_bottom": 396.339
+    }
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2405.14458v2",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在所收 arXiv 版本声明 CC BY 4.0。使用时保留署名、论文链接、许可与转换说明。"
+  },
+  "editability": {
+    "level": "vector",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 0,
+    "pdf_drawing_objects": 184,
+    "pdf_text_words": 64,
+    "notes": [
+      "PDF 保留矢量对象和原有文字，检测到 0 处位图。 SVG 将文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "从固定版本 arXiv 作者源文件中原样复制插图，保存原文插图命令。",
+    "按论文 PDF 中两面板的宽度与间距等比合版，另保留左右两份作者原件。",
+    "由单图 PDF 导出自包含 SVG，文字转为轮廓。",
+    "由单图 PDF 等比例渲染 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 833,
+      "sha256": "bee2011e6b2c48552e36f4619ad015b01806060e1c5f648a2c68236795d36134"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 127,
+      "sha256": "7590c3ebe7339052084c1c64fa7df0b4b8891ea41af3e2ed700e2ab0b96ff370"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 32364,
+      "sha256": "55559579ed24581274ac90685256bff875693e7ad0bc590ef874676ad793a538"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 152896,
+      "sha256": "766076a4c157304f5333aa00c55dba472d503aad256b1beadb46b4505211c9d2"
+    },
+    {
+      "path": "latency.pdf",
+      "bytes": 25509,
+      "sha256": "2293e839c03fd84b45e4a47a13d39b57fda7d0274fdae203bbc3376b1d4d1ef5"
+    },
+    {
+      "path": "params.pdf",
+      "bytes": 25541,
+      "sha256": "996a97d76ed3ad54327b0f0d2a30622b6c1fb08190e2bd0727e32fd470a66695"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 140096,
+      "sha256": "2d55172710930a8ab234aeb879d545611cd46aaf6dea842fd5225fed943021f0"
+    }
+  ],
+  "visual_reviewed": true
+}

@@ -199,6 +199,8 @@
 | [BLIP-2 · Q-Former 与三种注意力掩码](../architecture/blip2-qformer-architecture/README.md) | [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) · [逐位置前馈网络模块](svg/dit-feed-forward.svg) · [ViT 编码器块](svg/vit-encoder-block.svg) |
 | [3DETR · 点云编码器、查询嵌入与集合预测](../architecture/3detr-architecture/README.md) | [ViT 编码器块](svg/vit-encoder-block.svg) · [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [条件嵌入模块](svg/dit-embed.svg) · [ViT 前馈 MLP 模块](svg/vit-mlp.svg) · [三维坐标物体](svg/tabler-cube-3d-sphere.svg) |
 | [MetaAI · 从电流扩散 Transformer 展开两种注意力](../architecture/metaai-spatial-frequency-transformer/README.md) | [Patchify 图像分块模块](svg/dit-patchify.svg) · [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [条件缩放与平移模块](svg/dit-scale-shift.svg) |
+| [LaVer · 视觉全注意力与文本因果注意力](../architecture/laver-mixed-attention/README.md) |  |
+| [LaVer · 二维旋转位置编码](../architecture/laver-2d-rope/README.md) |  |
 | [FNO · 傅里叶神经算子整体架构与频域层展开](../architecture/fno-fourier-neural-operator/README.md) | [正弦信号](svg/tabler-wave-sine.svg) · [函数运算](svg/tabler-math-function.svg) · [加法节点](svg/task5-add.svg) · [FC + ReLU 模块](svg/task5-fc-relu.svg) · [模型层堆叠](svg/bioicons-model-layers.svg) |
 | [DeepONet · 算子学习问题设定与 Branch-Trunk 双分支架构](../architecture/deeponet-branch-trunk-architecture/README.md) | [函数](svg/tabler-function.svg) · [函数运算](svg/tabler-math-function.svg) · [乘法节点](svg/task5-multiply.svg) · [FC + ReLU 模块](svg/task5-fc-relu.svg) · [模型层堆叠](svg/bioicons-model-layers.svg) |
 | [F-FNO · 可分离轴向傅里叶算子层与变形映射架构](../architecture/ffno-factorized-fourier-layer/README.md) | [正弦信号](svg/tabler-wave-sine.svg) · [逐位置前馈网络模块](svg/dit-feed-forward.svg) · [DiT 残差加法节点](svg/dit-residual-add.svg) · [加法节点](svg/task5-add.svg) · [功能模块](svg/isoflow-function-module.svg) |

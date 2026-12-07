@@ -224,6 +224,8 @@
           "blip2-qformer-architecture",
           "3detr-architecture",
           "metaai-spatial-frequency-transformer",
+          "laver-mixed-attention",
+          "laver-2d-rope",
           "fno-fourier-neural-operator",
           "deeponet-branch-trunk-architecture",
           "ffno-factorized-fourier-layer",
@@ -408,6 +410,10 @@
       "anymo-surface-imu-simulation",
       "anymo-cross-view-pretraining",
       "anymo-instruction-tuning-inference"
+    ],
+    [
+      "laver-mixed-attention",
+      "laver-2d-rope"
     ]
   ],
   "suggested_elements": {
@@ -1569,6 +1575,8 @@
     "hypergaussians-avatar-offsets": [
       "tabler-arrows-right-left",
       "tabler-camera"
-    ]
+    ],
+    "laver-mixed-attention": [],
+    "laver-2d-rope": []
   }
 }

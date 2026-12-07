@@ -6,7 +6,7 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 全文成果总览 · Highlights | 8 | [浏览](#highlights) |
+| 全文成果总览 · Highlights | 9 | [浏览](#highlights) |
 | 方法与范式对照 | 18 | [浏览](#comparison) |
 | 多子图主题与应用总览 | 19 | [浏览](#multi-panel) |
 | 领域全景、演进与综述路线图 | 26 | [浏览](#landscape) |
@@ -19,6 +19,16 @@
 ## 全文成果总览 · Highlights
 
 按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。
+
+### [分形吸引域 · 逐级放大后用一个指数概括训练结局](riddled-basins-outcome-uncertainty/README.md)
+
+从白色十字处逐级放大，蓝橙两种训练结局在细尺度上仍然交错。下方用不确定比例的拟合和 A／B 分岔示意，解释提高初始化精度能改善多少可预测性。
+
+Nature Machine Intelligence 2026 · 期刊论文
+
+[![预览](riddled-basins-outcome-uncertainty/preview.png)](riddled-basins-outcome-uncertainty/README.md)
+
+[说明与源文件](riddled-basins-outcome-uncertainty/README.md) · [关联元素](riddled-basins-outcome-uncertainty/README.md#关联范例与元素)
 
 ### [GraphCast · 从一个代表变量读到 1,380 个预报目标](graphcast-forecast-scorecard/README.md)
 

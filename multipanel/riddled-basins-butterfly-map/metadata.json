@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "riddled-basins-butterfly-map",
+  "title": "分形吸引域 · 从蝴蝶形全图追踪两个局部",
+  "category": "multipanel",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "multipanel",
+    "riddled-basins",
+    "initialization",
+    "reproducibility",
+    "multi-panel"
+  ],
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "最小模型的二维初始化切片占据主视觉。两个矩形框引出不同的观察路径，底部拟合用独立的统计量检验图上的尺度结构。",
+  "publication": {
+    "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+    "venue": "Nature Machine Intelligence",
+    "year": 2026,
+    "published_date": "2026-11-05",
+    "presentation": "journal-article",
+    "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+    "source_version": "version of record"
+  },
+  "curation": {
+    "why_selected": "保留主图到每个放大窗的取样位置，并在换色处明确给出对应关系。几何外观与误差棒各自承担一种证据。正式版图 3e 图注给出的参数空间不确定指数为 0.0126 ± 0.0002。",
+    "reading_order": "a 中每个位置是一种初始化，蓝、橙表示最终趋向两个不同的不变子空间，白色表示发散。右框指向 b，b 内的小框继续指向 c；a 的左框单独指向 d，d 把原来的蓝、橙换成白、黑以显出细纹。e 给出不确定比例随 ε 的幂律拟合。",
+    "layout_family": "从整体到局部",
+    "panel_count": 5,
+    "panel_labels": "a–e"
+  },
+  "source": {
+    "authors": [
+      "Andrew Ly",
+      "Pulin Gong"
+    ],
+    "urls": [
+      "https://doi.org/10.1038/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+      "https://www.nature.com/articles/s42256-026-01336-3/figures/3",
+      "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig3_HTML.png"
+    ],
+    "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+    "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+    "full_pdf_bytes": 7466217,
+    "page_number": 4,
+    "figure_number": 3,
+    "crop_bbox_pt": [
+      114,
+      48,
+      488,
+      415
+    ],
+    "coordinate_system": "PDF points from top left",
+    "published_image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig3_HTML.png",
+    "published_image_sha256": "ead609c9c36989150abf170ca8a5eedbd40ab096667dc3eef0b69edd9f7e55b3",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "status": "publication-license",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+    "scope": [
+      "publisher.png",
+      "figure.pdf",
+      "figure.svg",
+      "preview.png"
+    ],
+    "note": "正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "embedded_raster_images": 4,
+    "pdf_drawing_objects": 94,
+    "editable_text": true,
+    "pdf_text_words": 78,
+    "notes": [
+      "PDF 保留原有文字对象与绘图路径。SVG 文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "原样保存正式版网页图像。",
+    "PyMuPDF clip_to_rect 删除单图以外内容，设置 cropbox，清理后导出 PDF。",
+    "由单图 PDF 等比例渲染 PNG 并转换 SVG，SVG 文字转为轮廓。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 480,
+      "sha256": "4986377eb249cb6389e327e38333b2646b99a9716824b3951d4a1f6c5b3b60ab"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 643918,
+      "sha256": "cafe2772989354f23218048f15e0b8b3bd99269c2b82ee7ebf7f02a5834dc1f9"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 547236,
+      "sha256": "30c573ae840acb9cf74e9805a68bb5ca1b729ce66304f00205b543f2c0ce7eea"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 882256,
+      "sha256": "d692ffd63b1267b5bf60a9b68ab3ff1eefbb2fa6b4a86fa99c73b974b18eb8c7"
+    },
+    {
+      "path": "publisher.png",
+      "bytes": 2121718,
+      "sha256": "ead609c9c36989150abf170ca8a5eedbd40ab096667dc3eef0b69edd9f7e55b3"
+    }
+  ]
+}

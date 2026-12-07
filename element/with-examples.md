@@ -30,6 +30,7 @@
 
 | 范例 | 现有元素 |
 |---|---|
+| [分形吸引域 · 逐级放大后用一个指数概括训练结局](../teaser/riddled-basins-outcome-uncertainty/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [散点图符号](svg/tabler-chart-scatter.svg) |
 | [GraphCast · 从一个代表变量读到 1,380 个预报目标](../teaser/graphcast-forecast-scorecard/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [网格图符号](svg/tabler-chart-grid-dots.svg) |
 | [KAN · 把理论、精度与可解释性连到正文](../teaser/kan-paper-overview/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [信息图符号](svg/tabler-chart-infographic.svg) |
 | [DINOv2 · 八类视觉任务的规模趋势](../teaser/dinov2-eight-task-scaling/README.md) | [散点图符号](svg/tabler-chart-scatter.svg) · [折线图符号](svg/tabler-chart-line.svg) |

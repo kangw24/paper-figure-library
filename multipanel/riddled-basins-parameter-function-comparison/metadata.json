@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "riddled-basins-parameter-function-comparison",
+  "title": "训练可复现性 · 三组实验共用两列诊断图",
+  "category": "multipanel",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "multipanel",
+    "riddled-basins",
+    "initialization",
+    "reproducibility",
+    "multi-panel"
+  ],
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "三行分别对应 GPU 上的参数空间结果、确定性 CPU 训练的参数空间结果，以及 CPU 上的预测分歧。每行左侧展示观测值和拟合，右侧给出对应的对数导数。",
+  "publication": {
+    "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+    "venue": "Nature Machine Intelligence",
+    "year": 2026,
+    "published_date": "2026-11-05",
+    "presentation": "journal-article",
+    "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+    "source_version": "version of record"
+  },
+  "curation": {
+    "why_selected": "适合重复多组对照的结果页。让实验条件决定行，让观测量和导出诊断量决定列，并同时保留误差棒。缩小到引言首图时，图 1 的阅读负担更低。",
+    "reading_order": "先纵向比较 a 和 c 的不确定比例，再看 e 中两次训练对样本预测不一致的比例（churn），其均值在这个实验中约为 2.9%。横向配对看 b、d、f，检查相应曲线的对数斜率。红、蓝区分 GPU 与 CPU。",
+    "layout_family": "共用数据与坐标",
+    "panel_count": 6,
+    "panel_labels": "a–f"
+  },
+  "source": {
+    "authors": [
+      "Andrew Ly",
+      "Pulin Gong"
+    ],
+    "urls": [
+      "https://doi.org/10.1038/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+      "https://www.nature.com/articles/s42256-026-01336-3/figures/5",
+      "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig5_HTML.png"
+    ],
+    "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+    "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+    "full_pdf_bytes": 7466217,
+    "page_number": 7,
+    "figure_number": 5,
+    "crop_bbox_pt": [
+      108,
+      48,
+      496,
+      329
+    ],
+    "coordinate_system": "PDF points from top left",
+    "published_image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig5_HTML.png",
+    "published_image_sha256": "886c217847b1c96bf17f7e5095bb4b6bc698710f78e0a15e3f1f20cefdf76fbd",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "status": "publication-license",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+    "scope": [
+      "publisher.png",
+      "figure.pdf",
+      "figure.svg",
+      "preview.png"
+    ],
+    "note": "正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector",
+    "vector_shapes": true,
+    "embedded_raster_images": 0,
+    "pdf_drawing_objects": 196,
+    "editable_text": true,
+    "pdf_text_words": 87,
+    "notes": [
+      "PDF 保留原有文字对象与绘图路径。SVG 文字转为轮廓。"
+    ]
+  },
+  "changes": [
+    "原样保存正式版网页图像。",
+    "PyMuPDF clip_to_rect 删除单图以外内容，设置 cropbox，清理后导出 PDF。",
+    "由单图 PDF 等比例渲染 PNG 并转换 SVG，SVG 文字转为轮廓。"
+  ],
+  "visual_reviewed": true,
+  "added_date": "2026-12-07",
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 480,
+      "sha256": "43393c0de28b61fc0754bc74be09401664dd70951bca777f7e18d35072543ede"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 196307,
+      "sha256": "5f4ca7aee00bc533dd33f53184081d5e54b7297086750f81fde5e8f9a99db299"
+    },
+    {
+      "path": "figure.svg",
+      "bytes": 130428,
+      "sha256": "376f48b4b23933d188698f2d8883484bf00bbb607cf004f8941f822bf8cfed74"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 79547,
+      "sha256": "129bb7e13a898b1be1ec9cc5aa57321accdf024f1e014669ffbc7e06e9df1d10"
+    },
+    {
+      "path": "publisher.png",
+      "bytes": 361737,
+      "sha256": "886c217847b1c96bf17f7e5095bb4b6bc698710f78e0a15e3f1f20cefdf76fbd"
+    }
+  ]
+}

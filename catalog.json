@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "counts": {
-    "teaser": 85,
+    "teaser": 86,
     "architecture": 79,
-    "multipanel": 58,
+    "multipanel": 61,
     "element": 392,
     "mechanism": 17,
     "layout-template": 11
@@ -3391,6 +3391,151 @@
       "readme_path": "teaser/rayder-concept/README.md",
       "primary_path": "teaser/rayder-concept/source.svg",
       "preview_path": "teaser/rayder-concept/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "riddled-basins-outcome-uncertainty",
+      "title": "分形吸引域 · 逐级放大后用一个指数概括训练结局",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "teaser",
+        "riddled-basins",
+        "initialization",
+        "reproducibility",
+        "highlight",
+        "results-overview"
+      ],
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "从白色十字处逐级放大，蓝橙两种训练结局在细尺度上仍然交错。下方用不确定比例的拟合和 A／B 分岔示意，解释提高初始化精度能改善多少可预测性。",
+      "publication": {
+        "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+        "venue": "Nature Machine Intelligence",
+        "year": 2026,
+        "published_date": "2026-11-05",
+        "presentation": "journal-article",
+        "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+        "source_version": "version of record"
+      },
+      "curation": {
+        "why_selected": "先让读者在放大图中发现现象，再用一个有定义的统计量回答“变化有多大”。右下角把同一个问题译成两个可能的训练结局，适合用作引言的成果总览。",
+        "reading_order": "a 从左侧大图出发，顺着箭头依次看 ×10、×10³、×10⁵，再看黑框引出的点状细节。b 的横轴是扰动尺度 ε，纵轴是训练结局改变的比例 f(ε)。在此取样下，拟合指数为 0.0050 ± 0.0006，曲线随尺度变化很缓慢。",
+        "layout_family": "引线与局部展开",
+        "panel_count": 2,
+        "panel_labels": "a、b"
+      },
+      "source": {
+        "authors": [
+          "Andrew Ly",
+          "Pulin Gong"
+        ],
+        "urls": [
+          "https://doi.org/10.1038/s42256-026-01336-3",
+          "https://www.nature.com/articles/s42256-026-01336-3",
+          "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+          "https://www.nature.com/articles/s42256-026-01336-3/figures/1",
+          "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig1_HTML.png"
+        ],
+        "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+        "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+        "full_pdf_bytes": 7466217,
+        "page_number": 2,
+        "figure_number": 1,
+        "crop_bbox_pt": [
+          116,
+          48,
+          487,
+          330
+        ],
+        "coordinate_system": "PDF points from top left",
+        "published_image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig1_HTML.png",
+        "published_image_sha256": "cdd70c71d92757f736e81fa8ac775a408ed9b0679e685f0ace2a2d08e99ce5be",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "status": "publication-license",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+        "scope": [
+          "publisher.png",
+          "figure.pdf",
+          "figure.svg",
+          "preview.png"
+        ],
+        "note": "正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "embedded_raster_images": 5,
+        "pdf_drawing_objects": 57,
+        "editable_text": true,
+        "pdf_text_words": 34,
+        "notes": [
+          "PDF 保留原有文字对象与绘图路径。SVG 文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "原样保存正式版网页图像。",
+        "PyMuPDF clip_to_rect 删除单图以外内容，设置 cropbox，清理后导出 PDF。",
+        "由单图 PDF 等比例渲染 PNG 并转换 SVG，SVG 文字转为轮廓。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-07",
+      "related_illustration": {
+        "path": "article-illustration.png",
+        "source_kind": "user-supplied-image",
+        "related_article_url": "https://mp.weixin.qq.com/s/w9o-NrNiTSvp3_6U04dvZA",
+        "attribution": "待核实",
+        "license_status": "未确认",
+        "description": "读者提供的报道配图，单独保存，不计入期刊图数。"
+      },
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 575,
+          "sha256": "10edadea3a8aac102c6297f099d9385a1816d0fbf029a2df4b23539e4fda24ed"
+        },
+        {
+          "path": "article-illustration.png",
+          "bytes": 898124,
+          "sha256": "4013e6ce4452c4a8d6fd5e3dbb582b611d6750d3e55a3c135ed5fb17116a6564"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 642290,
+          "sha256": "3ce1905ecd5910f63136a27befad5538cab9f23c25fad33c5dc93b3d99485de3"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 654079,
+          "sha256": "d958f3d258dd5df4db5a25fc9d6041d0679c19eeae258fd5033da34257ddef7a"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 1117509,
+          "sha256": "0d1ab59b2ae1004f4713599c8e17c20c357812ae9f536932cec1899720e01ed0"
+        },
+        {
+          "path": "publisher.png",
+          "bytes": 2564681,
+          "sha256": "cdd70c71d92757f736e81fa8ac775a408ed9b0679e685f0ace2a2d08e99ce5be"
+        }
+      ],
+      "path": "teaser/riddled-basins-outcome-uncertainty",
+      "metadata_path": "teaser/riddled-basins-outcome-uncertainty/metadata.json",
+      "readme_path": "teaser/riddled-basins-outcome-uncertainty/README.md",
+      "primary_path": "teaser/riddled-basins-outcome-uncertainty/figure.pdf",
+      "preview_path": "teaser/riddled-basins-outcome-uncertainty/preview.png"
     },
     {
       "schema_version": 1,
@@ -29894,6 +30039,399 @@
       "readme_path": "multipanel/plasmon-interference-photon-number/README.md",
       "primary_path": "multipanel/plasmon-interference-photon-number/figure.pdf",
       "preview_path": "multipanel/plasmon-interference-photon-number/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "riddled-basins-butterfly-map",
+      "title": "分形吸引域 · 从蝴蝶形全图追踪两个局部",
+      "category": "multipanel",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "multipanel",
+        "riddled-basins",
+        "initialization",
+        "reproducibility",
+        "multi-panel"
+      ],
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "最小模型的二维初始化切片占据主视觉。两个矩形框引出不同的观察路径，底部拟合用独立的统计量检验图上的尺度结构。",
+      "publication": {
+        "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+        "venue": "Nature Machine Intelligence",
+        "year": 2026,
+        "published_date": "2026-11-05",
+        "presentation": "journal-article",
+        "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+        "source_version": "version of record"
+      },
+      "curation": {
+        "why_selected": "保留主图到每个放大窗的取样位置，并在换色处明确给出对应关系。几何外观与误差棒各自承担一种证据。正式版图 3e 图注给出的参数空间不确定指数为 0.0126 ± 0.0002。",
+        "reading_order": "a 中每个位置是一种初始化，蓝、橙表示最终趋向两个不同的不变子空间，白色表示发散。右框指向 b，b 内的小框继续指向 c；a 的左框单独指向 d，d 把原来的蓝、橙换成白、黑以显出细纹。e 给出不确定比例随 ε 的幂律拟合。",
+        "layout_family": "从整体到局部",
+        "panel_count": 5,
+        "panel_labels": "a–e"
+      },
+      "source": {
+        "authors": [
+          "Andrew Ly",
+          "Pulin Gong"
+        ],
+        "urls": [
+          "https://doi.org/10.1038/s42256-026-01336-3",
+          "https://www.nature.com/articles/s42256-026-01336-3",
+          "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+          "https://www.nature.com/articles/s42256-026-01336-3/figures/3",
+          "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig3_HTML.png"
+        ],
+        "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+        "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+        "full_pdf_bytes": 7466217,
+        "page_number": 4,
+        "figure_number": 3,
+        "crop_bbox_pt": [
+          114,
+          48,
+          488,
+          415
+        ],
+        "coordinate_system": "PDF points from top left",
+        "published_image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig3_HTML.png",
+        "published_image_sha256": "ead609c9c36989150abf170ca8a5eedbd40ab096667dc3eef0b69edd9f7e55b3",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "status": "publication-license",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+        "scope": [
+          "publisher.png",
+          "figure.pdf",
+          "figure.svg",
+          "preview.png"
+        ],
+        "note": "正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "embedded_raster_images": 4,
+        "pdf_drawing_objects": 94,
+        "editable_text": true,
+        "pdf_text_words": 78,
+        "notes": [
+          "PDF 保留原有文字对象与绘图路径。SVG 文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "原样保存正式版网页图像。",
+        "PyMuPDF clip_to_rect 删除单图以外内容，设置 cropbox，清理后导出 PDF。",
+        "由单图 PDF 等比例渲染 PNG 并转换 SVG，SVG 文字转为轮廓。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 480,
+          "sha256": "4986377eb249cb6389e327e38333b2646b99a9716824b3951d4a1f6c5b3b60ab"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 643918,
+          "sha256": "cafe2772989354f23218048f15e0b8b3bd99269c2b82ee7ebf7f02a5834dc1f9"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 547236,
+          "sha256": "30c573ae840acb9cf74e9805a68bb5ca1b729ce66304f00205b543f2c0ce7eea"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 882256,
+          "sha256": "d692ffd63b1267b5bf60a9b68ab3ff1eefbb2fa6b4a86fa99c73b974b18eb8c7"
+        },
+        {
+          "path": "publisher.png",
+          "bytes": 2121718,
+          "sha256": "ead609c9c36989150abf170ca8a5eedbd40ab096667dc3eef0b69edd9f7e55b3"
+        }
+      ],
+      "path": "multipanel/riddled-basins-butterfly-map",
+      "metadata_path": "multipanel/riddled-basins-butterfly-map/metadata.json",
+      "readme_path": "multipanel/riddled-basins-butterfly-map/README.md",
+      "primary_path": "multipanel/riddled-basins-butterfly-map/figure.pdf",
+      "preview_path": "multipanel/riddled-basins-butterfly-map/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "riddled-basins-parameter-function-comparison",
+      "title": "训练可复现性 · 三组实验共用两列诊断图",
+      "category": "multipanel",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "multipanel",
+        "riddled-basins",
+        "initialization",
+        "reproducibility",
+        "multi-panel"
+      ],
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "三行分别对应 GPU 上的参数空间结果、确定性 CPU 训练的参数空间结果，以及 CPU 上的预测分歧。每行左侧展示观测值和拟合，右侧给出对应的对数导数。",
+      "publication": {
+        "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+        "venue": "Nature Machine Intelligence",
+        "year": 2026,
+        "published_date": "2026-11-05",
+        "presentation": "journal-article",
+        "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+        "source_version": "version of record"
+      },
+      "curation": {
+        "why_selected": "适合重复多组对照的结果页。让实验条件决定行，让观测量和导出诊断量决定列，并同时保留误差棒。缩小到引言首图时，图 1 的阅读负担更低。",
+        "reading_order": "先纵向比较 a 和 c 的不确定比例，再看 e 中两次训练对样本预测不一致的比例（churn），其均值在这个实验中约为 2.9%。横向配对看 b、d、f，检查相应曲线的对数斜率。红、蓝区分 GPU 与 CPU。",
+        "layout_family": "共用数据与坐标",
+        "panel_count": 6,
+        "panel_labels": "a–f"
+      },
+      "source": {
+        "authors": [
+          "Andrew Ly",
+          "Pulin Gong"
+        ],
+        "urls": [
+          "https://doi.org/10.1038/s42256-026-01336-3",
+          "https://www.nature.com/articles/s42256-026-01336-3",
+          "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+          "https://www.nature.com/articles/s42256-026-01336-3/figures/5",
+          "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig5_HTML.png"
+        ],
+        "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+        "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+        "full_pdf_bytes": 7466217,
+        "page_number": 7,
+        "figure_number": 5,
+        "crop_bbox_pt": [
+          108,
+          48,
+          496,
+          329
+        ],
+        "coordinate_system": "PDF points from top left",
+        "published_image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig5_HTML.png",
+        "published_image_sha256": "886c217847b1c96bf17f7e5095bb4b6bc698710f78e0a15e3f1f20cefdf76fbd",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "status": "publication-license",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+        "scope": [
+          "publisher.png",
+          "figure.pdf",
+          "figure.svg",
+          "preview.png"
+        ],
+        "note": "正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector",
+        "vector_shapes": true,
+        "embedded_raster_images": 0,
+        "pdf_drawing_objects": 196,
+        "editable_text": true,
+        "pdf_text_words": 87,
+        "notes": [
+          "PDF 保留原有文字对象与绘图路径。SVG 文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "原样保存正式版网页图像。",
+        "PyMuPDF clip_to_rect 删除单图以外内容，设置 cropbox，清理后导出 PDF。",
+        "由单图 PDF 等比例渲染 PNG 并转换 SVG，SVG 文字转为轮廓。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 480,
+          "sha256": "43393c0de28b61fc0754bc74be09401664dd70951bca777f7e18d35072543ede"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 196307,
+          "sha256": "5f4ca7aee00bc533dd33f53184081d5e54b7297086750f81fde5e8f9a99db299"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 130428,
+          "sha256": "376f48b4b23933d188698f2d8883484bf00bbb607cf004f8941f822bf8cfed74"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 79547,
+          "sha256": "129bb7e13a898b1be1ec9cc5aa57321accdf024f1e014669ffbc7e06e9df1d10"
+        },
+        {
+          "path": "publisher.png",
+          "bytes": 361737,
+          "sha256": "886c217847b1c96bf17f7e5095bb4b6bc698710f78e0a15e3f1f20cefdf76fbd"
+        }
+      ],
+      "path": "multipanel/riddled-basins-parameter-function-comparison",
+      "metadata_path": "multipanel/riddled-basins-parameter-function-comparison/metadata.json",
+      "readme_path": "multipanel/riddled-basins-parameter-function-comparison/README.md",
+      "primary_path": "multipanel/riddled-basins-parameter-function-comparison/figure.pdf",
+      "preview_path": "multipanel/riddled-basins-parameter-function-comparison/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "riddled-basins-vgg-training-destinations",
+      "title": "VGG-12 · 从训练轨迹到局部归宿图",
+      "category": "multipanel",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "multipanel",
+        "riddled-basins",
+        "initialization",
+        "reproducibility",
+        "multi-panel"
+      ],
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "上方把 VGG-12 的训练轨迹投影到三维，并用颜色标记训练轮次。下方依次呈现全部归宿、一个目标子空间和红点附近的放大图。",
+      "publication": {
+        "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+        "venue": "Nature Machine Intelligence",
+        "year": 2026,
+        "published_date": "2026-11-05",
+        "presentation": "journal-article",
+        "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+        "source_version": "version of record"
+      },
+      "curation": {
+        "why_selected": "类别多到无法逐一辨认时，用彩色图概括归宿数量，再围绕一个有物理含义的问题做二值筛选。红点保留放大位置，让读者能沿着底部三幅图走完比较。",
+        "reading_order": "a 的三个投影面用深浅显示轨迹经过的频次。b 用颜色区分 1,772 个训练归宿。c 沿用同一切片，将趋向选定不变子空间的位置标为黑色，其余标白。d 在 c 的红点周围重新取样，细看不同归宿如何交错。",
+        "layout_family": "同一对象的多种证据",
+        "panel_count": 4,
+        "panel_labels": "a–d"
+      },
+      "source": {
+        "authors": [
+          "Andrew Ly",
+          "Pulin Gong"
+        ],
+        "urls": [
+          "https://doi.org/10.1038/s42256-026-01336-3",
+          "https://www.nature.com/articles/s42256-026-01336-3",
+          "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+          "https://www.nature.com/articles/s42256-026-01336-3/figures/4",
+          "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig4_HTML.png"
+        ],
+        "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+        "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+        "full_pdf_bytes": 7466217,
+        "page_number": 6,
+        "figure_number": 4,
+        "crop_bbox_pt": [
+          110,
+          48,
+          489,
+          379
+        ],
+        "coordinate_system": "PDF points from top left",
+        "published_image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01336-3/MediaObjects/42256_2026_1336_Fig4_HTML.png",
+        "published_image_sha256": "741e5fc66e47884aea0fac22a22cac3bec58a8783cb1a8712494044fe40db23c",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "status": "publication-license",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+        "scope": [
+          "publisher.png",
+          "figure.pdf",
+          "figure.svg",
+          "preview.png"
+        ],
+        "note": "正式发表版图文署名 Andrew Ly 和 Pulin Gong，采用 CC BY 4.0。此处保留出版商 PNG，并从期刊 PDF 裁出单图，渲染预览、转换 SVG。",
+        "file": "RIGHTS.source.txt"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "embedded_raster_images": 5,
+        "pdf_drawing_objects": 19696,
+        "editable_text": true,
+        "pdf_text_words": 67,
+        "notes": [
+          "PDF 保留原有文字对象与绘图路径。SVG 文字转为轮廓。"
+        ]
+      },
+      "changes": [
+        "原样保存正式版网页图像。",
+        "PyMuPDF clip_to_rect 删除单图以外内容，设置 cropbox，清理后导出 PDF。",
+        "由单图 PDF 等比例渲染 PNG 并转换 SVG，SVG 文字转为轮廓。"
+      ],
+      "visual_reviewed": true,
+      "added_date": "2026-12-07",
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 480,
+          "sha256": "a0b61043dfd2032d00b88d3ee6a10065be8ab0b8d82fe50b72a41866bf122308"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 826652,
+          "sha256": "a944f576cc0b9580bdc1604b842f4c7ddfe3c220bdd192e5a9ac9b9299d51f84"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 3304600,
+          "sha256": "6393d0966d14b3d7d2d13d36552f53277f1beb456160ab2e2bfb81f3a971d425"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 571648,
+          "sha256": "045023e0893a9fc71408fd2062ecbfaf34334fe23b4f26292312e8188bd93566"
+        },
+        {
+          "path": "publisher.png",
+          "bytes": 1145582,
+          "sha256": "741e5fc66e47884aea0fac22a22cac3bec58a8783cb1a8712494044fe40db23c"
+        }
+      ],
+      "path": "multipanel/riddled-basins-vgg-training-destinations",
+      "metadata_path": "multipanel/riddled-basins-vgg-training-destinations/metadata.json",
+      "readme_path": "multipanel/riddled-basins-vgg-training-destinations/README.md",
+      "primary_path": "multipanel/riddled-basins-vgg-training-destinations/figure.pdf",
+      "preview_path": "multipanel/riddled-basins-vgg-training-destinations/preview.png"
     },
     {
       "schema_version": 1,

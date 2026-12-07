@@ -4,7 +4,7 @@
 
 从读图目标、子图关系和黑白草图，到定稿与导出，见[通用论文绘图指南](docs/figure-design-guide.md)。
 
-**85 个 teaser · 79 个 architecture · 392 个独立 element · 58 幅大图**。
+**86 个 teaser · 79 个 architecture · 392 个独立 element · 61 幅大图**。
 
 | 分类 | 用来找什么 | 入口 |
 |---|---|---|

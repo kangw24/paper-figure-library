@@ -6,9 +6,9 @@
 
 | 类别 | 数量 | 入口 |
 |---|---:|---|
-| Teaser 范例 | 85 | [浏览](teaser/README.md) |
+| Teaser 范例 | 86 | [浏览](teaser/README.md) |
 | Architecture 范例 | 79 | [浏览](architecture/README.md) |
-| 多面板大图 | 58 | [浏览](multipanel/README.md) |
+| 多面板大图 | 61 | [浏览](multipanel/README.md) |
 | Element 最小可复用元素 | 392 | [按内容与来源浏览](element/README.md) |
 
 完整机制参考由 Element 页链接，版式母版由 Architecture 页链接，均单独计数。
@@ -275,6 +275,17 @@ ECCV 2024 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：保存仓库原许可证；用途限于其原有条款。。
 [原文件](teaser/rayder-concept/source.svg) · [来源记录](teaser/rayder-concept/metadata.json)
+
+### [分形吸引域 · 逐级放大后用一个指数概括训练结局](teaser/riddled-basins-outcome-uncertainty/README.md)
+
+从白色十字处逐级放大，蓝橙两种训练结局在细尺度上仍然交错。下方用不确定比例的拟合和 A／B 分岔示意，解释提高初始化精度能改善多少可预测性。
+
+Nature Machine Intelligence 2026 · 期刊论文 · 矢量 + 原有位图
+
+[<img src="teaser/riddled-basins-outcome-uncertainty/preview.png" width="760" alt="分形吸引域 · 逐级放大后用一个指数概括训练结局">](teaser/riddled-basins-outcome-uncertainty/figure.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/riddled-basins-outcome-uncertainty/figure.pdf) · [来源记录](teaser/riddled-basins-outcome-uncertainty/metadata.json)
 
 ### [SAM 2 · 任务、模型与数据引擎三联概念图](teaser/sam2-task-model-data/README.md)
 

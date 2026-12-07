@@ -6,7 +6,7 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 整体方法与训练流程 | 43 | [浏览](#framework) |
+| 整体方法与训练流程 | 44 | [浏览](#framework) |
 | 网络主干与模块展开 | 23 | [浏览](#network) |
 | 基础结构与教材范例 | 16 | [浏览](#tutorial) |
 
@@ -489,6 +489,16 @@ ACM/IMS Journal of Data Science 2024 · 期刊论文
 [![预览](pino-physics-informed-neural-operator/preview.png)](pino-physics-informed-neural-operator/README.md)
 
 [说明与源文件](pino-physics-informed-neural-operator/README.md) · [关联元素](pino-physics-informed-neural-operator/README.md#关联范例与元素)
+
+### [AutoGaze · 把图像块选择、停止条件和训练阶段画在一行](autogaze-patch-selection-training/README.md)
+
+左侧列出同一帧的四种图像块尺度，中间把连续选择画在逐帧时间线上，右侧注明下一 token 预测预训练与强化学习后训练两个阶段。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](autogaze-patch-selection-training/preview.png)](autogaze-patch-selection-training/README.md)
+
+[说明与源文件](autogaze-patch-selection-training/README.md) · [关联元素](autogaze-patch-selection-training/README.md#关联范例与元素)
 
 
 <a id="network"></a>

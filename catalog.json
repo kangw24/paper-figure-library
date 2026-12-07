@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "counts": {
-    "teaser": 87,
-    "architecture": 82,
+    "teaser": 90,
+    "architecture": 83,
     "multipanel": 63,
     "element": 392,
     "mechanism": 17,
@@ -672,6 +672,126 @@
       "readme_path": "teaser/cortex-memory-consolidation/README.md",
       "primary_path": "teaser/cortex-memory-consolidation/original.pdf",
       "preview_path": "teaser/cortex-memory-consolidation/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "creward-benchmark-model-applications",
+      "title": "CREward · 将评测基准、奖励模型和应用放在一张图里",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "benchmark",
+        "reward-model",
+        "CVPR",
+        "2026"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "从成对的图像选择出发，交代创造力评测基准 CREBench 的标注来源、奖励模型 CREward 的四种评分，以及怎样用这些评分评估、解释和筛选生成图像。",
+      "publication": {
+        "title": "CREward: A Type-Specific Creativity Reward Model",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2511.19995v2",
+        "evidence_url": "https://github.com/han-j-y/CREward"
+      },
+      "curation": {
+        "figure_subtype": "reward-model",
+        "why_selected": "从成对的图像选择出发，交代创造力评测基准 CREBench 的标注来源、奖励模型 CREward 的四种评分，以及怎样用这些评分评估、解释和筛选生成图像。",
+        "reading_order": "从左下角 (a) 的图像生成读到左上角 (b) 的成对比较。标注者分别判断几何、材质、纹理和整体创造力。中栏 (c) 用一对汽车图像和四色柱展示模型输出。右栏 (d) 把评估、解释和样本筛选各自落到一种读得懂的结果图。",
+        "what_to_borrow": [
+          "如果论文同时贡献数据、模型和应用，可给每项贡献配一个具体产物。这里的成对选择、分项评分和热图各回答一个问题，读者能沿着样例理解复杂流程。"
+        ],
+        "reviewed_from": "视频对应画面、原文图版和作者独立 PDF 的白底 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2511.19995v2",
+        "authors": [
+          "Han, Jiyeon",
+          "Mahdavi-Amiri, Ali",
+          "Zhang, Hao",
+          "Jeong, Haedong"
+        ],
+        "figure_number": 2,
+        "page_number": 2,
+        "urls": [
+          "https://arxiv.org/abs/2511.19995v2",
+          "https://arxiv.org/pdf/2511.19995v2",
+          "https://arxiv.org/src/2511.19995v2",
+          "https://github.com/han-j-y/CREward",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2511.19995v2",
+        "full_pdf_sha256": "fd3c2b88cf32c8cf5276f9d7c4ce00bd3b23a0a5b43ded851fa1afdc9be5cf80",
+        "archive_url": "https://arxiv.org/src/2511.19995v2",
+        "archive_sha256": "4d1faad53da16f2449ae02f648792cfcb9d51681bfce223923b6c306c6abd87d",
+        "archive_member": "figure/main_figure.pdf",
+        "original_sha256": "7f7b73184cd19403689ed7209ffa20eb5f09a4c652333414188c602d236b99f1",
+        "inclusion_member": "sec/1_intro.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2511.19995v2",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在该 arXiv 版本声明 CC BY 4.0。复用时保留署名、论文来源、许可和修改说明。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 40,
+        "pdf_drawing_objects": 256,
+        "pdf_text_words": 126,
+        "notes": [
+          "作者 PDF 保留矢量路径和文字，包含 40 处嵌入位图。"
+        ]
+      },
+      "changes": [
+        "从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。",
+        "由独立 PDF 等比例渲染白底 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 485,
+          "sha256": "204b2318cd8cfcd09a262a3835d2cbdd6a87a5e5d7fcf11f49c3633a6ab8e068"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 60,
+          "sha256": "da621d7453a28bf4236447ffdb939b183ff739a83a2ffc60bb69af0f18f3010c"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 313474,
+          "sha256": "7f7b73184cd19403689ed7209ffa20eb5f09a4c652333414188c602d236b99f1"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 958491,
+          "sha256": "ba4de4507ba3a8663251c676c5ba4f98ac3e2703d555b9885edd700a24167427"
+        }
+      ],
+      "path": "teaser/creward-benchmark-model-applications",
+      "metadata_path": "teaser/creward-benchmark-model-applications/metadata.json",
+      "readme_path": "teaser/creward-benchmark-model-applications/README.md",
+      "primary_path": "teaser/creward-benchmark-model-applications/original.pdf",
+      "preview_path": "teaser/creward-benchmark-model-applications/preview.png"
     },
     {
       "schema_version": 1,
@@ -2247,6 +2367,125 @@
       "readme_path": "teaser/lightmem-memory-construction-comparison/README.md",
       "primary_path": "teaser/lightmem-memory-construction-comparison/original.png",
       "preview_path": "teaser/lightmem-memory-construction-comparison/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "mac-clip-robustness-time-memory",
+      "title": "MAC · 在方法示意图下对齐鲁棒性、耗时和显存",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "highlight",
+        "results-overview",
+        "robustness",
+        "efficiency",
+        "CVPR",
+        "2026"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "三个方法各占一列。上半幅并排展示 CLIP 的测试时处理流程，下半幅用相同的三行直接比较鲁棒准确率、单图耗时与显存。",
+      "publication": {
+        "title": "When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2606.06938v1",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_When_CLIP_Sees_More_It_Fights_Back_Harder_Multi-View_Guided_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "figure_subtype": "efficiency",
+        "why_selected": "三个方法各占一列。上半幅并排展示 CLIP 的测试时处理流程，下半幅用相同的三行直接比较鲁棒准确率、单图耗时与显存。",
+        "reading_order": "先横向看三行数值，再沿一列向上看相应流程。论文图 1 中，R-TPT、TTC、MAC 的鲁棒准确率依次为 37.5%、6.8%、45.2%，结果取十个细粒度识别数据集的平均值。TTC 的耗时和显存最低（0.08 秒、0.25 GB），MAC 为 0.14 秒、0.27 GB。作者同时保留了方法优势和代价。",
+        "what_to_borrow": [
+          "当论文主张效果与效率兼顾时，让每列始终对应一个方法，每行只放一种单位。符号帮助扫读，旁边的数值能说明两种“快”究竟相差多少。"
+        ],
+        "reviewed_from": "视频对应画面、原文图版和作者独立 PDF 的白底 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2606.06938v1",
+        "authors": [
+          "Kim, Sunoh",
+          "Um, Daeho"
+        ],
+        "figure_number": 1,
+        "page_number": 1,
+        "urls": [
+          "https://arxiv.org/abs/2606.06938v1",
+          "https://arxiv.org/pdf/2606.06938v1",
+          "https://arxiv.org/src/2606.06938v1",
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_When_CLIP_Sees_More_It_Fights_Back_Harder_Multi-View_Guided_CVPR_2026_paper.html",
+          "https://github.com/sunoh-kim/MAC",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2606.06938v1",
+        "full_pdf_sha256": "c4f9d68305c2f805f081c7cb58befe6e0a68a9ae932a21dfe4a172b71a78a7c0",
+        "archive_url": "https://arxiv.org/src/2606.06938v1",
+        "archive_sha256": "a3963e3d9dd67cd1bfe9400d2cab61a4ad559b24d462eb5f8db18c13d60058ee",
+        "archive_member": "figs/fig-concept_art.pdf",
+        "original_sha256": "147d5f7d3c6c087bf74b53bdd70c30c0f0a734bc759cacd34f77e8b0c277c82c",
+        "inclusion_member": "secs/1-intro.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2606.06938v1",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在该 arXiv 版本声明 CC BY 4.0。复用时保留署名、论文来源、许可和修改说明。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 39,
+        "pdf_drawing_objects": 78,
+        "pdf_text_words": 102,
+        "notes": [
+          "作者 PDF 保留矢量路径和文字，包含 39 处嵌入位图。"
+        ]
+      },
+      "changes": [
+        "从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。",
+        "由独立 PDF 等比例渲染白底 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 523,
+          "sha256": "3cd620e083800f6a58c939f7a240e6b232b3815af46032959972e9ed70592ac9"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 65,
+          "sha256": "57949e42d56ba5871912a001e8e6518266de509de04cc409bcde2fcc16c34981"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 176274,
+          "sha256": "147d5f7d3c6c087bf74b53bdd70c30c0f0a734bc759cacd34f77e8b0c277c82c"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 773800,
+          "sha256": "62058f1d8f83d4f8f0fc0c277569f6e0537b544f427b3da596fbc3644a74fb3c"
+        }
+      ],
+      "path": "teaser/mac-clip-robustness-time-memory",
+      "metadata_path": "teaser/mac-clip-robustness-time-memory/metadata.json",
+      "readme_path": "teaser/mac-clip-robustness-time-memory/README.md",
+      "primary_path": "teaser/mac-clip-robustness-time-memory/original.pdf",
+      "preview_path": "teaser/mac-clip-robustness-time-memory/preview.png"
     },
     {
       "schema_version": 1,
@@ -3904,6 +4143,125 @@
       "readme_path": "teaser/shaddr/README.md",
       "primary_path": "teaser/shaddr/source.svg",
       "preview_path": "teaser/shaddr/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "shape-of-you-geometric-correspondence",
+      "title": "Shape-of-You · 用两只猫解释局部匹配的歧义",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "semantic-correspondence",
+        "geometry",
+        "optimal-transport",
+        "CVPR",
+        "2026"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "上下两排重复同一对猫及其候选匹配点。上排显示局部特征相似时会选错位置，下排用物体内部的几何距离解释为何该匹配应受到惩罚。",
+      "publication": {
+        "title": "Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2603.11618v2",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Im_Shape-of-You_Fused_Gromov-Wasserstein_Optimal_Transport_for_Semantic_Correspondence_in-the-Wild_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "figure_subtype": "optimal-transport",
+        "why_selected": "上下两排重复同一对猫及其候选匹配点。上排显示局部特征相似时会选错位置，下排用物体内部的几何距离解释为何该匹配应受到惩罚。",
+        "reading_order": "先在上排找到红线标出的错误候选点。换到下排，比较两只猫各自内部的点对距离。正确对应较好地保持了这组距离，错误对应会引入较大差异。这一幅图说明融合 Gromov–Wasserstein 匹配的动机。",
+        "what_to_borrow": [
+          "讲解抽象约束时，可以只选一个有歧义的对应点。上下保持相同对象、朝向和点名，仅替换判定依据，读者就能看到新约束纠正的是哪一步。"
+        ],
+        "reviewed_from": "视频对应画面、原文图版和作者独立 PDF 的白底 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2603.11618v2",
+        "authors": [
+          "Im, Jiin",
+          "Liu, Sisung",
+          "Hong, Je Hyeong"
+        ],
+        "figure_number": 1,
+        "page_number": 1,
+        "urls": [
+          "https://arxiv.org/abs/2603.11618v2",
+          "https://arxiv.org/pdf/2603.11618v2",
+          "https://arxiv.org/src/2603.11618v2",
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Im_Shape-of-You_Fused_Gromov-Wasserstein_Optimal_Transport_for_Semantic_Correspondence_in-the-Wild_CVPR_2026_paper.html",
+          "https://github.com/SpatialAILab/shapeofyou",
+          "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2603.11618v2",
+        "full_pdf_sha256": "fe49595ea4b4facc0a9812fcade75bf10042814b2c0d7f10c4c12f5e4c7d9ae6",
+        "archive_url": "https://arxiv.org/src/2603.11618v2",
+        "archive_sha256": "6ecafe2bc5e8f2973b1db298582cc715140780934a70d66c05279e060e31648b",
+        "archive_member": "fig/figure1.pdf",
+        "original_sha256": "8f90a9df7c35891193c7f5757174dc3f26b21d9caf7a8e84e3a2cf2ab2764343",
+        "inclusion_member": "arxiv.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "arXiv 非独占传播许可，图版复用权待核",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "evidence_url": "https://arxiv.org/abs/2603.11618v2",
+        "file": "RIGHTS.source.txt",
+        "note": "该 arXiv 版本声明非独占传播许可。条目作构图参考，单图的另行复用授权待核。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 38,
+        "pdf_drawing_objects": 68,
+        "pdf_text_words": 52,
+        "notes": [
+          "作者 PDF 保留矢量路径和文字，包含 38 处嵌入位图。"
+        ]
+      },
+      "changes": [
+        "从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。",
+        "由独立 PDF 等比例渲染白底 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 562,
+          "sha256": "962cf7bcab4e6d54b580e72ec54c4702891875eff4fb53b594afbce04e753eb6"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 58,
+          "sha256": "64854209b9232691e8b7a645f222bb5b9c69adf3dac5e095d3f4d849cbcd49c3"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 857221,
+          "sha256": "8f90a9df7c35891193c7f5757174dc3f26b21d9caf7a8e84e3a2cf2ab2764343"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 1709139,
+          "sha256": "4065d832adb6bfa997ac5e7ac11b85f0dab09c3b302afa2149b54fa171282553"
+        }
+      ],
+      "path": "teaser/shape-of-you-geometric-correspondence",
+      "metadata_path": "teaser/shape-of-you-geometric-correspondence/metadata.json",
+      "readme_path": "teaser/shape-of-you-geometric-correspondence/README.md",
+      "primary_path": "teaser/shape-of-you-geometric-correspondence/original.pdf",
+      "preview_path": "teaser/shape-of-you-geometric-correspondence/preview.png"
     },
     {
       "schema_version": 1,
@@ -14667,6 +15025,137 @@
       "readme_path": "architecture/anymo-surface-imu-simulation/README.md",
       "primary_path": "architecture/anymo-surface-imu-simulation/original.pdf",
       "preview_path": "architecture/anymo-surface-imu-simulation/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "autogaze-patch-selection-training",
+      "title": "AutoGaze · 把图像块选择、停止条件和训练阶段画在一行",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "patch-selection",
+        "autoregressive",
+        "video-understanding",
+        "CVPR",
+        "2026"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "左侧列出同一帧的四种图像块尺度，中间把连续选择画在逐帧时间线上，右侧注明下一 token 预测预训练与强化学习后训练两个阶段。",
+      "publication": {
+        "title": "Attend Before Attention: Efficient and Scalable Video Understanding via Autoregressive Gazing",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2603.12254v1",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Attend_Before_Attention_Efficient_and_Scalable_Video_Understanding_via_Autoregressive_CVPR_2026_paper.html",
+        "distinction": "CVPR Highlight",
+        "distinction_evidence_url": "https://github.com/NVlabs/AutoGaze"
+      },
+      "curation": {
+        "figure_subtype": "video-understanding",
+        "why_selected": "左侧列出同一帧的四种图像块尺度，中间把连续选择画在逐帧时间线上，右侧注明下一 token 预测预训练与强化学习后训练两个阶段。",
+        "reading_order": "先看左侧各尺度的块编号，再沿中间绿色解码器上方的箭头逐步读。图中以 0.7 为示例重建损失阈值；当预测损失降到 0.6，模型转向下一帧。右栏说明这一选择策略如何通过预训练和带重建奖励的后训练学得。",
+        "what_to_borrow": [
+          "带提前停止的模型往往只在正文描述决策过程。可以展开连续的几个决策步，在每一步放一个预测值，并在转向下一输入的位置标出停止条件。"
+        ],
+        "reviewed_from": "视频对应画面、原文图版和作者独立 PDF 的白底 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2603.12254v1",
+        "authors": [
+          "Shi, Baifeng",
+          "Fu, Stephanie",
+          "Lian, Long",
+          "Ye, Hanrong",
+          "Eigen, David",
+          "Reite, Aaron",
+          "Li, Boyi",
+          "Kautz, Jan",
+          "Han, Song",
+          "Chan, David M.",
+          "Molchanov, Pavlo",
+          "Darrell, Trevor",
+          "Yin, Hongxu"
+        ],
+        "figure_number": 3,
+        "page_number": 4,
+        "urls": [
+          "https://arxiv.org/abs/2603.12254v1",
+          "https://arxiv.org/pdf/2603.12254v1",
+          "https://arxiv.org/src/2603.12254v1",
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Attend_Before_Attention_Efficient_and_Scalable_Video_Understanding_via_Autoregressive_CVPR_2026_paper.html",
+          "https://github.com/NVlabs/AutoGaze",
+          "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2603.12254v1",
+        "full_pdf_sha256": "3e4e16b104505b14ad2a3292b9d91b8541bc57d44d3573823a0b6b8d959c8ca8",
+        "archive_url": "https://arxiv.org/src/2603.12254v1",
+        "archive_sha256": "dc554ffe542066fc056c045e0314d7eb1086d2f525877c8252a2197733800007",
+        "archive_member": "figures/architecture_v15.pdf",
+        "original_sha256": "ac16c52d4d0e3146bdd68864d5fff74335efb1183bc72bfa81877c0956fd7bf3",
+        "inclusion_member": "sections/3_building_autogaze.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "arXiv 非独占传播许可，图版复用权待核",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "evidence_url": "https://arxiv.org/abs/2603.12254v1",
+        "file": "RIGHTS.source.txt",
+        "note": "该 arXiv 版本声明非独占传播许可。条目作构图参考，单图的另行复用授权待核。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 16,
+        "pdf_drawing_objects": 54,
+        "pdf_text_words": 68,
+        "notes": [
+          "作者 PDF 保留矢量路径和文字，包含 16 处嵌入位图。"
+        ]
+      },
+      "changes": [
+        "从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。",
+        "由独立 PDF 等比例渲染白底 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 688,
+          "sha256": "72515e402fffca9c5c00e0a9e69b014558dd8be4ce327937120e4f09272b5e8f"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 68,
+          "sha256": "3730502bf6a5e41c92c98098675d9821a2ae0c4118e732fba0bfe697821e74b8"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 442232,
+          "sha256": "ac16c52d4d0e3146bdd68864d5fff74335efb1183bc72bfa81877c0956fd7bf3"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 448200,
+          "sha256": "40ee2d2122e82d1c72cfd09d84635c0d72794b9ea8907404afb27f4f15f8a058"
+        }
+      ],
+      "path": "architecture/autogaze-patch-selection-training",
+      "metadata_path": "architecture/autogaze-patch-selection-training/metadata.json",
+      "readme_path": "architecture/autogaze-patch-selection-training/README.md",
+      "primary_path": "architecture/autogaze-patch-selection-training/original.pdf",
+      "preview_path": "architecture/autogaze-patch-selection-training/preview.png"
     },
     {
       "schema_version": 1,

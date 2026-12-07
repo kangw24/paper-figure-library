@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "mac-clip-robustness-time-memory",
+  "title": "MAC · 在方法示意图下对齐鲁棒性、耗时和显存",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "teaser",
+    "highlight",
+    "results-overview",
+    "robustness",
+    "efficiency",
+    "CVPR",
+    "2026"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "三个方法各占一列。上半幅并排展示 CLIP 的测试时处理流程，下半幅用相同的三行直接比较鲁棒准确率、单图耗时与显存。",
+  "publication": {
+    "title": "When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2606.06938v1",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_When_CLIP_Sees_More_It_Fights_Back_Harder_Multi-View_Guided_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "figure_subtype": "efficiency",
+    "why_selected": "三个方法各占一列。上半幅并排展示 CLIP 的测试时处理流程，下半幅用相同的三行直接比较鲁棒准确率、单图耗时与显存。",
+    "reading_order": "先横向看三行数值，再沿一列向上看相应流程。论文图 1 中，R-TPT、TTC、MAC 的鲁棒准确率依次为 37.5%、6.8%、45.2%，结果取十个细粒度识别数据集的平均值。TTC 的耗时和显存最低（0.08 秒、0.25 GB），MAC 为 0.14 秒、0.27 GB。作者同时保留了方法优势和代价。",
+    "what_to_borrow": [
+      "当论文主张效果与效率兼顾时，让每列始终对应一个方法，每行只放一种单位。符号帮助扫读，旁边的数值能说明两种“快”究竟相差多少。"
+    ],
+    "reviewed_from": "视频对应画面、原文图版和作者独立 PDF 的白底 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2606.06938v1",
+    "authors": [
+      "Kim, Sunoh",
+      "Um, Daeho"
+    ],
+    "figure_number": 1,
+    "page_number": 1,
+    "urls": [
+      "https://arxiv.org/abs/2606.06938v1",
+      "https://arxiv.org/pdf/2606.06938v1",
+      "https://arxiv.org/src/2606.06938v1",
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_When_CLIP_Sees_More_It_Fights_Back_Harder_Multi-View_Guided_CVPR_2026_paper.html",
+      "https://github.com/sunoh-kim/MAC",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2606.06938v1",
+    "full_pdf_sha256": "c4f9d68305c2f805f081c7cb58befe6e0a68a9ae932a21dfe4a172b71a78a7c0",
+    "archive_url": "https://arxiv.org/src/2606.06938v1",
+    "archive_sha256": "a3963e3d9dd67cd1bfe9400d2cab61a4ad559b24d462eb5f8db18c13d60058ee",
+    "archive_member": "figs/fig-concept_art.pdf",
+    "original_sha256": "147d5f7d3c6c087bf74b53bdd70c30c0f0a734bc759cacd34f77e8b0c277c82c",
+    "inclusion_member": "secs/1-intro.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2606.06938v1",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在该 arXiv 版本声明 CC BY 4.0。复用时保留署名、论文来源、许可和修改说明。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 39,
+    "pdf_drawing_objects": 78,
+    "pdf_text_words": 102,
+    "notes": [
+      "作者 PDF 保留矢量路径和文字，包含 39 处嵌入位图。"
+    ]
+  },
+  "changes": [
+    "从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。",
+    "由独立 PDF 等比例渲染白底 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 523,
+      "sha256": "3cd620e083800f6a58c939f7a240e6b232b3815af46032959972e9ed70592ac9"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 65,
+      "sha256": "57949e42d56ba5871912a001e8e6518266de509de04cc409bcde2fcc16c34981"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 176274,
+      "sha256": "147d5f7d3c6c087bf74b53bdd70c30c0f0a734bc759cacd34f77e8b0c277c82c"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 773800,
+      "sha256": "62058f1d8f83d4f8f0fc0c277569f6e0537b544f427b3da596fbc3644a74fb3c"
+    }
+  ]
+}

@@ -17,7 +17,9 @@
           "clip-dataset-score-differences",
           "yolov10-latency-size-accuracy",
           "speedy-splat-quality-cost",
-          "tirex-forecast-behavior"
+          "tirex-forecast-behavior",
+          "creward-benchmark-model-applications",
+          "mac-clip-robustness-time-memory"
         ]
       },
       {
@@ -41,7 +43,8 @@
           "dpo-comparison",
           "k-lora",
           "rayder-concept",
-          "survey-graph-foundation-paradigm"
+          "survey-graph-foundation-paradigm",
+          "shape-of-you-geometric-correspondence"
         ]
       },
       {
@@ -183,7 +186,8 @@
           "survey-agent-perception-brain-action",
           "survey-autonomous-agent-modules",
           "survey-mllm-connector-framework",
-          "pino-physics-informed-neural-operator"
+          "pino-physics-informed-neural-operator",
+          "autogaze-patch-selection-training"
         ]
       },
       {
@@ -1449,6 +1453,22 @@
     "anymo-instruction-tuning-inference": [
       "tabler-arrows-split",
       "lightglue-assignment-matrix"
+    ],
+    "creward-benchmark-model-applications": [
+      "tabler-chart-bar",
+      "tabler-photo"
+    ],
+    "mac-clip-robustness-time-memory": [
+      "tabler-clock",
+      "tabler-layout-grid"
+    ],
+    "shape-of-you-geometric-correspondence": [
+      "tabler-grid-dots",
+      "tabler-arrows-right-left"
+    ],
+    "autogaze-patch-selection-training": [
+      "tabler-layout-grid",
+      "tabler-arrow-right"
     ]
   }
 }

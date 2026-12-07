@@ -1,0 +1,11 @@
+When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness
+Sunoh Kim, Daeho Um
+CVPR 2026 · Figure 1 · arXiv 2606.06938v1
+https://arxiv.org/abs/2606.06938v1
+
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+作者在该 arXiv 版本声明 CC BY 4.0。复用时保留署名、论文来源、许可和修改说明。
+
+从固定版本的作者源包中原样提取独立 PDF，复制原文插图命令。
+由独立 PDF 等比例渲染白底 PNG 预览。

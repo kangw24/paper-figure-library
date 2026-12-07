@@ -6,8 +6,8 @@
 
 | 类别 | 数量 | 入口 |
 |---|---:|---|
-| Teaser 范例 | 87 | [浏览](teaser/README.md) |
-| Architecture 范例 | 82 | [浏览](architecture/README.md) |
+| Teaser 范例 | 90 | [浏览](teaser/README.md) |
+| Architecture 范例 | 83 | [浏览](architecture/README.md) |
 | 多面板大图 | 63 | [浏览](multipanel/README.md) |
 | Element 最小可复用元素 | 392 | [按内容与来源浏览](element/README.md) |
 
@@ -67,6 +67,17 @@ arXiv 2026 · 预印本 · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者保留权利 / 私有参考。
 [原文件](teaser/cortex-memory-consolidation/original.pdf) · [来源记录](teaser/cortex-memory-consolidation/metadata.json)
+
+### [CREward · 将评测基准、奖励模型和应用放在一张图里](teaser/creward-benchmark-model-applications/README.md)
+
+从成对的图像选择出发，交代创造力评测基准 CREBench 的标注来源、奖励模型 CREward 的四种评分，以及怎样用这些评分评估、解释和筛选生成图像。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="teaser/creward-benchmark-model-applications/preview.png" width="760" alt="CREward · 将评测基准、奖励模型和应用放在一张图里">](teaser/creward-benchmark-model-applications/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/creward-benchmark-model-applications/original.pdf) · [来源记录](teaser/creward-benchmark-model-applications/metadata.json)
 
 ### [CUT3R · 静态、动态与稀疏照片三类场景](teaser/cut3r-capabilities/README.md)
 
@@ -194,6 +205,17 @@ ICLR 2026 · 会议论文，未核实 Oral · 整图位图，仅构图参考
 来源类型：论文范例。许可：作者保留权利 / 私有参考。
 [原文件](teaser/lightmem-memory-construction-comparison/original.png) · [来源记录](teaser/lightmem-memory-construction-comparison/metadata.json)
 
+### [MAC · 在方法示意图下对齐鲁棒性、耗时和显存](teaser/mac-clip-robustness-time-memory/README.md)
+
+三个方法各占一列。上半幅并排展示 CLIP 的测试时处理流程，下半幅用相同的三行直接比较鲁棒准确率、单图耗时与显存。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="teaser/mac-clip-robustness-time-memory/preview.png" width="760" alt="MAC · 在方法示意图下对齐鲁棒性、耗时和显存">](teaser/mac-clip-robustness-time-memory/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/mac-clip-robustness-time-memory/original.pdf) · [来源记录](teaser/mac-clip-robustness-time-memory/metadata.json)
+
 ### [MemoryVLA · 人类记忆类比、方法与性能首图](teaser/memoryvla-cognition-memory-action/README.md)
 
 以时间混淆问题为动机，对照人类的工作记忆与情景记忆、MemoryVLA 的感知—认知记忆机制，底部再放四组性能对照与机器人任务示例。
@@ -317,6 +339,17 @@ ICLR 2025 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：MIT（来源仓库）；渲染素材保留原论文出处。。
 [原文件](teaser/shaddr/source.svg) · [来源记录](teaser/shaddr/metadata.json)
+
+### [Shape-of-You · 用两只猫解释局部匹配的歧义](teaser/shape-of-you-geometric-correspondence/README.md)
+
+上下两排重复同一对猫及其候选匹配点。上排显示局部特征相似时会选错位置，下排用物体内部的几何距离解释为何该匹配应受到惩罚。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="teaser/shape-of-you-geometric-correspondence/preview.png" width="760" alt="Shape-of-You · 用两只猫解释局部匹配的歧义">](teaser/shape-of-you-geometric-correspondence/original.pdf)
+
+来源类型：论文范例。许可：arXiv 非独占传播许可，图版复用权待核。
+[原文件](teaser/shape-of-you-geometric-correspondence/original.pdf) · [来源记录](teaser/shape-of-you-geometric-correspondence/metadata.json)
 
 ### [Speedy-Splat · 局部画质、基元数量与帧率同屏](teaser/speedy-splat-quality-cost/README.md)
 
@@ -1014,6 +1047,17 @@ NeurIPS 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：CC BY 4.0。
 [原文件](architecture/anymo-surface-imu-simulation/original.pdf) · [来源记录](architecture/anymo-surface-imu-simulation/metadata.json)
+
+### [AutoGaze · 把图像块选择、停止条件和训练阶段画在一行](architecture/autogaze-patch-selection-training/README.md)
+
+左侧列出同一帧的四种图像块尺度，中间把连续选择画在逐帧时间线上，右侧注明下一 token 预测预训练与强化学习后训练两个阶段。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/autogaze-patch-selection-training/preview.png" width="760" alt="AutoGaze · 把图像块选择、停止条件和训练阶段画在一行">](architecture/autogaze-patch-selection-training/original.pdf)
+
+来源类型：论文范例。许可：arXiv 非独占传播许可，图版复用权待核。
+[原文件](architecture/autogaze-patch-selection-training/original.pdf) · [来源记录](architecture/autogaze-patch-selection-training/metadata.json)
 
 ### [BLIP-2 · 冻结图像与语言模型的两阶段桥接](architecture/blip2-bridge-framework/README.md)
 

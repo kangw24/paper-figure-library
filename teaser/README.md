@@ -6,8 +6,8 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 全文成果总览 · Highlights | 10 | [浏览](#highlights) |
-| 方法与范式对照 | 18 | [浏览](#comparison) |
+| 全文成果总览 · Highlights | 12 | [浏览](#highlights) |
+| 方法与范式对照 | 19 | [浏览](#comparison) |
 | 多子图主题与应用总览 | 19 | [浏览](#multi-panel) |
 | 领域全景、演进与综述路线图 | 26 | [浏览](#landscape) |
 | 任务、动机与能力展示 | 9 | [浏览](#capabilities) |
@@ -121,6 +121,26 @@ NeurIPS 2025 · 会议论文；未核实 Oral
 [![预览](tirex-forecast-behavior/preview.png)](tirex-forecast-behavior/README.md)
 
 [说明与源文件](tirex-forecast-behavior/README.md) · [关联元素](tirex-forecast-behavior/README.md#关联范例与元素)
+
+### [CREward · 将评测基准、奖励模型和应用放在一张图里](creward-benchmark-model-applications/README.md)
+
+从成对的图像选择出发，交代创造力评测基准 CREBench 的标注来源、奖励模型 CREward 的四种评分，以及怎样用这些评分评估、解释和筛选生成图像。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](creward-benchmark-model-applications/preview.png)](creward-benchmark-model-applications/README.md)
+
+[说明与源文件](creward-benchmark-model-applications/README.md) · [关联元素](creward-benchmark-model-applications/README.md#关联范例与元素)
+
+### [MAC · 在方法示意图下对齐鲁棒性、耗时和显存](mac-clip-robustness-time-memory/README.md)
+
+三个方法各占一列。上半幅并排展示 CLIP 的测试时处理流程，下半幅用相同的三行直接比较鲁棒准确率、单图耗时与显存。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](mac-clip-robustness-time-memory/preview.png)](mac-clip-robustness-time-memory/README.md)
+
+[说明与源文件](mac-clip-robustness-time-memory/README.md) · [关联元素](mac-clip-robustness-time-memory/README.md#关联范例与元素)
 
 
 <a id="comparison"></a>
@@ -334,6 +354,16 @@ arXiv 2023 · 预印本 · 综述
 [![预览](survey-graph-foundation-paradigm/preview.png)](survey-graph-foundation-paradigm/README.md)
 
 [说明与源文件](survey-graph-foundation-paradigm/README.md) · [关联元素](survey-graph-foundation-paradigm/README.md#关联范例与元素)
+
+### [Shape-of-You · 用两只猫解释局部匹配的歧义](shape-of-you-geometric-correspondence/README.md)
+
+上下两排重复同一对猫及其候选匹配点。上排显示局部特征相似时会选错位置，下排用物体内部的几何距离解释为何该匹配应受到惩罚。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](shape-of-you-geometric-correspondence/preview.png)](shape-of-you-geometric-correspondence/README.md)
+
+[说明与源文件](shape-of-you-geometric-correspondence/README.md) · [关联元素](shape-of-you-geometric-correspondence/README.md#关联范例与元素)
 
 
 <a id="multi-panel"></a>

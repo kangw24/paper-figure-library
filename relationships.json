@@ -6,8 +6,9 @@
       {
         "id": "highlights",
         "title": "全文成果总览 · Highlights",
-        "description": "按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。",
+        "description": "按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。 想把已有方法的局限、本文方法与跨任务结果放在同一张图里，可看 AnyMo。",
         "figures": [
+          "anymo-methods-and-results",
           "riddled-basins-outcome-uncertainty",
           "graphcast-forecast-scorecard",
           "kan-paper-overview",
@@ -140,6 +141,9 @@
         "id": "framework",
         "title": "整体方法与训练流程",
         "figures": [
+          "anymo-surface-imu-simulation",
+          "anymo-cross-view-pretraining",
+          "anymo-instruction-tuning-inference",
           "flashtrace-span-recursive-attribution",
           "tokengeist-refund-provenance-trace",
           "vtrace-multihop-visual-attribution",
@@ -374,6 +378,12 @@
     [
       "metaai-current-diffusion-design-overview",
       "metaai-spatial-frequency-transformer"
+    ],
+    [
+      "anymo-methods-and-results",
+      "anymo-surface-imu-simulation",
+      "anymo-cross-view-pretraining",
+      "anymo-instruction-tuning-inference"
     ]
   ],
   "suggested_elements": {
@@ -1423,6 +1433,22 @@
     "riddled-basins-outcome-uncertainty": [
       "tabler-chart-line",
       "tabler-chart-scatter"
+    ],
+    "anymo-methods-and-results": [
+      "tabler-chart-infographic",
+      "tabler-arrow-down"
+    ],
+    "anymo-surface-imu-simulation": [
+      "tabler-wave-sine",
+      "tabler-graph"
+    ],
+    "anymo-cross-view-pretraining": [
+      "tabler-graph",
+      "lightglue-assignment-matrix"
+    ],
+    "anymo-instruction-tuning-inference": [
+      "tabler-arrows-split",
+      "lightglue-assignment-matrix"
     ]
   }
 }

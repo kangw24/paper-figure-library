@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "anymo-cross-view-pretraining",
+  "title": "AnyMo · 用两种传感器布局画出跨视图预训练",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "anymo",
+    "NeurIPS",
+    "2026",
+    "graph-encoder",
+    "masked-modeling",
+    "contrastive-learning",
+    "tokenization"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "同一段人体运动产生两种传感器布局。绿、蓝两路并排画出完整观测和遮蔽观测，再通过交叉箭头说明如何从一个视图预测另一视图的表示。",
+  "publication": {
+    "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "source_version": "2605.22715v3",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+  },
+  "curation": {
+    "figure_subtype": "graph-encoder",
+    "why_selected": "同一段人体运动产生两种传感器布局。绿、蓝两路并排画出完整观测和遮蔽观测，再通过交叉箭头说明如何从一个视图预测另一视图的表示。",
+    "reading_order": "从左侧身体分区开始，每个身体部位各采一个传感器位置，得到两套图视图。看中段交叉箭头和停止梯度标记，区分要预测的完整表示与提供输入的遮蔽视图。右段使用冻结的图编码器，将全身运动表示量化为 token，用于语言模型预训练。",
+    "what_to_borrow": [
+      "双分支模型可让一种颜色始终对应一个视图，用同一列表示相同处理阶段。把两条分支真正发生交互的位置留给交叉箭头，后续训练阶段用竖向虚线分开。"
+    ],
+    "reviewed_from": "原论文第 5 页、作者独立 PDF 和白底 PNG 预览"
+  },
+  "source": {
+    "arxiv_id": "2605.22715v3",
+    "authors": [
+      "Chen, Baiyu",
+      "Li, Zechen",
+      "Wongso, Wilson",
+      "Li, Lihuan",
+      "Lin, Xiachong",
+      "Xue, Hao",
+      "Tag, Benjamin",
+      "Salim, Flora"
+    ],
+    "figure_number": 3,
+    "page_number": 5,
+    "urls": [
+      "https://arxiv.org/abs/2605.22715v3",
+      "https://arxiv.org/pdf/2605.22715v3",
+      "https://arxiv.org/src/2605.22715v3",
+      "https://anymo-project.github.io/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+    "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+    "archive_url": "https://arxiv.org/src/2605.22715v3",
+    "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+    "archive_member": "sec/figure/Pretraining.pdf",
+    "original_sha256": "a18dd5c484b53e7cc9c4d5d012399a7951580ff4407e5ca348fc293e82c3a86d",
+    "inclusion_member": "sec/3_method.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved_date": "2026-12-07"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+    "file": "RIGHTS.source.txt",
+    "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "editable_text": true,
+    "embedded_raster_images": 6,
+    "pdf_drawing_objects": 10119,
+    "pdf_text_words": 105,
+    "notes": [
+      "作者 PDF 保留矢量路径和文字对象，另含 6 处嵌入位图。"
+    ]
+  },
+  "changes": [
+    "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+    "将单图 PDF 等比渲染为白底 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 576,
+      "sha256": "9166f7e0d4ed957d00c4fdbb1ba4e5e26bcb680e48f2ad91b1a1c7b475ae16f5"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 63,
+      "sha256": "8c103e50094f6023b10a543a5f6922bd92994def43d00fd0112d0c4701c5def3"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 2327942,
+      "sha256": "a18dd5c484b53e7cc9c4d5d012399a7951580ff4407e5ca348fc293e82c3a86d"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 202545,
+      "sha256": "470cec0a67fc60cf2817cff556dfcce29d22b348814dd31e57d5e6221c64c9e8"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "counts": {
-    "teaser": 86,
-    "architecture": 79,
-    "multipanel": 61,
+    "teaser": 87,
+    "architecture": 82,
+    "multipanel": 63,
     "element": 392,
     "mechanism": 17,
     "layout-template": 11
@@ -147,6 +147,131 @@
       "readme_path": "teaser/3detr-attention-teaser/README.md",
       "primary_path": "teaser/3detr-attention-teaser/source.svg",
       "preview_path": "teaser/3detr-attention-teaser/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "anymo-methods-and-results",
+      "title": "AnyMo · 从四类方法对照读到三类任务的九项指标",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "teaser",
+        "anymo",
+        "NeurIPS",
+        "2026",
+        "highlight",
+        "results-overview",
+        "radar",
+        "zero-shot"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "左栏并列四类已有方法，中栏画出 AnyMo 从模拟惯性信号到语言模型的流程，右栏用九轴雷达图汇总活动识别、双向检索和动作描述的结果。",
+      "publication": {
+        "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+        "venue": "NeurIPS",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2605.22715v3",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+      },
+      "curation": {
+        "figure_subtype": "methods-and-results",
+        "why_selected": "左栏并列四类已有方法，中栏画出 AnyMo 从模拟惯性信号到语言模型的流程，右栏用九轴雷达图汇总活动识别、双向检索和动作描述的结果。",
+        "reading_order": "沿雷达图外圈读三段颜色。蓝灰色三轴汇总 14 个数据集的零样本活动识别，橙色两轴比较 EgoExo4D 上两个方向的检索，绿色四轴比较同一数据集上的动作描述。作者对每条轴独立缩放，刻度标注原指标值。比较方法时沿同一条轴读数，精确数值见论文表 2–4 和附录 A.7。",
+        "what_to_borrow": [
+          "当论文要同时讲方法贡献和多项结果时，可让三个区域分别回答“已有方法受什么限制”“本文怎样处理”“哪些任务有实验支持”。用外圈颜色分任务、折线颜色分方法，把两套图例分开。"
+        ],
+        "reviewed_from": "原论文第 2 页、作者独立 PDF 和白底 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2605.22715v3",
+        "authors": [
+          "Chen, Baiyu",
+          "Li, Zechen",
+          "Wongso, Wilson",
+          "Li, Lihuan",
+          "Lin, Xiachong",
+          "Xue, Hao",
+          "Tag, Benjamin",
+          "Salim, Flora"
+        ],
+        "figure_number": 1,
+        "page_number": 2,
+        "urls": [
+          "https://arxiv.org/abs/2605.22715v3",
+          "https://arxiv.org/pdf/2605.22715v3",
+          "https://arxiv.org/src/2605.22715v3",
+          "https://anymo-project.github.io/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+        "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+        "archive_url": "https://arxiv.org/src/2605.22715v3",
+        "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+        "archive_member": "sec/figure/Method_Families.pdf",
+        "original_sha256": "f5116024df0e91a97afde4f9bf0d2423db84a42109d8231700abc713acd4cbf1",
+        "inclusion_member": "sec/1_introduction.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 7,
+        "pdf_drawing_objects": 279,
+        "pdf_text_words": 120,
+        "notes": [
+          "作者 PDF 保留矢量路径和文字对象，另含 7 处嵌入位图。"
+        ]
+      },
+      "changes": [
+        "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+        "将单图 PDF 等比渲染为白底 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 576,
+          "sha256": "97bcff94abb66df17b07009df6914ef37c7be2f83f3515a529c964e1f00462fb"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 72,
+          "sha256": "31a6ff7969b8196bddeec9656d95265d1dcad8a59eeb87dd1cf39791d1157147"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 1104721,
+          "sha256": "f5116024df0e91a97afde4f9bf0d2423db84a42109d8231700abc713acd4cbf1"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 444286,
+          "sha256": "1dacc54622957bb6598a76f0b1dcb8cc5744c6168e295183e826f2dd6b2c5950"
+        }
+      ],
+      "path": "teaser/anymo-methods-and-results",
+      "metadata_path": "teaser/anymo-methods-and-results/metadata.json",
+      "readme_path": "teaser/anymo-methods-and-results/README.md",
+      "primary_path": "teaser/anymo-methods-and-results/original.pdf",
+      "preview_path": "teaser/anymo-methods-and-results/preview.png"
     },
     {
       "schema_version": 1,
@@ -14170,6 +14295,381 @@
     },
     {
       "schema_version": 1,
+      "id": "anymo-cross-view-pretraining",
+      "title": "AnyMo · 用两种传感器布局画出跨视图预训练",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "anymo",
+        "NeurIPS",
+        "2026",
+        "graph-encoder",
+        "masked-modeling",
+        "contrastive-learning",
+        "tokenization"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "同一段人体运动产生两种传感器布局。绿、蓝两路并排画出完整观测和遮蔽观测，再通过交叉箭头说明如何从一个视图预测另一视图的表示。",
+      "publication": {
+        "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+        "venue": "NeurIPS",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2605.22715v3",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+      },
+      "curation": {
+        "figure_subtype": "graph-encoder",
+        "why_selected": "同一段人体运动产生两种传感器布局。绿、蓝两路并排画出完整观测和遮蔽观测，再通过交叉箭头说明如何从一个视图预测另一视图的表示。",
+        "reading_order": "从左侧身体分区开始，每个身体部位各采一个传感器位置，得到两套图视图。看中段交叉箭头和停止梯度标记，区分要预测的完整表示与提供输入的遮蔽视图。右段使用冻结的图编码器，将全身运动表示量化为 token，用于语言模型预训练。",
+        "what_to_borrow": [
+          "双分支模型可让一种颜色始终对应一个视图，用同一列表示相同处理阶段。把两条分支真正发生交互的位置留给交叉箭头，后续训练阶段用竖向虚线分开。"
+        ],
+        "reviewed_from": "原论文第 5 页、作者独立 PDF 和白底 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2605.22715v3",
+        "authors": [
+          "Chen, Baiyu",
+          "Li, Zechen",
+          "Wongso, Wilson",
+          "Li, Lihuan",
+          "Lin, Xiachong",
+          "Xue, Hao",
+          "Tag, Benjamin",
+          "Salim, Flora"
+        ],
+        "figure_number": 3,
+        "page_number": 5,
+        "urls": [
+          "https://arxiv.org/abs/2605.22715v3",
+          "https://arxiv.org/pdf/2605.22715v3",
+          "https://arxiv.org/src/2605.22715v3",
+          "https://anymo-project.github.io/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+        "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+        "archive_url": "https://arxiv.org/src/2605.22715v3",
+        "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+        "archive_member": "sec/figure/Pretraining.pdf",
+        "original_sha256": "a18dd5c484b53e7cc9c4d5d012399a7951580ff4407e5ca348fc293e82c3a86d",
+        "inclusion_member": "sec/3_method.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 6,
+        "pdf_drawing_objects": 10119,
+        "pdf_text_words": 105,
+        "notes": [
+          "作者 PDF 保留矢量路径和文字对象，另含 6 处嵌入位图。"
+        ]
+      },
+      "changes": [
+        "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+        "将单图 PDF 等比渲染为白底 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 576,
+          "sha256": "9166f7e0d4ed957d00c4fdbb1ba4e5e26bcb680e48f2ad91b1a1c7b475ae16f5"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 63,
+          "sha256": "8c103e50094f6023b10a543a5f6922bd92994def43d00fd0112d0c4701c5def3"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 2327942,
+          "sha256": "a18dd5c484b53e7cc9c4d5d012399a7951580ff4407e5ca348fc293e82c3a86d"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 202545,
+          "sha256": "470cec0a67fc60cf2817cff556dfcce29d22b348814dd31e57d5e6221c64c9e8"
+        }
+      ],
+      "path": "architecture/anymo-cross-view-pretraining",
+      "metadata_path": "architecture/anymo-cross-view-pretraining/metadata.json",
+      "readme_path": "architecture/anymo-cross-view-pretraining/README.md",
+      "primary_path": "architecture/anymo-cross-view-pretraining/original.pdf",
+      "preview_path": "architecture/anymo-cross-view-pretraining/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "anymo-instruction-tuning-inference",
+      "title": "AnyMo · 将指令微调与推理并排画在一张图里",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "anymo",
+        "NeurIPS",
+        "2026",
+        "instruction-tuning",
+        "contrastive-learning",
+        "inference",
+        "motion-language"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "左半幅画出惯性信号与文本的对比学习、指令微调及其训练目标，右半幅沿用同一个语言模型，展开活动识别、双向检索与动作描述三种用途。",
+      "publication": {
+        "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+        "venue": "NeurIPS",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2605.22715v3",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+      },
+      "curation": {
+        "figure_subtype": "instruction-tuning",
+        "why_selected": "左半幅画出惯性信号与文本的对比学习、指令微调及其训练目标，右半幅沿用同一个语言模型，展开活动识别、双向检索与动作描述三种用途。",
+        "reading_order": "先从左侧区分配对数据与指令数据，跟随不同颜色的箭头找到两个相似度矩阵和交叉熵目标。再从右侧头部、前臂的实测信号读起，查看池化模块与语言模型输出头各自通向哪些任务。火焰与雪花标出可训练和冻结的模块。",
+        "what_to_borrow": [
+          "训练与推理共用的模块沿用名称、外形和颜色。把训练目标放在训练侧的出口，把可交付的任务放在推理侧的出口，让读者看清两种阶段如何使用同一模型。"
+        ],
+        "reviewed_from": "原论文第 6 页、作者独立 PDF 和白底 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2605.22715v3",
+        "authors": [
+          "Chen, Baiyu",
+          "Li, Zechen",
+          "Wongso, Wilson",
+          "Li, Lihuan",
+          "Lin, Xiachong",
+          "Xue, Hao",
+          "Tag, Benjamin",
+          "Salim, Flora"
+        ],
+        "figure_number": 4,
+        "page_number": 6,
+        "urls": [
+          "https://arxiv.org/abs/2605.22715v3",
+          "https://arxiv.org/pdf/2605.22715v3",
+          "https://arxiv.org/src/2605.22715v3",
+          "https://anymo-project.github.io/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+        "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+        "archive_url": "https://arxiv.org/src/2605.22715v3",
+        "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+        "archive_member": "sec/figure/CIT_Inference.pdf",
+        "original_sha256": "93424fef4ccc18ce74f45dc4ecbfbef31b6c294816f6ee567b1f94b29b8b94cd",
+        "inclusion_member": "sec/3_method.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 4,
+        "pdf_drawing_objects": 350,
+        "pdf_text_words": 93,
+        "notes": [
+          "作者 PDF 保留矢量路径和文字对象，另含 4 处嵌入位图。"
+        ]
+      },
+      "changes": [
+        "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+        "将单图 PDF 等比渲染为白底 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 576,
+          "sha256": "08fbea5ad066bde8ff3ae03359de7ab70c45e8dd5c009a567829c9f3c5affc08"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 69,
+          "sha256": "76c1c8751d136d3dce520361bc7b9db9a351191dbe1e95ee34f23e76f1a88c20"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 519961,
+          "sha256": "93424fef4ccc18ce74f45dc4ecbfbef31b6c294816f6ee567b1f94b29b8b94cd"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 143211,
+          "sha256": "0d3cf363410a5599e5c58272a49283409167414ddeecc6623ce6bd52186f03e4"
+        }
+      ],
+      "path": "architecture/anymo-instruction-tuning-inference",
+      "metadata_path": "architecture/anymo-instruction-tuning-inference/metadata.json",
+      "readme_path": "architecture/anymo-instruction-tuning-inference/README.md",
+      "primary_path": "architecture/anymo-instruction-tuning-inference/original.pdf",
+      "preview_path": "architecture/anymo-instruction-tuning-inference/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "anymo-surface-imu-simulation",
+      "title": "AnyMo · 从人体表面的传感器位置读到惯性信号",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "anymo",
+        "NeurIPS",
+        "2026",
+        "imu",
+        "simulation",
+        "body-mesh",
+        "sensor-frame"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "人体网格的重影表示连续姿态，虚线将同一身体部位连到局部坐标系，以及该处传感器随时间产生的信号。",
+      "publication": {
+        "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+        "venue": "NeurIPS",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2605.22715v3",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+      },
+      "curation": {
+        "figure_subtype": "imu",
+        "why_selected": "人体网格的重影表示连续姿态，虚线将同一身体部位连到局部坐标系，以及该处传感器随时间产生的信号。",
+        "reading_order": "先沿时间箭头看人体姿态变化，再看右上角的惯性测量单元（IMU）。体表法向与两个切向方向给出局部参考系。右侧蓝、橙、绿分别对应三个轴，每个轴都画出加速度和角速度。",
+        "what_to_borrow": [
+          "需要把测点位置和多通道曲线放在一幅图里时，保留一个完整对象作为定位图。用引线指明测点，再让坐标轴与曲线共享颜色，读者就能追溯每条信号的空间来源。"
+        ],
+        "reviewed_from": "原论文第 4 页、作者独立 PDF 和白底 PNG 预览"
+      },
+      "source": {
+        "arxiv_id": "2605.22715v3",
+        "authors": [
+          "Chen, Baiyu",
+          "Li, Zechen",
+          "Wongso, Wilson",
+          "Li, Lihuan",
+          "Lin, Xiachong",
+          "Xue, Hao",
+          "Tag, Benjamin",
+          "Salim, Flora"
+        ],
+        "figure_number": 2,
+        "page_number": 4,
+        "urls": [
+          "https://arxiv.org/abs/2605.22715v3",
+          "https://arxiv.org/pdf/2605.22715v3",
+          "https://arxiv.org/src/2605.22715v3",
+          "https://anymo-project.github.io/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+        "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+        "archive_url": "https://arxiv.org/src/2605.22715v3",
+        "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+        "archive_member": "sec/figure/Simulation.pdf",
+        "original_sha256": "c01a3f9e8d78c6c13b8b18b5df3aa13aa47199d69a4a3ec803d3cef97a3f7fde",
+        "inclusion_member": "sec/3_method.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+      },
+      "editability": {
+        "level": "vector-and-raster",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 4,
+        "pdf_drawing_objects": 27604,
+        "pdf_text_words": 10,
+        "notes": [
+          "作者 PDF 保留矢量路径和文字对象，另含 4 处嵌入位图。"
+        ]
+      },
+      "changes": [
+        "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+        "将单图 PDF 等比渲染为白底 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 576,
+          "sha256": "aa6065c7e762ec811095ba9ae3269763d61bc1d55698429940a771cc168c26c3"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 66,
+          "sha256": "4ffca46c5d6609f4db5b1d74d2790fd74282ea0c2cbb8cf770ee59ff0725696a"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 5341462,
+          "sha256": "c01a3f9e8d78c6c13b8b18b5df3aa13aa47199d69a4a3ec803d3cef97a3f7fde"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 869198,
+          "sha256": "917f8a12af0ee3dc3fbe39cb721f05fda3c4fea012720b4d72a9dd9640653411"
+        }
+      ],
+      "path": "architecture/anymo-surface-imu-simulation",
+      "metadata_path": "architecture/anymo-surface-imu-simulation/metadata.json",
+      "readme_path": "architecture/anymo-surface-imu-simulation/README.md",
+      "primary_path": "architecture/anymo-surface-imu-simulation/original.pdf",
+      "preview_path": "architecture/anymo-surface-imu-simulation/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "blip2-bridge-framework",
       "title": "BLIP-2 · 冻结图像与语言模型的两阶段桥接",
       "category": "architecture",
@@ -24619,6 +25119,269 @@
       "readme_path": "multipanel/aml-clonal-lineage-and-sampling/README.md",
       "primary_path": "multipanel/aml-clonal-lineage-and-sampling/figure.pdf",
       "preview_path": "multipanel/aml-clonal-lineage-and-sampling/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "anymo-motion-caption-examples",
+      "title": "AnyMo · 对照惯性信号、模型描述与人工参考",
+      "category": "multipanel",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "multipanel",
+        "anymo",
+        "NeurIPS",
+        "2026",
+        "imu",
+        "motion-captioning",
+        "qualitative-comparison"
+      ],
+      "formats": [
+        "png"
+      ],
+      "primary_file": "original.png",
+      "preview": "preview.png",
+      "summary": "两个案例都把多通道惯性信号和同一时间窗的文本放在一起。绿色突出作者判断正确的动作细节，红色指出错误，末行给出人工参考。",
+      "publication": {
+        "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+        "venue": "NeurIPS",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2605.22715v3",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+      },
+      "curation": {
+        "figure_subtype": "imu",
+        "why_selected": "两个案例都把多通道惯性信号和同一时间窗的文本放在一起。绿色突出作者判断正确的动作细节，红色指出错误，末行给出人工参考。",
+        "reading_order": "Nymeria 的留出样例可以核对“行走、右转、继续前进”的顺序。EgoExo4D 的零样本样例可以核对“用右手关柜门”这一细节。逐句对照各模型输出与 GT；这两个选例之外的总体表现见表 4。",
+        "what_to_borrow": [
+          "比较生成文本时，让所有方法看到同一段输入，并把人工参考紧贴输出。只标出影响判断的动作词、方向和对象，读者可以定位模型差异。窄屏可按案例上下排，每组保持信号在左、描述在右。"
+        ],
+        "layout_family": "多工况与方法对照",
+        "panel_count": 2,
+        "panel_labels": "Nymeria、EgoExo4D 两组（原图未编号）",
+        "reviewed_from": "原论文第 9 页、作者横排 PNG 和上下排列的浏览预览"
+      },
+      "source": {
+        "arxiv_id": "2605.22715v3",
+        "authors": [
+          "Chen, Baiyu",
+          "Li, Zechen",
+          "Wongso, Wilson",
+          "Li, Lihuan",
+          "Lin, Xiachong",
+          "Xue, Hao",
+          "Tag, Benjamin",
+          "Salim, Flora"
+        ],
+        "figure_number": 5,
+        "page_number": 9,
+        "urls": [
+          "https://arxiv.org/abs/2605.22715v3",
+          "https://arxiv.org/pdf/2605.22715v3",
+          "https://arxiv.org/src/2605.22715v3",
+          "https://anymo-project.github.io/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+        "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+        "archive_url": "https://arxiv.org/src/2605.22715v3",
+        "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+        "archive_member": "sec/figure/Caption_Qualitative.png",
+        "original_sha256": "01b7677449605778a76f3ecdfb014203f696f25a4b59e679a4df4659f1918077",
+        "inclusion_member": "sec/4_experiments.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+      },
+      "editability": {
+        "level": "raster-reference",
+        "vector_shapes": false,
+        "editable_text": false,
+        "embedded_raster_images": 1,
+        "pixel_dimensions": [
+          8212,
+          1288
+        ],
+        "notes": [
+          "作者原件是 8212 × 1288 像素的透明 PNG，文字与曲线均为位图。原图将两个案例左右并排。下方预览按案例上下排列，便于逐行阅读。"
+        ]
+      },
+      "changes": [
+        "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+        "PNG 预览合成白底，从原图横坐标 4000 像素处的空白分隔两个完整案例，左例在上、右例在下，等比缩放。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 666,
+          "sha256": "6139d776a7dc269e41622cb421718f9597cbf25243c763a928dfd0b38844e6bd"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 71,
+          "sha256": "ae80b9fe76c296c0c4fd39041c0d28854c6044b847fa3abac9266965ac47e084"
+        },
+        {
+          "path": "original.png",
+          "bytes": 1154724,
+          "sha256": "01b7677449605778a76f3ecdfb014203f696f25a4b59e679a4df4659f1918077"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 1230513,
+          "sha256": "e3d69b6ebedba65b9697fd8a86ac3c0a04dd83f9c71abe2fd12610cba9fdec1f"
+        }
+      ],
+      "path": "multipanel/anymo-motion-caption-examples",
+      "metadata_path": "multipanel/anymo-motion-caption-examples/metadata.json",
+      "readme_path": "multipanel/anymo-motion-caption-examples/README.md",
+      "primary_path": "multipanel/anymo-motion-caption-examples/original.png",
+      "preview_path": "multipanel/anymo-motion-caption-examples/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "anymo-real-synthetic-umap",
+      "title": "AnyMo · 用三幅 UMAP 对照真实与合成信号的表示",
+      "category": "multipanel",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "multipanel",
+        "anymo",
+        "NeurIPS",
+        "2026",
+        "umap",
+        "ablation",
+        "sim-to-real"
+      ],
+      "formats": [
+        "pdf",
+        "svg"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "三幅投影共用图例。十种颜色区分动作类别，圆点和三角区分真实与合成信号，读者可分别观察类别聚集和两种来源的混合程度。",
+      "publication": {
+        "title": "AnyMo: Geometry-Aware Setup-Agnostic Modeling of Human Motion in the Wild",
+        "venue": "NeurIPS",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "source_version": "2605.22715v3",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3"
+      },
+      "curation": {
+        "figure_subtype": "umap",
+        "why_selected": "三幅投影共用图例。十种颜色区分动作类别，圆点和三角区分真实与合成信号，读者可分别观察类别聚集和两种来源的混合程度。",
+        "reading_order": "从左至右是完整 AnyMo、替换几何感知模拟、替换遮蔽跨视图预训练目标。每类活动抽取 100 个真实窗口与 100 个合成窗口。中图的圆点与三角分居两侧，右图的多种类别颜色混在一起。各图是二维 UMAP 投影，识别性能的变化见同页表 5。",
+        "what_to_borrow": [
+          "比较消融实验时，固定点形、配色和图例的含义，只在面板标题写清变化条件。读者可在每个面板内分别检查同色点的聚集，以及圆点和三角的重合。"
+        ],
+        "layout_family": "同一输入的干预对照",
+        "panel_count": 3,
+        "panel_labels": "完整模型与两个消融条件（原图未编号）",
+        "reviewed_from": "原论文第 10 页、作者独立 PDF 的 PNG 预览及独立渲染的 SVG"
+      },
+      "source": {
+        "arxiv_id": "2605.22715v3",
+        "authors": [
+          "Chen, Baiyu",
+          "Li, Zechen",
+          "Wongso, Wilson",
+          "Li, Lihuan",
+          "Lin, Xiachong",
+          "Xue, Hao",
+          "Tag, Benjamin",
+          "Salim, Flora"
+        ],
+        "figure_number": 6,
+        "page_number": 10,
+        "urls": [
+          "https://arxiv.org/abs/2605.22715v3",
+          "https://arxiv.org/pdf/2605.22715v3",
+          "https://arxiv.org/src/2605.22715v3",
+          "https://anymo-project.github.io/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "full_pdf_url": "https://arxiv.org/pdf/2605.22715v3",
+        "full_pdf_sha256": "93cc8f24d6d027597e2fe8c4116ee07e7e01c830f8a71f1b291c2fd3d588455a",
+        "archive_url": "https://arxiv.org/src/2605.22715v3",
+        "archive_sha256": "ca02c858e2f29d8823f5327dcd2e5a3e7a443590cd74bfe3cdd494caaced94cd",
+        "archive_member": "sec/figure/umap.pdf",
+        "original_sha256": "9ef384adf80903c4ca47b754e6d70e150517b5a2ceb06c22a9f5eeb3cf6950c0",
+        "inclusion_member": "sec/4_experiments.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved_date": "2026-12-07"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2605.22715v3",
+        "file": "RIGHTS.source.txt",
+        "note": "作者在该版本的 arXiv 记录中声明 CC BY 4.0。复用时请保留作者、来源、许可及改动说明。"
+      },
+      "editability": {
+        "level": "vector",
+        "vector_shapes": true,
+        "editable_text": true,
+        "embedded_raster_images": 0,
+        "pdf_drawing_objects": 9028,
+        "pdf_text_words": 44,
+        "notes": [
+          "作者 PDF 中的散点、引线和文字均为矢量对象。SVG 保留路径，文字已转为轮廓。"
+        ]
+      },
+      "changes": [
+        "从作者的 arXiv v3 源文件中提取独立插图，保留原始字节与原文插图命令。",
+        "将单图 PDF 等比渲染为白底 PNG 预览。",
+        "从同一 PDF 导出 SVG，文字转为轮廓。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 625,
+          "sha256": "74f3e29160a0d5f2599e8b60e7c13f3e1ea625461ec4291e96d66498128b9927"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 60,
+          "sha256": "a40b293e8251fd8f7326707095e14d7abb3b7bb5dc499e759e14d3ebc0654d63"
+        },
+        {
+          "path": "figure.svg",
+          "bytes": 4233535,
+          "sha256": "438ce9a3d6b0fad98385edbc0900d292eae8885a6b5204f4aa1e52824b8fc163"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 204729,
+          "sha256": "9ef384adf80903c4ca47b754e6d70e150517b5a2ceb06c22a9f5eeb3cf6950c0"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 492618,
+          "sha256": "1bd82d48d8dac079b92a65b7c44324dbc84fce5482c2032d2cd3f6f458102cfc"
+        }
+      ],
+      "path": "multipanel/anymo-real-synthetic-umap",
+      "metadata_path": "multipanel/anymo-real-synthetic-umap/metadata.json",
+      "readme_path": "multipanel/anymo-real-synthetic-umap/README.md",
+      "primary_path": "multipanel/anymo-real-synthetic-umap/original.pdf",
+      "preview_path": "multipanel/anymo-real-synthetic-umap/preview.png"
     },
     {
       "schema_version": 1,

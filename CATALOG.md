@@ -6,9 +6,9 @@
 
 | 类别 | 数量 | 入口 |
 |---|---:|---|
-| Teaser 范例 | 86 | [浏览](teaser/README.md) |
-| Architecture 范例 | 79 | [浏览](architecture/README.md) |
-| 多面板大图 | 61 | [浏览](multipanel/README.md) |
+| Teaser 范例 | 87 | [浏览](teaser/README.md) |
+| Architecture 范例 | 82 | [浏览](architecture/README.md) |
+| 多面板大图 | 63 | [浏览](multipanel/README.md) |
 | Element 最小可复用元素 | 392 | [按内容与来源浏览](element/README.md) |
 
 完整机制参考由 Element 页链接，版式母版由 Architecture 页链接，均单独计数。
@@ -25,6 +25,17 @@ ICCV 2021 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者保留权利 / 参考收录。
 [原文件](teaser/3detr-attention-teaser/source.svg) · [来源记录](teaser/3detr-attention-teaser/metadata.json)
+
+### [AnyMo · 从四类方法对照读到三类任务的九项指标](teaser/anymo-methods-and-results/README.md)
+
+左栏并列四类已有方法，中栏画出 AnyMo 从模拟惯性信号到语言模型的流程，右栏用九轴雷达图汇总活动识别、双向检索和动作描述的结果。
+
+NeurIPS 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="teaser/anymo-methods-and-results/preview.png" width="760" alt="AnyMo · 从四类方法对照读到三类任务的九项指标">](teaser/anymo-methods-and-results/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/anymo-methods-and-results/original.pdf) · [来源记录](teaser/anymo-methods-and-results/metadata.json)
 
 ### [Uneven Double Refraction：原型与成像能力展示](teaser/birefractive-rgbd/README.md)
 
@@ -970,6 +981,39 @@ NeurIPS 2025 · 会议论文，未核实 Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者保留权利 / 私有参考。
 [原文件](architecture/amem-notes-links-evolution-framework/original.pdf) · [来源记录](architecture/amem-notes-links-evolution-framework/metadata.json)
+
+### [AnyMo · 用两种传感器布局画出跨视图预训练](architecture/anymo-cross-view-pretraining/README.md)
+
+同一段人体运动产生两种传感器布局。绿、蓝两路并排画出完整观测和遮蔽观测，再通过交叉箭头说明如何从一个视图预测另一视图的表示。
+
+NeurIPS 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/anymo-cross-view-pretraining/preview.png" width="760" alt="AnyMo · 用两种传感器布局画出跨视图预训练">](architecture/anymo-cross-view-pretraining/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](architecture/anymo-cross-view-pretraining/original.pdf) · [来源记录](architecture/anymo-cross-view-pretraining/metadata.json)
+
+### [AnyMo · 将指令微调与推理并排画在一张图里](architecture/anymo-instruction-tuning-inference/README.md)
+
+左半幅画出惯性信号与文本的对比学习、指令微调及其训练目标，右半幅沿用同一个语言模型，展开活动识别、双向检索与动作描述三种用途。
+
+NeurIPS 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/anymo-instruction-tuning-inference/preview.png" width="760" alt="AnyMo · 将指令微调与推理并排画在一张图里">](architecture/anymo-instruction-tuning-inference/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](architecture/anymo-instruction-tuning-inference/original.pdf) · [来源记录](architecture/anymo-instruction-tuning-inference/metadata.json)
+
+### [AnyMo · 从人体表面的传感器位置读到惯性信号](architecture/anymo-surface-imu-simulation/README.md)
+
+人体网格的重影表示连续姿态，虚线将同一身体部位连到局部坐标系，以及该处传感器随时间产生的信号。
+
+NeurIPS 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/anymo-surface-imu-simulation/preview.png" width="760" alt="AnyMo · 从人体表面的传感器位置读到惯性信号">](architecture/anymo-surface-imu-simulation/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](architecture/anymo-surface-imu-simulation/original.pdf) · [来源记录](architecture/anymo-surface-imu-simulation/metadata.json)
 
 ### [BLIP-2 · 冻结图像与语言模型的两阶段桥接](architecture/blip2-bridge-framework/README.md)
 

@@ -30,6 +30,7 @@
 
 | 范例 | 现有元素 |
 |---|---|
+| [AnyMo · 从四类方法对照读到三类任务的九项指标](../teaser/anymo-methods-and-results/README.md) | [信息图符号](svg/tabler-chart-infographic.svg) · [下箭头](svg/tabler-arrow-down.svg) |
 | [分形吸引域 · 逐级放大后用一个指数概括训练结局](../teaser/riddled-basins-outcome-uncertainty/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [散点图符号](svg/tabler-chart-scatter.svg) |
 | [GraphCast · 从一个代表变量读到 1,380 个预报目标](../teaser/graphcast-forecast-scorecard/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [网格图符号](svg/tabler-chart-grid-dots.svg) |
 | [KAN · 把理论、精度与可解释性连到正文](../teaser/kan-paper-overview/README.md) | [折线图符号](svg/tabler-chart-line.svg) · [信息图符号](svg/tabler-chart-infographic.svg) |
@@ -121,6 +122,9 @@
 
 | 范例 | 现有元素 |
 |---|---|
+| [AnyMo · 从人体表面的传感器位置读到惯性信号](../architecture/anymo-surface-imu-simulation/README.md) | [正弦信号](svg/tabler-wave-sine.svg) · [函数图形](svg/tabler-graph.svg) |
+| [AnyMo · 用两种传感器布局画出跨视图预训练](../architecture/anymo-cross-view-pretraining/README.md) | [函数图形](svg/tabler-graph.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) |
+| [AnyMo · 将指令微调与推理并排画在一张图里](../architecture/anymo-instruction-tuning-inference/README.md) | [分流箭头](svg/tabler-arrows-split.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) |
 | [FlashTrace · 片段归因与多跳递归追踪](../architecture/flashtrace-span-recursive-attribution/README.md) | [DiT 多头自注意力模块](svg/dit-self-attention.svg) · [DiT 残差加法节点](svg/dit-residual-add.svg) · [查询嵌入向量条](svg/amem-embedding-vector.svg) · [下箭头](svg/tabler-arrow-down.svg) |
 | [Tokengeist · 五轮退款对话的递归溯源](../architecture/tokengeist-refund-provenance-trace/README.md) | [机器人](svg/tabler-robot.svg) · [数据库](svg/tabler-database.svg) · [柱状图符号](svg/tabler-chart-bar.svg) · [过滤](svg/tabler-filter.svg) |
 | [VTrace · 从回答到视觉证据的多跳归因](../architecture/vtrace-multihop-visual-attribution/README.md) | [图像块线性投影模块](svg/vit-patch-projection.svg) · [匹配相似度矩阵](svg/lightglue-assignment-matrix.svg) · [柱状图符号](svg/tabler-chart-bar.svg) |

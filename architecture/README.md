@@ -6,13 +6,43 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 整体方法与训练流程 | 40 | [浏览](#framework) |
+| 整体方法与训练流程 | 43 | [浏览](#framework) |
 | 网络主干与模块展开 | 23 | [浏览](#network) |
 | 基础结构与教材范例 | 16 | [浏览](#tutorial) |
 
 <a id="framework"></a>
 
 ## 整体方法与训练流程
+
+### [AnyMo · 从人体表面的传感器位置读到惯性信号](anymo-surface-imu-simulation/README.md)
+
+人体网格的重影表示连续姿态，虚线将同一身体部位连到局部坐标系，以及该处传感器随时间产生的信号。
+
+NeurIPS 2026 · 会议论文；未核实 Oral
+
+[![预览](anymo-surface-imu-simulation/preview.png)](anymo-surface-imu-simulation/README.md)
+
+[说明与源文件](anymo-surface-imu-simulation/README.md) · [同论文：AnyMo · 从四类方法对照读到三类任务的九项指标](../teaser/anymo-methods-and-results/README.md) · [同论文：AnyMo · 用两种传感器布局画出跨视图预训练](anymo-cross-view-pretraining/README.md) · [同论文：AnyMo · 将指令微调与推理并排画在一张图里](anymo-instruction-tuning-inference/README.md) · [关联元素](anymo-surface-imu-simulation/README.md#关联范例与元素)
+
+### [AnyMo · 用两种传感器布局画出跨视图预训练](anymo-cross-view-pretraining/README.md)
+
+同一段人体运动产生两种传感器布局。绿、蓝两路并排画出完整观测和遮蔽观测，再通过交叉箭头说明如何从一个视图预测另一视图的表示。
+
+NeurIPS 2026 · 会议论文；未核实 Oral
+
+[![预览](anymo-cross-view-pretraining/preview.png)](anymo-cross-view-pretraining/README.md)
+
+[说明与源文件](anymo-cross-view-pretraining/README.md) · [同论文：AnyMo · 从四类方法对照读到三类任务的九项指标](../teaser/anymo-methods-and-results/README.md) · [同论文：AnyMo · 从人体表面的传感器位置读到惯性信号](anymo-surface-imu-simulation/README.md) · [同论文：AnyMo · 将指令微调与推理并排画在一张图里](anymo-instruction-tuning-inference/README.md) · [关联元素](anymo-cross-view-pretraining/README.md#关联范例与元素)
+
+### [AnyMo · 将指令微调与推理并排画在一张图里](anymo-instruction-tuning-inference/README.md)
+
+左半幅画出惯性信号与文本的对比学习、指令微调及其训练目标，右半幅沿用同一个语言模型，展开活动识别、双向检索与动作描述三种用途。
+
+NeurIPS 2026 · 会议论文；未核实 Oral
+
+[![预览](anymo-instruction-tuning-inference/preview.png)](anymo-instruction-tuning-inference/README.md)
+
+[说明与源文件](anymo-instruction-tuning-inference/README.md) · [同论文：AnyMo · 从四类方法对照读到三类任务的九项指标](../teaser/anymo-methods-and-results/README.md) · [同论文：AnyMo · 从人体表面的传感器位置读到惯性信号](anymo-surface-imu-simulation/README.md) · [同论文：AnyMo · 用两种传感器布局画出跨视图预训练](anymo-cross-view-pretraining/README.md) · [关联元素](anymo-instruction-tuning-inference/README.md#关联范例与元素)
 
 ### [FlashTrace · 片段归因与多跳递归追踪](flashtrace-span-recursive-attribution/README.md)
 

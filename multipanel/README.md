@@ -2,11 +2,11 @@
 
 [仓库首页](../README.md) · [总目录](../CATALOG.md) · [Teaser](../teaser/README.md) · [Architecture](../architecture/README.md) · [Element](../element/README.md)
 
-61 幅完整论文图，按面板之间的关系浏览。点击缩略图可查看高清图版、逐面板解读和出处。
+63 幅完整论文图，按面板之间的关系浏览。点击缩略图可查看高清图版、逐面板解读和出处。
 
-其中 43 幅 PDF 保留可编辑的矢量路径，18 幅保留为位图参考。
+其中 44 幅 PDF 保留可编辑的矢量路径，19 幅保留为位图参考。
 
-[装置、过程与测量（7）](#apparatus) · [同一对象的多种证据（6）](#evidence) · [从整体到局部（7）](#scales) · [多工况与方法对照（6）](#comparisons) · [引线与局部展开（5）](#cross-panel-links) · [共用数据与坐标（11）](#linked-data) · [从模型选择读到输出（15）](#model-to-output) · [同一输入的干预对照（2）](#paired-interventions) · [按事件对齐与汇总（2）](#event-alignment)
+[装置、过程与测量（7）](#apparatus) · [同一对象的多种证据（6）](#evidence) · [从整体到局部（7）](#scales) · [多工况与方法对照（7）](#comparisons) · [引线与局部展开（5）](#cross-panel-links) · [共用数据与坐标（11）](#linked-data) · [从模型选择读到输出（15）](#model-to-output) · [同一输入的干预对照（3）](#paired-interventions) · [按事件对齐与汇总（2）](#event-alignment)
 
 <a id="apparatus"></a>
 
@@ -49,6 +49,7 @@
 | <a href="dalle-contrastive-reranking-contact-sheet/README.md"><img src="dalle-contrastive-reranking-contact-sheet/preview.png" alt="DALL·E · 八条提示词与四种候选池大小" width="340"></a><br>**[DALL·E · 八条提示词与四种候选池大小](dalle-contrastive-reranking-contact-sheet/README.md)**<br>ICML 2021 · Fig. 6 · 原图无字母；8 列 × 4 行 · 位图参考<br>每列上方写一条 MS-COCO 提示词，下方沿同一列排四幅生成图。行名是 best of 512、64、8、1。共 32 个图像单元，论文没有逐格编字母。原文将整幅图嵌为 3364 × 1753 像素位图。 | <a href="gns-ablation-and-boxbath-rollouts/README.md"><img src="gns-ablation-and-boxbath-rollouts/preview.png" alt="GNS · 五组消融、同场景预测与跨材料误差" width="340"></a><br>**[GNS · 五组消融、同场景预测与跨材料误差](gns-ablation-and-boxbath-rollouts/README.md)**<br>ICML 2020 · Fig. 4 · a–m · 矢量与位图混合<br>左侧五列消融各用上下两张柱图，共用横轴。右上给同一 BoxBath 场景的两幅模拟快照，右下为不同材料的误差总图。原图包含可编辑的曲线轴标与柱形，两张模拟快照为嵌入图像。 |
 | <a href="neuralgcm-weather-skill-and-maps/README.md"><img src="neuralgcm-weather-skill-and-maps/preview.png" alt="NeuralGCM · 四种预报指标与全球误差地图" width="340"></a><br>**[NeuralGCM · 四种预报指标与全球误差地图](neuralgcm-weather-skill-and-maps/README.md)**<br>Nature 2024 · Fig. 2 · a–h · 矢量与位图混合<br>四行分别对应四种指标。每行左侧用三幅并列折线比较大气变量，右侧用两张同投影地图比较模型，并在行末放对应色标。 | <a href="tcv-plasma-control-demonstrations/README.md"><img src="tcv-plasma-control-demonstrations/preview.png" alt="TCV · 四种等离子体构型的控制轨迹" width="340"></a><br>**[TCV · 四种等离子体构型的控制轨迹](tcv-plasma-control-demonstrations/README.md)**<br>Nature 2022 · Fig. 3 · a–d · 矢量<br>四组放电实验占据两行两列。每组上方横排等离子体截面的时间快照，下方的测量或目标轨迹共用时间方向，便于在形状和数值之间切换。 |
 | <a href="plasmon-interference-photon-number/README.md"><img src="plasmon-interference-photon-number/preview.png" alt="用上下两排一一配对干涉图样和光子数统计" width="340"></a><br>**[用上下两排一一配对干涉图样和光子数统计](plasmon-interference-photon-number/README.md)**<br>Nature Communications 2021 · Fig. 2 · a–h · 位图参考<br>两行四列以实验条件为列。每个上格放远场空间强度剖面、小幅强度图和偏振／狭缝示意。对应的下格放光子数概率分布和二阶相关值。 | <a href="cellpose-human-loop-annotation-budget/README.md"><img src="cellpose-human-loop-annotation-budget/preview.png" alt="Cellpose 2.0 · 两套数据上的分割质量与标注预算" width="340"></a><br>**[Cellpose 2.0 · 两套数据上的分割质量与标注预算](cellpose-human-loop-annotation-budget/README.md)**<br>Nature Methods 2022 · Fig. 5 · a–j · 矢量与位图混合<br>上下两组分别对应 TissueNet 和 LiveCell。每组先并排四幅同一图像的分割结果，下一行以一幅人工复标图加三幅定量曲线收束。 |
+| <a href="anymo-motion-caption-examples/README.md"><img src="anymo-motion-caption-examples/preview.png" alt="AnyMo · 对照惯性信号、模型描述与人工参考" width="340"></a><br>**[AnyMo · 对照惯性信号、模型描述与人工参考](anymo-motion-caption-examples/README.md)**<br>NeurIPS 2026 · Fig. 5 · Nymeria、EgoExo4D 两组（原图未编号） · 位图参考<br>两个案例都把多通道惯性信号和同一时间窗的文本放在一起。绿色突出作者判断正确的动作细节，红色指出错误，末行给出人工参考。 |  |
 
 <a id="cross-panel-links"></a>
 
@@ -94,7 +95,8 @@
 
 | | |
 |---|---|
-| <a href="rome-causal-tracing-seattle/README.md"><img src="rome-causal-tracing-seattle/preview.png" alt="ROME · 把一次激活恢复实验读成概率热图" width="340"></a><br>**[ROME · 把一次激活恢复实验读成概率热图](rome-causal-tracing-seattle/README.md)**<br>NeurIPS 2022 · Fig. 1 · a–g · 矢量与位图混合<br>同一句 Space Needle 提示贯穿正常、加噪和局部恢复三种计算。下排每个格子对应在一个指定位置恢复激活后，模型给 Seattle 分配的概率。 | <a href="visuomotor-halt-and-replay/README.md"><img src="visuomotor-halt-and-replay/preview.png" alt="同一段视觉刺激在闭环和回放中对照" width="340"></a><br>**[同一段视觉刺激在闭环和回放中对照](visuomotor-halt-and-replay/README.md)**<br>eLife 2023 · Fig. 1 · A–H · 位图参考<br>原样回放闭环实验的视流序列，让同一次停顿出现在不同运动条件下。从 A 的刺激设计追到 C 的响应热图，再到 H 按误差大小汇成的比较。 |
+| <a href="anymo-real-synthetic-umap/README.md"><img src="anymo-real-synthetic-umap/preview.png" alt="AnyMo · 用三幅 UMAP 对照真实与合成信号的表示" width="340"></a><br>**[AnyMo · 用三幅 UMAP 对照真实与合成信号的表示](anymo-real-synthetic-umap/README.md)**<br>NeurIPS 2026 · Fig. 6 · 完整模型与两个消融条件（原图未编号） · 矢量<br>三幅投影共用图例。十种颜色区分动作类别，圆点和三角区分真实与合成信号，读者可分别观察类别聚集和两种来源的混合程度。 | <a href="rome-causal-tracing-seattle/README.md"><img src="rome-causal-tracing-seattle/preview.png" alt="ROME · 把一次激活恢复实验读成概率热图" width="340"></a><br>**[ROME · 把一次激活恢复实验读成概率热图](rome-causal-tracing-seattle/README.md)**<br>NeurIPS 2022 · Fig. 1 · a–g · 矢量与位图混合<br>同一句 Space Needle 提示贯穿正常、加噪和局部恢复三种计算。下排每个格子对应在一个指定位置恢复激活后，模型给 Seattle 分配的概率。 |
+| <a href="visuomotor-halt-and-replay/README.md"><img src="visuomotor-halt-and-replay/preview.png" alt="同一段视觉刺激在闭环和回放中对照" width="340"></a><br>**[同一段视觉刺激在闭环和回放中对照](visuomotor-halt-and-replay/README.md)**<br>eLife 2023 · Fig. 1 · A–H · 位图参考<br>原样回放闭环实验的视流序列，让同一次停顿出现在不同运动条件下。从 A 的刺激设计追到 C 的响应热图，再到 H 按误差大小汇成的比较。 |  |
 
 <a id="event-alignment"></a>
 

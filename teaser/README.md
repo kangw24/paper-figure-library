@@ -6,7 +6,7 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 全文成果总览 · Highlights | 9 | [浏览](#highlights) |
+| 全文成果总览 · Highlights | 10 | [浏览](#highlights) |
 | 方法与范式对照 | 18 | [浏览](#comparison) |
 | 多子图主题与应用总览 | 19 | [浏览](#multi-panel) |
 | 领域全景、演进与综述路线图 | 26 | [浏览](#landscape) |
@@ -18,7 +18,17 @@
 
 ## 全文成果总览 · Highlights
 
-按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。
+按要回答的问题选图。理论、实验和解释怎样串起来，可看 KAN；任务多、指标各异，可看 DINOv2 或 MOMENT；评测条件很多，可看 GraphCast 或 CLIP；展示成本与效果，可看 YOLOv10 或 Speedy-Splat；对比具体预测行为，可看 TiRex。 想把已有方法的局限、本文方法与跨任务结果放在同一张图里，可看 AnyMo。
+
+### [AnyMo · 从四类方法对照读到三类任务的九项指标](anymo-methods-and-results/README.md)
+
+左栏并列四类已有方法，中栏画出 AnyMo 从模拟惯性信号到语言模型的流程，右栏用九轴雷达图汇总活动识别、双向检索和动作描述的结果。
+
+NeurIPS 2026 · 会议论文；未核实 Oral
+
+[![预览](anymo-methods-and-results/preview.png)](anymo-methods-and-results/README.md)
+
+[说明与源文件](anymo-methods-and-results/README.md) · [同论文：AnyMo · 从人体表面的传感器位置读到惯性信号](../architecture/anymo-surface-imu-simulation/README.md) · [同论文：AnyMo · 用两种传感器布局画出跨视图预训练](../architecture/anymo-cross-view-pretraining/README.md) · [同论文：AnyMo · 将指令微调与推理并排画在一张图里](../architecture/anymo-instruction-tuning-inference/README.md) · [关联元素](anymo-methods-and-results/README.md#关联范例与元素)
 
 ### [分形吸引域 · 逐级放大后用一个指数概括训练结局](riddled-basins-outcome-uncertainty/README.md)
 

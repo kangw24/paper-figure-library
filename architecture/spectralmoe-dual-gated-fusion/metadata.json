@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "spectralmoe-dual-gated-fusion",
+  "title": "SpectralMoE · 在两条主干之间展开双门控融合",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "SpectralMoE"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "上方是视觉模型，下方是深度模型，插在两者之间的模块接收两路特征。",
+  "publication": {
+    "title": "Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.html",
+    "source_version": "2603.13352v3"
+  },
+  "curation": {
+    "why_selected": "上方是视觉模型，下方是深度模型，插在两者之间的模块接收两路特征。",
+    "reading_order": "沿红、绿两路分别看特征如何被分配给专家，再看右侧交叉注意力如何把深度信息送回视觉分支。",
+    "what_to_borrow": [
+      "把重复插入的模块放大一次，用相同颜色连接总图上的插入位置和放大图里的数据流。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2603.13352v3",
+      "https://arxiv.org/src/2603.13352v3",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Chen, Xi",
+      "Zhang, Maojun",
+      "Liu, Yu",
+      "Yan, Shen"
+    ],
+    "page_number": 4,
+    "figure_number": 3,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "857f700bf030ba9bc4b6c079bf03095a076039db92b760c119e7348e06c84d2d",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2603.13352v3",
+    "archive_url": "https://arxiv.org/src/2603.13352v3",
+    "archive_sha256": "465fd4d9cc8b64d4b8adf29cf45537720109ec7d75745a890e7e8a67c0e6ba0b",
+    "archive_members": [
+      {
+        "path": "original.pdf",
+        "archive_member": "Figure/Fig3.pdf",
+        "sha256": "e7cdc40e3d2b025f627ed1fd643869ba6167276b102281ad17c49dfe7293e0d4"
+      }
+    ],
+    "inclusion_member": "sec/1_intro.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "archive_member": "Figure/Fig3.pdf",
+    "original_sha256": "e7cdc40e3d2b025f627ed1fd643869ba6167276b102281ad17c49dfe7293e0d4"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2603.13352v3",
+    "file": "RIGHTS.source.txt",
+    "note": "本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 699,
+    "pdf_text_words": 127,
+    "embedded_raster_images": 30,
+    "notes": [
+      "PDF 含矢量绘图对象和 30 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+    "以白底等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 705,
+      "sha256": "4805455878bb10ad5a53b8cc8f660395faea8e366a81626feb166099c06e033d"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 56,
+      "sha256": "2360079ba6e05ac3a13427de79bafc6ab0eaccb150e1c0fe3c7d789a8e323502"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 515403,
+      "sha256": "e7cdc40e3d2b025f627ed1fd643869ba6167276b102281ad17c49dfe7293e0d4"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 818845,
+      "sha256": "87b54d2e0bfb08e363c0caf1ae4d7d0d3e90de0103d98381aab19b23e5d8f602"
+    }
+  ]
+}

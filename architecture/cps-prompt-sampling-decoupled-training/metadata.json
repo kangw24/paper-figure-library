@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "cps-prompt-sampling-decoupled-training",
+  "title": "CPS-Prompt · 对照提示参数与分类器的训练输入",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "CPS-Prompt"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "左栏解释关键图像块的评分与抽样，右栏并列提示训练和分类器训练两个阶段。",
+  "publication": {
+    "title": "Critical Patch-Aware Sparse Prompting with Decoupled Training for Continual Learning on the Edge",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.html",
+    "source_version": "2604.07399v1"
+  },
+  "curation": {
+    "why_selected": "左栏解释关键图像块的评分与抽样，右栏并列提示训练和分类器训练两个阶段。",
+    "reading_order": "先看左栏底部的得分分布，再横向比较右栏两个阶段保留了多少图像块、各自更新哪些参数。",
+    "what_to_borrow": [
+      "把阶段差异放在相同位置，并用顶部图例统一 token、冻结和梯度标记。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2604.07399v1",
+      "https://arxiv.org/src/2604.07399v1",
+      "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    ],
+    "authors": [
+      "Lim, Wonseon",
+      "Lee, Jaesung",
+      "Kim, Dae-Won"
+    ],
+    "page_number": 3,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "d6d7326c8ff9a0696e66526101643c575152dce3b18cc41d2d2633dc1f7478b7",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2604.07399v1",
+    "archive_url": "https://arxiv.org/src/2604.07399v1",
+    "archive_sha256": "335b8c9d2a31beff2f5203d20f4e644f0bba3648b44b4a64555ed873168a226a",
+    "archive_members": [
+      {
+        "path": "original.pdf",
+        "archive_member": "fig/overview_final.pdf",
+        "sha256": "a848e236f4a212914aaf68f052702fa55946e84d3c5aaf0d819548df050087c4"
+      }
+    ],
+    "inclusion_member": "sec/2_related_work.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "archive_member": "fig/overview_final.pdf",
+    "original_sha256": "a848e236f4a212914aaf68f052702fa55946e84d3c5aaf0d819548df050087c4"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "evidence_url": "https://arxiv.org/abs/2604.07399v1",
+    "file": "RIGHTS.source.txt",
+    "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 128,
+    "pdf_text_words": 149,
+    "embedded_raster_images": 16,
+    "notes": [
+      "PDF 含矢量绘图对象和 16 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+    "以白底等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 678,
+      "sha256": "bc62bcbd04452e8474b292eb2b489d4c5111f52a1824952844bba1e7bf0f320f"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 62,
+      "sha256": "ca135d51356cec87904d4dc05faf5df97c2b17df9089a688e3e33070024cc9ee"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 154521,
+      "sha256": "a848e236f4a212914aaf68f052702fa55946e84d3c5aaf0d819548df050087c4"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 215422,
+      "sha256": "5a1ec60f44625ddcfecc09280566684b11ec3ad3601fdade684aa0a48aaa81f3"
+    }
+  ]
+}

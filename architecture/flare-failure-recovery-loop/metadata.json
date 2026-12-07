@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "flare-failure-recovery-loop",
+  "title": "FLARE · 从操作失败分流到重试与复位",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "FLARE"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "把机器人操作失败的记录、错误分类、数据补充和闭环推理放在同一条流程上。",
+  "publication": {
+    "title": "FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html",
+    "source_version": "2608.26645v1"
+  },
+  "curation": {
+    "why_selected": "把机器人操作失败的记录、错误分类、数据补充和闭环推理放在同一条流程上。",
+    "reading_order": "从左到右读四个区域。中间的两条支路分别处理可重试的分布内错误，以及需要补充复位技能的分布外错误，最后汇入技能库。",
+    "what_to_borrow": [
+      "让失败类型直接决定箭头去向，再用同一组机器人动作小图说明每条分支补充了什么数据。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2608.26645v1",
+      "https://arxiv.org/src/2608.26645v1",
+      "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    ],
+    "authors": [
+      "Zhao, Ganlong",
+      "Tang, Zijia",
+      "Chen, Xingping",
+      "Kuang, Zhanghui",
+      "Tian, Ye",
+      "Li, Guanbin"
+    ],
+    "page_number": 4,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "0c39c8bad0c1e3d981fe160683de45d2ba5b71211bfac42b902f8faa299750dc",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2608.26645v1",
+    "archive_url": "https://arxiv.org/src/2608.26645v1",
+    "archive_sha256": "d5ec261321ffac8570d59cf8231a3fdccd93c664c178770e1c6c19c9b3ca9fe2",
+    "archive_members": [
+      {
+        "path": "original.pdf",
+        "archive_member": "fig/figure_2_1113.pdf",
+        "sha256": "1370309abb9f5d755b116713e1f31a60cb48d14ccb104961272e409ae215f0cd"
+      }
+    ],
+    "inclusion_member": "sec/3_method.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "archive_member": "fig/figure_2_1113.pdf",
+    "original_sha256": "1370309abb9f5d755b116713e1f31a60cb48d14ccb104961272e409ae215f0cd"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "evidence_url": "https://arxiv.org/abs/2608.26645v1",
+    "file": "RIGHTS.source.txt",
+    "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 72,
+    "pdf_text_words": 102,
+    "embedded_raster_images": 45,
+    "notes": [
+      "PDF 含矢量绘图对象和 45 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+    "以白底等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 722,
+      "sha256": "6aab13fa7961ff8d3e34709da3e0c1f243a44b3f6524959fd14df96a7d91f982"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 58,
+      "sha256": "d50209a8aca2350334a7096bcf38c7a6382f31b641e2bd927dd273c1b3f52093"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 317059,
+      "sha256": "1370309abb9f5d755b116713e1f31a60cb48d14ccb104961272e409ae215f0cd"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 321561,
+      "sha256": "4478ec011af8c02bad009bb1183c7662f0e0dced7dc02635a036117ae1edb450"
+    }
+  ]
+}

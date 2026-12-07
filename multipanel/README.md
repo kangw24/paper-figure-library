@@ -2,11 +2,11 @@
 
 [仓库首页](../README.md) · [总目录](../CATALOG.md) · [Teaser](../teaser/README.md) · [Architecture](../architecture/README.md) · [Element](../element/README.md)
 
-63 幅完整论文图，按面板之间的关系浏览。点击缩略图可查看高清图版、逐面板解读和出处。
+64 幅完整论文图，按面板之间的关系浏览。点击缩略图可查看高清图版、逐面板解读和出处。
 
-其中 44 幅 PDF 保留可编辑的矢量路径，19 幅保留为位图参考。
+其中 45 幅 PDF 保留可编辑的矢量路径，19 幅保留为位图参考。
 
-[装置、过程与测量（7）](#apparatus) · [同一对象的多种证据（6）](#evidence) · [从整体到局部（7）](#scales) · [多工况与方法对照（7）](#comparisons) · [引线与局部展开（5）](#cross-panel-links) · [共用数据与坐标（11）](#linked-data) · [从模型选择读到输出（15）](#model-to-output) · [同一输入的干预对照（3）](#paired-interventions) · [按事件对齐与汇总（2）](#event-alignment)
+[装置、过程与测量（7）](#apparatus) · [同一对象的多种证据（6）](#evidence) · [从整体到局部（7）](#scales) · [多工况与方法对照（7）](#comparisons) · [引线与局部展开（6）](#cross-panel-links) · [共用数据与坐标（11）](#linked-data) · [从模型选择读到输出（15）](#model-to-output) · [同一输入的干预对照（3）](#paired-interventions) · [按事件对齐与汇总（2）](#event-alignment)
 
 <a id="apparatus"></a>
 
@@ -57,9 +57,9 @@
 
 | | |
 |---|---|
-| <a href="hydrogel-motion-sensor-body-readouts/README.md"><img src="hydrogel-motion-sensor-body-readouts/preview.png" alt="水凝胶传感器 · 身体测点连到电压曲线" width="340"></a><br>**[水凝胶传感器 · 身体测点连到电压曲线](hydrogel-motion-sensor-body-readouts/README.md)**<br>Chinese Journal of Polymer Science 2026 · Fig. 9 · a–g · 矢量与位图混合<br>中央跑步者身上的四个贴片各有一条引线。循着膝部贴片读到 d，照片给出弯膝动作，曲线给出膝关节反复弯曲时的电压响应。 | <a href="kan-edge-spline-grid-extension/README.md"><img src="kan-edge-spline-grid-extension/preview.png" alt="KAN · 从网络的一条边展开样条函数" width="340"></a><br>**[KAN · 从网络的一条边展开样条函数](kan-edge-spline-grid-extension/README.md)**<br>ICLR 2025 · Fig. 2.2 · 原图无字母 · 网络与函数局部 · 位图参考<br>小函数图直接画在边上。选中的一条边用虚线圈出，跨图引线把它接到右侧，展示同一函数在粗、细网格上的样条表示。 |
-| <a href="flock-obstacle-time-and-formation/README.md"><img src="flock-obstacle-time-and-formation/preview.png" alt="集群避障 · 从误差发生的时刻追到队形" width="340"></a><br>**[集群避障 · 从误差发生的时刻追到队形](flock-obstacle-time-and-formation/README.md)**<br>Nature Communications 2025 · Fig. 7 · a、b · 矢量与位图混合<br>b 的两排时间曲线选出三个时刻，引线接到 a 的三列队形。对照同一时刻的两种队形，可以定位碰撞风险出现在哪里。 | <a href="perturbome-morphospace-exemplars/README.md"><img src="perturbome-morphospace-exemplars/preview.png" alt="细胞形态空间 · 从统计点找到显微图像" width="340"></a><br>**[细胞形态空间 · 从统计点找到显微图像](perturbome-morphospace-exemplars/README.md)**<br>Nature Communications 2019 · Fig. 3 · a–f · 矢量与位图混合<br>c 将处理条件压缩到二维形态空间，跨面板虚线把代表点连到 d 的细胞图像。点云中的差异由此可以回到具体形态上辨认。 |
-| <a href="graphene-respiration-monitor-screen/README.md"><img src="graphene-respiration-monitor-screen/preview.png" alt="呼吸监测 · 从实验台的屏幕读到实时波形" width="340"></a><br>**[呼吸监测 · 从实验台的屏幕读到实时波形](graphene-respiration-monitor-screen/README.md)**<br>npj Flexible Electronics 2022 · Fig. 5 · a–h · 矢量与位图混合<br>f 的笔记本屏幕被红框圈出，两条虚线接到 g 的显示界面。读者能在装置照片中找到信号来源，又能在旁边看清波形。 |  |
+| <a href="monospikestereo-window-and-artifacts/README.md"><img src="monospikestereo-window-and-artifacts/preview.png" alt="单目脉冲立体视觉 · 从采样窗口追到重建伪影" width="340"></a><br>**[单目脉冲立体视觉 · 从采样窗口追到重建伪影](monospikestereo-window-and-artifacts/README.md)**<br>CVPR 2026 · Fig. 2 · a–c · 矢量与位图混合<br>左侧解释混合脉冲的时间窗口和方程构造，右侧将左右视图的重建结果、局部放大和强度图并排。 | <a href="hydrogel-motion-sensor-body-readouts/README.md"><img src="hydrogel-motion-sensor-body-readouts/preview.png" alt="水凝胶传感器 · 身体测点连到电压曲线" width="340"></a><br>**[水凝胶传感器 · 身体测点连到电压曲线](hydrogel-motion-sensor-body-readouts/README.md)**<br>Chinese Journal of Polymer Science 2026 · Fig. 9 · a–g · 矢量与位图混合<br>中央跑步者身上的四个贴片各有一条引线。循着膝部贴片读到 d，照片给出弯膝动作，曲线给出膝关节反复弯曲时的电压响应。 |
+| <a href="kan-edge-spline-grid-extension/README.md"><img src="kan-edge-spline-grid-extension/preview.png" alt="KAN · 从网络的一条边展开样条函数" width="340"></a><br>**[KAN · 从网络的一条边展开样条函数](kan-edge-spline-grid-extension/README.md)**<br>ICLR 2025 · Fig. 2.2 · 原图无字母 · 网络与函数局部 · 位图参考<br>小函数图直接画在边上。选中的一条边用虚线圈出，跨图引线把它接到右侧，展示同一函数在粗、细网格上的样条表示。 | <a href="flock-obstacle-time-and-formation/README.md"><img src="flock-obstacle-time-and-formation/preview.png" alt="集群避障 · 从误差发生的时刻追到队形" width="340"></a><br>**[集群避障 · 从误差发生的时刻追到队形](flock-obstacle-time-and-formation/README.md)**<br>Nature Communications 2025 · Fig. 7 · a、b · 矢量与位图混合<br>b 的两排时间曲线选出三个时刻，引线接到 a 的三列队形。对照同一时刻的两种队形，可以定位碰撞风险出现在哪里。 |
+| <a href="perturbome-morphospace-exemplars/README.md"><img src="perturbome-morphospace-exemplars/preview.png" alt="细胞形态空间 · 从统计点找到显微图像" width="340"></a><br>**[细胞形态空间 · 从统计点找到显微图像](perturbome-morphospace-exemplars/README.md)**<br>Nature Communications 2019 · Fig. 3 · a–f · 矢量与位图混合<br>c 将处理条件压缩到二维形态空间，跨面板虚线把代表点连到 d 的细胞图像。点云中的差异由此可以回到具体形态上辨认。 | <a href="graphene-respiration-monitor-screen/README.md"><img src="graphene-respiration-monitor-screen/preview.png" alt="呼吸监测 · 从实验台的屏幕读到实时波形" width="340"></a><br>**[呼吸监测 · 从实验台的屏幕读到实时波形](graphene-respiration-monitor-screen/README.md)**<br>npj Flexible Electronics 2022 · Fig. 5 · a–h · 矢量与位图混合<br>f 的笔记本屏幕被红框圈出，两条虚线接到 g 的显示界面。读者能在装置照片中找到信号来源，又能在旁边看清波形。 |
 
 <a id="linked-data"></a>
 

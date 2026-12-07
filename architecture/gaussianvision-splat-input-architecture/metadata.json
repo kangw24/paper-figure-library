@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "gaussianvision-splat-input-architecture",
+  "title": "GaussianVision · 从二维高斯图像表示到视觉语言模型",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "GaussianVision"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "上排交代图像如何表示为二维高斯，以及这种输入如何接入模型；下排放大适配后的 CLIP 结构。",
+  "publication": {
+    "title": "GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "上排交代图像如何表示为二维高斯，以及这种输入如何接入模型；下排放大适配后的 CLIP 结构。",
+    "reading_order": "先读 a 的图像拟合与高斯点，再看 b、c 对比模型入口；最后沿 d 追踪高斯参数如何经过投影、重采样和 Transformer。",
+    "what_to_borrow": [
+      "总览只保留接口，单独放大真正改变的输入模块，并用连线标出它在总图中的位置。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2509.22615"
+    ],
+    "authors": [
+      "Omri, Yasmine",
+      "Ding, Connor",
+      "Weissman, Tsachy",
+      "Tambe, Thierry"
+    ],
+    "page_number": 1,
+    "figure_number": 1,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "3b310d87d14dab37eaa1ef8f39afe142f1893d6126720b9b0d5feb509cbe2c6d",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      47.02,
+      214.81,
+      560.68,
+      441.5
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 8,
+    "pdf_text_words": 11,
+    "embedded_raster_images": 4,
+    "notes": [
+      "PDF 含矢量绘图对象和 4 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 992,
+      "sha256": "b6904e1520452c5522a3a93307d4a45e97c89cadd39f19e5121a7fbf329e8d84"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 920157,
+      "sha256": "327fd686a89b2ecf390f2988c4b569800ba063f04c2836a9b9b459f4e3852ed2"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 429706,
+      "sha256": "376ec171afc3a72f7ede419ba0ed8d9a3e235193b6672da623eefc9403d9ed09"
+    }
+  ]
+}

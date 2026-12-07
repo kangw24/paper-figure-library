@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "id": "compact-proxy-anchors-resolution",
+  "title": "代理锚点 · 用两种输出分辨率解释高斯渲染",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "proxy-anchors"
+  ],
+  "formats": [
+    "png",
+    "pdf"
+  ],
+  "primary_file": "embedded.png",
+  "preview": "preview.png",
+  "summary": "左侧从代理锚点预测特征，右侧用同一台挖掘机对照低分辨率和高分辨率的渲染过程。",
+  "publication": {
+    "title": "3D Gaussian Splatting at Arbitrary Resolutions with Compact Proxy Anchors",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "左侧从代理锚点预测特征，右侧用同一台挖掘机对照低分辨率和高分辨率的渲染过程。",
+    "reading_order": "先看共用的高斯属性预测模块，再对比右边两行的像素网格和通过门控的高斯。左下的残差预测器说明第二阶段怎样补出叶锚点特征。",
+    "what_to_borrow": [
+      "固定场景与观察方向，只改变网格和分辨率，让读者看见分辨率条件究竟作用在哪一步。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.pdf"
+    ],
+    "authors": [
+      "Jeong, Mingyun",
+      "Yoon, Seongro",
+      "Bremond, Francois",
+      "Cho, Donghyeon"
+    ],
+    "page_number": 3,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "c29306e7a15679e5c5941b1f7cabfb4289c7bfdee42d02f23e52dbf36945ff84",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      58.5,
+      71.99845886230469,
+      553.4992065429688,
+      223.0460205078125
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin",
+    "image_xref": 52,
+    "soft_mask_xref": 135
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "level": "raster-reference",
+    "vector_shapes": false,
+    "editable_text": false,
+    "embedded_raster_images": 1,
+    "pixel_dimensions": [
+      2720,
+      830
+    ],
+    "notes": [
+      "整图是 2720 × 830 像素的位图，文字与图形合在同一张图片中。"
+    ]
+  },
+  "changes": [
+    "按正式版中的整图范围提取 PDF，另由嵌入图像与其透明蒙版恢复完整分辨率 PNG。",
+    "生成白底等比例 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 885,
+      "sha256": "13f66abbff61f0634012d63b1b291aed52e9cede44b392830d5848ea49bacf0c"
+    },
+    {
+      "path": "embedded.png",
+      "bytes": 469749,
+      "sha256": "746c792dd017d40265bcec93f6e49c71f88a3002b811939401cf111a1d0bc744"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 436016,
+      "sha256": "ccb4801cda146003bb4d2a9f9c1591040134c57e29003f4e75c3037174ab501a"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 339685,
+      "sha256": "0b8f2d19e3745a052110457690fd3e234ecd73902f1a3f693fb05840143cc5c0"
+    }
+  ]
+}

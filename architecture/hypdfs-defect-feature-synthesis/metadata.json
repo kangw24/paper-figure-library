@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "hypdfs-defect-feature-synthesis",
+  "title": "HypDFS · 对照缺陷特征合成的训练与评估",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "HypDFS"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "上排从支持集提取缺陷特征，在双曲空间中建模并采样；下排列出处理查询图像时使用的模块。",
+  "publication": {
+    "title": "Hyperbolic Defect Feature Synthesis for Few-Shot Defect Classification",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "上排从支持集提取缺陷特征，在双曲空间中建模并采样；下排列出处理查询图像时使用的模块。",
+    "reading_order": "跟随上排支持样本、原型和合成特征的标记，再到下排查看查询嵌入如何经适配器完成分类。右下图例区分几种嵌入和参数状态。",
+    "what_to_borrow": [
+      "用上下两行对齐训练与评估；同一种点形始终代表同一类特征。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.pdf"
+    ],
+    "authors": [
+      "Li, Huimin",
+      "Hu, Boxuan",
+      "Zhang, Yulin",
+      "Zhou, Xiuzhuang",
+      "Hu, Junlin"
+    ],
+    "page_number": 4,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "5c284143d63d07cc2c0a3c0ffd7585c4da377a41c3d5925ae82b10766d4a350f",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      48.14,
+      65.91,
+      561.75,
+      302.47
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 77,
+    "pdf_text_words": 55,
+    "embedded_raster_images": 36,
+    "notes": [
+      "PDF 含矢量绘图对象和 36 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 874,
+      "sha256": "b249f1995efa0d5a9b2707d2d81404eb6b8989f871b9517963ae8eec494d21c6"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 1056310,
+      "sha256": "1ae0a36aac05ad239efb5fa94ffaa2e088ba399483bb729300415e9fac72b1a7"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 456713,
+      "sha256": "cebdc89c52b46aff6fa91c85df9f96f766f5025cca1d97493e70870003bd0dc8"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "gravialign-video-text-distributions",
+  "title": "GraviAlign · 用两组分布解释视频文本匹配评分",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "GraviAlign"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "平行的视、文编码器输出高斯分布。右侧放大分布的中心位置与覆盖范围，说明它们如何参与计算匹配分数。",
+  "publication": {
+    "title": "Gravitation-Driven Semantic Alignment for Text Video Retrieval",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "平行的视、文编码器输出高斯分布。右侧放大分布的中心位置与覆盖范围，说明它们如何参与计算匹配分数。",
+    "reading_order": "沿蓝、绿两路分别读到高斯分布，再看右上中心之间的语义吸引与右下两个分布的几何重叠。",
+    "what_to_borrow": [
+      "给标量评分的不同来源各配一幅几何示意，让公式中的均值和不确定性有可指认的位置。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.pdf"
+    ],
+    "authors": [
+      "Yang, Yi",
+      "Wang, Zheng",
+      "Xu, Xing",
+      "Song, Jingkuan",
+      "Shen, Heng Tao"
+    ],
+    "page_number": 3,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "9685be155df873a6d01f00f96eef334eab26e5f86a95f4aa646d3370f296b68e",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      50.84,
+      57.54,
+      562.27,
+      252.97
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 110,
+    "pdf_text_words": 32,
+    "embedded_raster_images": 18,
+    "notes": [
+      "PDF 含矢量绘图对象和 18 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 846,
+      "sha256": "c9c3610bd610ef0ee2d398067253137e9a414274a4302aa5b7e74c83bc432286"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 147478,
+      "sha256": "a97521a589c64918e59423f5195f5d5d128771fdfe099d681c18c0996a4aec02"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 264138,
+      "sha256": "101c42996957db6c0c0c88d3e12058ad0d98639153c279290b787ceb6ba40f6c"
+    }
+  ]
+}

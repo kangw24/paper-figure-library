@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "lofa-response-map-to-weights",
+  "title": "LoFA · 从响应图预测到个性化低秩权重",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "LoFA"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "两阶段共享基础模型权重和提示条件。先预测响应图，再将响应信息用于预测完整的 LoRA 权重。",
+  "publication": {
+    "title": "LoFA: Learning to Predict Personalized Prior for Fast Adaptation of Visual Generative Models",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "两阶段共享基础模型权重和提示条件。先预测响应图，再将响应信息用于预测完整的 LoRA 权重。",
+    "reading_order": "先比较两个阶段左端共有的输入与编码器，再看各阶段右端的监督目标。第二阶段新增的支路说明响应图如何影响最终权重预测。",
+    "what_to_borrow": [
+      "将共享结构在两栏中对齐，并单独画出第二阶段增加的连线，训练目标的变化会更醒目。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2512.08785"
+    ],
+    "authors": [
+      "Hao, Yiming",
+      "Xu, Mutian",
+      "Ye, Chongjie",
+      "Qin, Jie",
+      "Lu, Shunlin",
+      "Qin, Yipeng",
+      "Han, Xiaoguang"
+    ],
+    "page_number": 4,
+    "figure_number": 3,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "48f3f6c0f5aa42e9b0273b0c72f918bd9b3ad81d0bbdca1f2ce00d74cc02c1f3",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      49.24,
+      63.48,
+      561.49,
+      204.99
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 115,
+    "pdf_text_words": 49,
+    "embedded_raster_images": 58,
+    "notes": [
+      "PDF 含矢量绘图对象和 58 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 909,
+      "sha256": "0d48383717ab0b47bafafbc524e49a08d4871b8d211c4a67115dfcc87e69f080"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 2206650,
+      "sha256": "eb76ec82635b67b4dba27be5c4cc28af88f7b200cc4ea2be25caafd9a34a250b"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 151797,
+      "sha256": "1413b6fa7ebf0d8d555740859faa9cde245533e93e907af39606d1aaf658bb93"
+    }
+  ]
+}

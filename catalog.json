@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "counts": {
-    "teaser": 90,
-    "architecture": 83,
-    "multipanel": 63,
+    "teaser": 91,
+    "architecture": 102,
+    "multipanel": 64,
     "element": 392,
     "mechanism": 17,
     "layout-template": 11
@@ -1916,6 +1916,151 @@
       "readme_path": "teaser/hipporag-human-memory-comparison/README.md",
       "primary_path": "teaser/hipporag-human-memory-comparison/original.pdf",
       "preview_path": "teaser/hipporag-human-memory-comparison/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "invad-reconstruction-inversion",
+      "title": "InvAD · 对照重建误差与潜变量异常评分",
+      "category": "teaser",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "teaser",
+        "CVPR",
+        "2026",
+        "InvAD"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "两幅图从相同的输入样例出发，分别展示以重建误差和以潜变量典型程度判断异常的思路。",
+      "publication": {
+        "title": "InvAD: Inversion-based Reconstruction-Free Anomaly Detection with Diffusion Models",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.html",
+        "source_version": "2504.05662v5"
+      },
+      "curation": {
+        "why_selected": "两幅图从相同的输入样例出发，分别展示以重建误差和以潜变量典型程度判断异常的思路。",
+        "reading_order": "左幅沿加噪与去噪轨迹回到图像，读重建误差。右幅沿反演轨迹走到潜空间，在右侧分布中读终点的位置。",
+        "what_to_borrow": [
+          "在两幅图中固定起点、终点和样例的位置，把变化留给中间轨迹和评分位置。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2504.05662v5",
+          "https://arxiv.org/src/2504.05662v5",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Sakai, Shunsuke",
+          "He, Xiangteng",
+          "Gu, Chunzhi",
+          "Sigal, Leonid",
+          "Hasegawa, Tatsuhito"
+        ],
+        "page_number": 3,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "e35daf046c60f6c3bf255561aba74de6cff1cc366647781bdd2f199abad4529c",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2504.05662v5",
+        "archive_url": "https://arxiv.org/src/2504.05662v5",
+        "archive_sha256": "ad4b889b87641261da7888bb06729a167baab3c28886604232ae3a3220dd2aa6",
+        "archive_members": [
+          {
+            "path": "panel-1.pdf",
+            "archive_member": "figures/overview_1.pdf",
+            "sha256": "415c78f1f340e0b6182d2e4ceb0f7ac33608b6994d015c37fedb3db3dc7073ae"
+          },
+          {
+            "path": "panel-2.pdf",
+            "archive_member": "figures/overview_2.pdf",
+            "sha256": "fc60b26d73cfa05300abe5392562c2d73e055a03e6a39f62ffd58bec6b597b9e"
+          }
+        ],
+        "inclusion_member": "figures/reconstruction_vs_free.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "crop_bbox_pt": [
+          46.67,
+          59.75,
+          563.83,
+          232.06
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2504.05662v5",
+        "file": "RIGHTS.source.txt",
+        "note": "本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 398,
+        "pdf_text_words": 26,
+        "embedded_raster_images": 54,
+        "notes": [
+          "PDF 含矢量绘图对象和 54 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。",
+        "同时保留两个作者面板原件和原文插图命令。完整图版中的面板标题和间距取自会议版。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 835,
+          "sha256": "94fd34236578cd272da8e63c47e36786a0705a914f295b598ff0ae2d5b827e85"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 118,
+          "sha256": "b800de49a754d6b773296bb8cd3b550c38ffa9ae5ba511aea057242b8b3f4da7"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 2233848,
+          "sha256": "b825425fe65d5d47809717e94fd29816b7ee941d9b81ceafadd25b9c1200641c"
+        },
+        {
+          "path": "panel-1.pdf",
+          "bytes": 2137535,
+          "sha256": "415c78f1f340e0b6182d2e4ceb0f7ac33608b6994d015c37fedb3db3dc7073ae"
+        },
+        {
+          "path": "panel-2.pdf",
+          "bytes": 1070654,
+          "sha256": "fc60b26d73cfa05300abe5392562c2d73e055a03e6a39f62ffd58bec6b597b9e"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 288735,
+          "sha256": "70cbb6fd057c6b91a2dec3e11543b5d68dcfd7c156c9a0b34f8e97cb8ec55e67"
+        }
+      ],
+      "path": "teaser/invad-reconstruction-inversion",
+      "metadata_path": "teaser/invad-reconstruction-inversion/metadata.json",
+      "readme_path": "teaser/invad-reconstruction-inversion/README.md",
+      "primary_path": "teaser/invad-reconstruction-inversion/figure.pdf",
+      "preview_path": "teaser/invad-reconstruction-inversion/preview.png"
     },
     {
       "schema_version": 1,
@@ -15829,6 +15974,244 @@
     },
     {
       "schema_version": 1,
+      "id": "compact-proxy-anchors-resolution",
+      "title": "代理锚点 · 用两种输出分辨率解释高斯渲染",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "proxy-anchors"
+      ],
+      "formats": [
+        "png",
+        "pdf"
+      ],
+      "primary_file": "embedded.png",
+      "preview": "preview.png",
+      "summary": "左侧从代理锚点预测特征，右侧用同一台挖掘机对照低分辨率和高分辨率的渲染过程。",
+      "publication": {
+        "title": "3D Gaussian Splatting at Arbitrary Resolutions with Compact Proxy Anchors",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "左侧从代理锚点预测特征，右侧用同一台挖掘机对照低分辨率和高分辨率的渲染过程。",
+        "reading_order": "先看共用的高斯属性预测模块，再对比右边两行的像素网格和通过门控的高斯。左下的残差预测器说明第二阶段怎样补出叶锚点特征。",
+        "what_to_borrow": [
+          "固定场景与观察方向，只改变网格和分辨率，让读者看见分辨率条件究竟作用在哪一步。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.pdf"
+        ],
+        "authors": [
+          "Jeong, Mingyun",
+          "Yoon, Seongro",
+          "Bremond, Francois",
+          "Cho, Donghyeon"
+        ],
+        "page_number": 3,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "c29306e7a15679e5c5941b1f7cabfb4289c7bfdee42d02f23e52dbf36945ff84",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          58.5,
+          71.99845886230469,
+          553.4992065429688,
+          223.0460205078125
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin",
+        "image_xref": 52,
+        "soft_mask_xref": 135
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "level": "raster-reference",
+        "vector_shapes": false,
+        "editable_text": false,
+        "embedded_raster_images": 1,
+        "pixel_dimensions": [
+          2720,
+          830
+        ],
+        "notes": [
+          "整图是 2720 × 830 像素的位图，文字与图形合在同一张图片中。"
+        ]
+      },
+      "changes": [
+        "按正式版中的整图范围提取 PDF，另由嵌入图像与其透明蒙版恢复完整分辨率 PNG。",
+        "生成白底等比例 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 885,
+          "sha256": "13f66abbff61f0634012d63b1b291aed52e9cede44b392830d5848ea49bacf0c"
+        },
+        {
+          "path": "embedded.png",
+          "bytes": 469749,
+          "sha256": "746c792dd017d40265bcec93f6e49c71f88a3002b811939401cf111a1d0bc744"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 436016,
+          "sha256": "ccb4801cda146003bb4d2a9f9c1591040134c57e29003f4e75c3037174ab501a"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 339685,
+          "sha256": "0b8f2d19e3745a052110457690fd3e234ecd73902f1a3f693fb05840143cc5c0"
+        }
+      ],
+      "path": "architecture/compact-proxy-anchors-resolution",
+      "metadata_path": "architecture/compact-proxy-anchors-resolution/metadata.json",
+      "readme_path": "architecture/compact-proxy-anchors-resolution/README.md",
+      "primary_path": "architecture/compact-proxy-anchors-resolution/embedded.png",
+      "preview_path": "architecture/compact-proxy-anchors-resolution/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "cps-prompt-sampling-decoupled-training",
+      "title": "CPS-Prompt · 对照提示参数与分类器的训练输入",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "CPS-Prompt"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "左栏解释关键图像块的评分与抽样，右栏并列提示训练和分类器训练两个阶段。",
+      "publication": {
+        "title": "Critical Patch-Aware Sparse Prompting with Decoupled Training for Continual Learning on the Edge",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.html",
+        "source_version": "2604.07399v1"
+      },
+      "curation": {
+        "why_selected": "左栏解释关键图像块的评分与抽样，右栏并列提示训练和分类器训练两个阶段。",
+        "reading_order": "先看左栏底部的得分分布，再横向比较右栏两个阶段保留了多少图像块、各自更新哪些参数。",
+        "what_to_borrow": [
+          "把阶段差异放在相同位置，并用顶部图例统一 token、冻结和梯度标记。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2604.07399v1",
+          "https://arxiv.org/src/2604.07399v1",
+          "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "authors": [
+          "Lim, Wonseon",
+          "Lee, Jaesung",
+          "Kim, Dae-Won"
+        ],
+        "page_number": 3,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "d6d7326c8ff9a0696e66526101643c575152dce3b18cc41d2d2633dc1f7478b7",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2604.07399v1",
+        "archive_url": "https://arxiv.org/src/2604.07399v1",
+        "archive_sha256": "335b8c9d2a31beff2f5203d20f4e644f0bba3648b44b4a64555ed873168a226a",
+        "archive_members": [
+          {
+            "path": "original.pdf",
+            "archive_member": "fig/overview_final.pdf",
+            "sha256": "a848e236f4a212914aaf68f052702fa55946e84d3c5aaf0d819548df050087c4"
+          }
+        ],
+        "inclusion_member": "sec/2_related_work.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "archive_member": "fig/overview_final.pdf",
+        "original_sha256": "a848e236f4a212914aaf68f052702fa55946e84d3c5aaf0d819548df050087c4"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "evidence_url": "https://arxiv.org/abs/2604.07399v1",
+        "file": "RIGHTS.source.txt",
+        "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 128,
+        "pdf_text_words": 149,
+        "embedded_raster_images": 16,
+        "notes": [
+          "PDF 含矢量绘图对象和 16 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+        "以白底等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 678,
+          "sha256": "bc62bcbd04452e8474b292eb2b489d4c5111f52a1824952844bba1e7bf0f320f"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 62,
+          "sha256": "ca135d51356cec87904d4dc05faf5df97c2b17df9089a688e3e33070024cc9ee"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 154521,
+          "sha256": "a848e236f4a212914aaf68f052702fa55946e84d3c5aaf0d819548df050087c4"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 215422,
+          "sha256": "5a1ec60f44625ddcfecc09280566684b11ec3ad3601fdade684aa0a48aaa81f3"
+        }
+      ],
+      "path": "architecture/cps-prompt-sampling-decoupled-training",
+      "metadata_path": "architecture/cps-prompt-sampling-decoupled-training/metadata.json",
+      "readme_path": "architecture/cps-prompt-sampling-decoupled-training/README.md",
+      "primary_path": "architecture/cps-prompt-sampling-decoupled-training/original.pdf",
+      "preview_path": "architecture/cps-prompt-sampling-decoupled-training/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "crag-evaluate-correct-generate",
       "title": "CRAG · 评估分流、知识纠正与三路生成",
       "category": "architecture",
@@ -17690,6 +18073,112 @@
     },
     {
       "schema_version": 1,
+      "id": "depthsam-geometric-semantic-fusion",
+      "title": "DepthSAM · 定位稀疏专家适配与几何语义融合",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "DepthSAM"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "从冻结的深度模型开始，左部展开放入编码器的稀疏专家适配器，中部画出多尺度融合，右部画出空间与频率细化模块。",
+      "publication": {
+        "title": "Beyond Appearance: Camouflaged Object Detection via Geometric Structure",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "从冻结的深度模型开始，左部展开放入编码器的稀疏专家适配器，中部画出多尺度融合，右部画出空间与频率细化模块。",
+        "reading_order": "先跟随图像到预测掩码，再看虚线框 a、b、c。雪花与火焰区分冻结主干和可训练模块。",
+        "what_to_borrow": [
+          "在一条主干上标明改动位置，把每个新增模块的边界和可训练状态画清楚。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.pdf"
+        ],
+        "authors": [
+          "Han, Jinyu",
+          "Wu, Changguang",
+          "Sun, Fuming",
+          "Tang, Jinhui"
+        ],
+        "page_number": 3,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "90a0240aa8bea80306e0989cfc930706132905982bc1416a2cbde9c5d063331b",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          84.78,
+          55.77,
+          527.63,
+          161.52
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 107,
+        "pdf_text_words": 70,
+        "embedded_raster_images": 31,
+        "notes": [
+          "PDF 含矢量绘图对象和 31 处嵌入位图。 部分文字保留为 PDF 文字对象。 部分标签使用自定义字体编码，复制文字时可能出现乱码。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 867,
+          "sha256": "310b932fb639379b1c7461da699ce0b215cb33f608c7e22487748f5936634895"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 243340,
+          "sha256": "9da0edab56c7b5628a567bdc35bca92c0708602b23a4372d8cfbe537c33fe2ab"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 180654,
+          "sha256": "d159bfc79f902b9b782f6b09697c6961ac6ce4ceb84941dc6257830994f0c906"
+        }
+      ],
+      "path": "architecture/depthsam-geometric-semantic-fusion",
+      "metadata_path": "architecture/depthsam-geometric-semantic-fusion/metadata.json",
+      "readme_path": "architecture/depthsam-geometric-semantic-fusion/README.md",
+      "primary_path": "architecture/depthsam-geometric-semantic-fusion/figure.pdf",
+      "preview_path": "architecture/depthsam-geometric-semantic-fusion/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "dit-architecture",
       "title": "DiT · 整体主干与三种条件注入模块",
       "category": "architecture",
@@ -17965,6 +18454,241 @@
       "readme_path": "architecture/dreamgaussian-architecture/README.md",
       "primary_path": "architecture/dreamgaussian-architecture/source.svg",
       "preview_path": "architecture/dreamgaussian-architecture/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "dvar-multiscale-super-resolution",
+      "title": "DVAR · 用两条路径说明多尺度图像超分辨率",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "DVAR"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "从同一张低分辨率鹦鹉图像出发，编码器生成条件与起始 token，多尺度自回归分支逐步补全后续尺度。",
+      "publication": {
+        "title": "DVAR: Dynamic Visual Autoregressive Modeling for Image Super-Resolution",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "从同一张低分辨率鹦鹉图像出发，编码器生成条件与起始 token，多尺度自回归分支逐步补全后续尺度。",
+        "reading_order": "先在左侧定位编码器，再分别追踪上方的初始结果与下方的自回归输出。红色连线指示只在训练中使用的路径。",
+        "what_to_borrow": [
+          "让模型的初始结果与最终结果使用同一张图像、同一大小，读者便能看懂两条路径的分工。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.pdf"
+        ],
+        "authors": [
+          "Zheng, Yu",
+          "Zhang, Kai",
+          "Zhu, Wei",
+          "Liu, Qingguo",
+          "Hu, Xiantao",
+          "Li, Jun",
+          "Yang, Jian"
+        ],
+        "page_number": 4,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "5045014171d36bfe0744cb938e22ea96deaaf5464fc4a8ca6d148417cd6584fb",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          51.0,
+          64.06,
+          560.26,
+          291.21
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 118,
+        "pdf_text_words": 99,
+        "embedded_raster_images": 3,
+        "notes": [
+          "PDF 含矢量绘图对象和 3 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 896,
+          "sha256": "124566e397fa31dd3604c1b6a836672dcfb4f155df69b7d388710e1762b318db"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 261200,
+          "sha256": "13c8805ed98438794fef5c158735e81aaeca87729dd0f1a350303571f4011f6a"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 402681,
+          "sha256": "8792543e8163e6d080e1e4ced8188c731ec967794b753ac2276c1581d458e7d5"
+        }
+      ],
+      "path": "architecture/dvar-multiscale-super-resolution",
+      "metadata_path": "architecture/dvar-multiscale-super-resolution/metadata.json",
+      "readme_path": "architecture/dvar-multiscale-super-resolution/README.md",
+      "primary_path": "architecture/dvar-multiscale-super-resolution/figure.pdf",
+      "preview_path": "architecture/dvar-multiscale-super-resolution/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "dynavid-motion-guided-generation",
+      "title": "DynaVid · 先生成运动，再用运动引导视频生成",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "DynaVid"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "左栏把运动生成器和视频生成器串联，右栏放大控制信号如何进入扩散模型。",
+      "publication": {
+        "title": "Learning to Generate Highly Dynamic Videos using Synthetic Motion Data",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.html",
+        "source_version": "2604.01666v1"
+      },
+      "curation": {
+        "why_selected": "左栏把运动生成器和视频生成器串联，右栏放大控制信号如何进入扩散模型。",
+        "reading_order": "先沿 a 看两次生成的输入输出，再看 b 中控制分支与模型各层的连接。图中注明相机控制使用附加的相机参数表示。",
+        "what_to_borrow": [
+          "当中间结果还要作为条件输入时，用小图把这个结果放在两个模块之间，再单独展开注入位置。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2604.01666v1",
+          "https://arxiv.org/src/2604.01666v1",
+          "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "authors": [
+          "Jin, Wonjoon",
+          "Won, Jiyun",
+          "Han, Janghyeok",
+          "Dai, Qi",
+          "Luo, Chong",
+          "Baek, Seung-Hwan",
+          "Cho, Sunghyun"
+        ],
+        "page_number": 4,
+        "figure_number": 3,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "62b96617767da1fcb426bd00f04df7ba8ddfeeea8368a6ccc7b66306f688bbdd",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2604.01666v1",
+        "archive_url": "https://arxiv.org/src/2604.01666v1",
+        "archive_sha256": "6b75a555b3b541dc0777c30321a386a84706450361d8606b3be9486dfd8df1be",
+        "archive_members": [
+          {
+            "path": "original.pdf",
+            "archive_member": "figure/Fig3_overview.pdf",
+            "sha256": "8317077789e48add9047267150bda1e4e528f3ede8806e018be5a7ed79ee026e"
+          }
+        ],
+        "inclusion_member": "sec/3_method.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "archive_member": "figure/Fig3_overview.pdf",
+        "original_sha256": "8317077789e48add9047267150bda1e4e528f3ede8806e018be5a7ed79ee026e"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "evidence_url": "https://arxiv.org/abs/2604.01666v1",
+        "file": "RIGHTS.source.txt",
+        "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 53,
+        "pdf_text_words": 42,
+        "embedded_raster_images": 15,
+        "notes": [
+          "PDF 含矢量绘图对象和 15 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+        "以白底等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 688,
+          "sha256": "f4f294b8c81272e43fdc64b5cc98eba8cfcce83112c456d8b9b00f8943ea76cc"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 65,
+          "sha256": "fd76d68cf7938eaca0e99b6a8a64b182a6f5eb2fb6390207eb64b332be99ac1a"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 815585,
+          "sha256": "8317077789e48add9047267150bda1e4e528f3ede8806e018be5a7ed79ee026e"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 195821,
+          "sha256": "a8a51659d7b3c45ac89d7540a78559647e3619dfa3be5c0c2bf14d546c45924a"
+        }
+      ],
+      "path": "architecture/dynavid-motion-guided-generation",
+      "metadata_path": "architecture/dynavid-motion-guided-generation/metadata.json",
+      "readme_path": "architecture/dynavid-motion-guided-generation/README.md",
+      "primary_path": "architecture/dynavid-motion-guided-generation/original.pdf",
+      "preview_path": "architecture/dynavid-motion-guided-generation/preview.png"
     },
     {
       "schema_version": 1,
@@ -18295,6 +19019,131 @@
     },
     {
       "schema_version": 1,
+      "id": "flare-failure-recovery-loop",
+      "title": "FLARE · 从操作失败分流到重试与复位",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "FLARE"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "把机器人操作失败的记录、错误分类、数据补充和闭环推理放在同一条流程上。",
+      "publication": {
+        "title": "FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html",
+        "source_version": "2608.26645v1"
+      },
+      "curation": {
+        "why_selected": "把机器人操作失败的记录、错误分类、数据补充和闭环推理放在同一条流程上。",
+        "reading_order": "从左到右读四个区域。中间的两条支路分别处理可重试的分布内错误，以及需要补充复位技能的分布外错误，最后汇入技能库。",
+        "what_to_borrow": [
+          "让失败类型直接决定箭头去向，再用同一组机器人动作小图说明每条分支补充了什么数据。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2608.26645v1",
+          "https://arxiv.org/src/2608.26645v1",
+          "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "authors": [
+          "Zhao, Ganlong",
+          "Tang, Zijia",
+          "Chen, Xingping",
+          "Kuang, Zhanghui",
+          "Tian, Ye",
+          "Li, Guanbin"
+        ],
+        "page_number": 4,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "0c39c8bad0c1e3d981fe160683de45d2ba5b71211bfac42b902f8faa299750dc",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2608.26645v1",
+        "archive_url": "https://arxiv.org/src/2608.26645v1",
+        "archive_sha256": "d5ec261321ffac8570d59cf8231a3fdccd93c664c178770e1c6c19c9b3ca9fe2",
+        "archive_members": [
+          {
+            "path": "original.pdf",
+            "archive_member": "fig/figure_2_1113.pdf",
+            "sha256": "1370309abb9f5d755b116713e1f31a60cb48d14ccb104961272e409ae215f0cd"
+          }
+        ],
+        "inclusion_member": "sec/3_method.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "archive_member": "fig/figure_2_1113.pdf",
+        "original_sha256": "1370309abb9f5d755b116713e1f31a60cb48d14ccb104961272e409ae215f0cd"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "evidence_url": "https://arxiv.org/abs/2608.26645v1",
+        "file": "RIGHTS.source.txt",
+        "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 72,
+        "pdf_text_words": 102,
+        "embedded_raster_images": 45,
+        "notes": [
+          "PDF 含矢量绘图对象和 45 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+        "以白底等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 722,
+          "sha256": "6aab13fa7961ff8d3e34709da3e0c1f243a44b3f6524959fd14df96a7d91f982"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 58,
+          "sha256": "d50209a8aca2350334a7096bcf38c7a6382f31b641e2bd927dd273c1b3f52093"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 317059,
+          "sha256": "1370309abb9f5d755b116713e1f31a60cb48d14ccb104961272e409ae215f0cd"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 321561,
+          "sha256": "4478ec011af8c02bad009bb1183c7662f0e0dced7dc02635a036117ae1edb450"
+        }
+      ],
+      "path": "architecture/flare-failure-recovery-loop",
+      "metadata_path": "architecture/flare-failure-recovery-loop/metadata.json",
+      "readme_path": "architecture/flare-failure-recovery-loop/README.md",
+      "primary_path": "architecture/flare-failure-recovery-loop/original.pdf",
+      "preview_path": "architecture/flare-failure-recovery-loop/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "flashtrace-span-recursive-attribution",
       "title": "FlashTrace · 片段归因与多跳递归追踪",
       "category": "architecture",
@@ -18586,6 +19435,134 @@
       "readme_path": "architecture/fno-fourier-neural-operator/README.md",
       "primary_path": "architecture/fno-fourier-neural-operator/original.png",
       "preview_path": "architecture/fno-fourier-neural-operator/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "fprl-endoscopic-static-temporal-features",
+      "title": "FPRL · 从内镜单帧的关注区域到跨帧预测",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "FPRL"
+      ],
+      "formats": [
+        "png"
+      ],
+      "primary_file": "original.png",
+      "preview": "preview.png",
+      "summary": "主图把当前帧与前后帧分成两路，外围三个色块解释自适应遮蔽、时间预测和跨视图特征补全。",
+      "publication": {
+        "title": "Focus-to-Perceive Representation Learning: A Cognition-Inspired Hierarchical Framework for Endoscopic Video Analysis",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Focus-to-Perceive_Representation_Learning_A_Cognition-Inspired_Hierarchical_Framework_for_Endoscopic_Video_CVPR_2026_paper.html",
+        "source_version": "2603.25778v1"
+      },
+      "curation": {
+        "why_selected": "主图把当前帧与前后帧分成两路，外围三个色块解释自适应遮蔽、时间预测和跨视图特征补全。",
+        "reading_order": "先在 a 找到当前帧、过去帧和未来帧，再按缩写对应到 b、c、d。相邻帧之间的时间关系与单帧内的空间关注区域使用不同的示意图。",
+        "what_to_borrow": [
+          "让总图负责交代数据关系，把每个损失项依赖的操作拆到同色子图里。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Focus-to-Perceive_Representation_Learning_A_Cognition-Inspired_Hierarchical_Framework_for_Endoscopic_Video_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Focus-to-Perceive_Representation_Learning_A_Cognition-Inspired_Hierarchical_Framework_for_Endoscopic_Video_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2603.25778v1",
+          "https://arxiv.org/src/2603.25778v1",
+          "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "authors": [
+          "Zhang, Yuan",
+          "Dou, Sihao",
+          "Hu, Kai",
+          "Deng, Shuhua",
+          "Cao, Chunhong",
+          "Xiao, Fen",
+          "Gao, Xieping"
+        ],
+        "page_number": 4,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Focus-to-Perceive_Representation_Learning_A_Cognition-Inspired_Hierarchical_Framework_for_Endoscopic_Video_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "868e09c07f1bd25a5f7348e3b187656e357e8ceccd0fd6ae14cf6c3c0de97951",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2603.25778v1",
+        "archive_url": "https://arxiv.org/src/2603.25778v1",
+        "archive_sha256": "01044e872a9fa541b008787f6c64fae75ee448f73215eaca1ed4442d5fe2c104",
+        "archive_members": [
+          {
+            "path": "original.png",
+            "archive_member": "FPRL.png",
+            "sha256": "8e39da7df344ecd5a6a580d7f16c8e2d617259396ef111d14053eb4b8e9dd787"
+          }
+        ],
+        "inclusion_member": "main.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "archive_member": "FPRL.png",
+        "original_sha256": "8e39da7df344ecd5a6a580d7f16c8e2d617259396ef111d14053eb4b8e9dd787"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "evidence_url": "https://arxiv.org/abs/2603.25778v1",
+        "file": "RIGHTS.source.txt",
+        "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": false,
+        "editable_text": false,
+        "level": "raster-reference",
+        "embedded_raster_images": 1,
+        "pixel_dimensions": [
+          6198,
+          3194
+        ],
+        "notes": [
+          "整图是 6198 × 3194 像素的位图，文字与图形合在同一张图片中。"
+        ]
+      },
+      "changes": [
+        "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+        "以白底等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 764,
+          "sha256": "7b8fd3ff8bfcedfb6a0c7dc17df030f344317d7346a442cd402aaaa49a5b0b6d"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 46,
+          "sha256": "949176bc0c313bacb95f32bb3163c418129b321051e213ce46a1ae6bad316537"
+        },
+        {
+          "path": "original.png",
+          "bytes": 2535957,
+          "sha256": "8e39da7df344ecd5a6a580d7f16c8e2d617259396ef111d14053eb4b8e9dd787"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 550091,
+          "sha256": "d9f616791aefbc97c2f097ac4ef1d5000a356e01a5e045db6e4782ab3d95a27f"
+        }
+      ],
+      "path": "architecture/fprl-endoscopic-static-temporal-features",
+      "metadata_path": "architecture/fprl-endoscopic-static-temporal-features/metadata.json",
+      "readme_path": "architecture/fprl-endoscopic-static-temporal-features/README.md",
+      "primary_path": "architecture/fprl-endoscopic-static-temporal-features/original.png",
+      "preview_path": "architecture/fprl-endoscopic-static-temporal-features/preview.png"
     },
     {
       "schema_version": 1,
@@ -18889,6 +19866,113 @@
       "readme_path": "architecture/gaussian-splatting-architecture/README.md",
       "primary_path": "architecture/gaussian-splatting-architecture/source.svg",
       "preview_path": "architecture/gaussian-splatting-architecture/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "gaussianvision-splat-input-architecture",
+      "title": "GaussianVision · 从二维高斯图像表示到视觉语言模型",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "GaussianVision"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "上排交代图像如何表示为二维高斯，以及这种输入如何接入模型；下排放大适配后的 CLIP 结构。",
+      "publication": {
+        "title": "GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "上排交代图像如何表示为二维高斯，以及这种输入如何接入模型；下排放大适配后的 CLIP 结构。",
+        "reading_order": "先读 a 的图像拟合与高斯点，再看 b、c 对比模型入口；最后沿 d 追踪高斯参数如何经过投影、重采样和 Transformer。",
+        "what_to_borrow": [
+          "总览只保留接口，单独放大真正改变的输入模块，并用连线标出它在总图中的位置。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2509.22615"
+        ],
+        "authors": [
+          "Omri, Yasmine",
+          "Ding, Connor",
+          "Weissman, Tsachy",
+          "Tambe, Thierry"
+        ],
+        "page_number": 1,
+        "figure_number": 1,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "3b310d87d14dab37eaa1ef8f39afe142f1893d6126720b9b0d5feb509cbe2c6d",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          47.02,
+          214.81,
+          560.68,
+          441.5
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 8,
+        "pdf_text_words": 11,
+        "embedded_raster_images": 4,
+        "notes": [
+          "PDF 含矢量绘图对象和 4 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 992,
+          "sha256": "b6904e1520452c5522a3a93307d4a45e97c89cadd39f19e5121a7fbf329e8d84"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 920157,
+          "sha256": "327fd686a89b2ecf390f2988c4b569800ba063f04c2836a9b9b459f4e3852ed2"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 429706,
+          "sha256": "376ec171afc3a72f7ede419ba0ed8d9a3e235193b6672da623eefc9403d9ed09"
+        }
+      ],
+      "path": "architecture/gaussianvision-splat-input-architecture",
+      "metadata_path": "architecture/gaussianvision-splat-input-architecture/metadata.json",
+      "readme_path": "architecture/gaussianvision-splat-input-architecture/README.md",
+      "primary_path": "architecture/gaussianvision-splat-input-architecture/figure.pdf",
+      "preview_path": "architecture/gaussianvision-splat-input-architecture/preview.png"
     },
     {
       "schema_version": 1,
@@ -19699,6 +20783,113 @@
     },
     {
       "schema_version": 1,
+      "id": "gravialign-video-text-distributions",
+      "title": "GraviAlign · 用两组分布解释视频文本匹配评分",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "GraviAlign"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "平行的视、文编码器输出高斯分布。右侧放大分布的中心位置与覆盖范围，说明它们如何参与计算匹配分数。",
+      "publication": {
+        "title": "Gravitation-Driven Semantic Alignment for Text Video Retrieval",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "平行的视、文编码器输出高斯分布。右侧放大分布的中心位置与覆盖范围，说明它们如何参与计算匹配分数。",
+        "reading_order": "沿蓝、绿两路分别读到高斯分布，再看右上中心之间的语义吸引与右下两个分布的几何重叠。",
+        "what_to_borrow": [
+          "给标量评分的不同来源各配一幅几何示意，让公式中的均值和不确定性有可指认的位置。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.pdf"
+        ],
+        "authors": [
+          "Yang, Yi",
+          "Wang, Zheng",
+          "Xu, Xing",
+          "Song, Jingkuan",
+          "Shen, Heng Tao"
+        ],
+        "page_number": 3,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "9685be155df873a6d01f00f96eef334eab26e5f86a95f4aa646d3370f296b68e",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          50.84,
+          57.54,
+          562.27,
+          252.97
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 110,
+        "pdf_text_words": 32,
+        "embedded_raster_images": 18,
+        "notes": [
+          "PDF 含矢量绘图对象和 18 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 846,
+          "sha256": "c9c3610bd610ef0ee2d398067253137e9a414274a4302aa5b7e74c83bc432286"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 147478,
+          "sha256": "a97521a589c64918e59423f5195f5d5d128771fdfe099d681c18c0996a4aec02"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 264138,
+          "sha256": "101c42996957db6c0c0c88d3e12058ad0d98639153c279290b787ceb6ba40f6c"
+        }
+      ],
+      "path": "architecture/gravialign-video-text-distributions",
+      "metadata_path": "architecture/gravialign-video-text-distributions/metadata.json",
+      "readme_path": "architecture/gravialign-video-text-distributions/README.md",
+      "primary_path": "architecture/gravialign-video-text-distributions/figure.pdf",
+      "preview_path": "architecture/gravialign-video-text-distributions/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "hipporag-brain-region-framework",
       "title": "HippoRAG · 三脑区类比与索引检索框架",
       "category": "architecture",
@@ -20016,6 +21207,218 @@
     },
     {
       "schema_version": 1,
+      "id": "hypdfs-defect-feature-synthesis",
+      "title": "HypDFS · 对照缺陷特征合成的训练与评估",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "HypDFS"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "上排从支持集提取缺陷特征，在双曲空间中建模并采样；下排列出处理查询图像时使用的模块。",
+      "publication": {
+        "title": "Hyperbolic Defect Feature Synthesis for Few-Shot Defect Classification",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "上排从支持集提取缺陷特征，在双曲空间中建模并采样；下排列出处理查询图像时使用的模块。",
+        "reading_order": "跟随上排支持样本、原型和合成特征的标记，再到下排查看查询嵌入如何经适配器完成分类。右下图例区分几种嵌入和参数状态。",
+        "what_to_borrow": [
+          "用上下两行对齐训练与评估；同一种点形始终代表同一类特征。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.pdf"
+        ],
+        "authors": [
+          "Li, Huimin",
+          "Hu, Boxuan",
+          "Zhang, Yulin",
+          "Zhou, Xiuzhuang",
+          "Hu, Junlin"
+        ],
+        "page_number": 4,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "5c284143d63d07cc2c0a3c0ffd7585c4da377a41c3d5925ae82b10766d4a350f",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          48.14,
+          65.91,
+          561.75,
+          302.47
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 77,
+        "pdf_text_words": 55,
+        "embedded_raster_images": 36,
+        "notes": [
+          "PDF 含矢量绘图对象和 36 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 874,
+          "sha256": "b249f1995efa0d5a9b2707d2d81404eb6b8989f871b9517963ae8eec494d21c6"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 1056310,
+          "sha256": "1ae0a36aac05ad239efb5fa94ffaa2e088ba399483bb729300415e9fac72b1a7"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 456713,
+          "sha256": "cebdc89c52b46aff6fa91c85df9f96f766f5025cca1d97493e70870003bd0dc8"
+        }
+      ],
+      "path": "architecture/hypdfs-defect-feature-synthesis",
+      "metadata_path": "architecture/hypdfs-defect-feature-synthesis/metadata.json",
+      "readme_path": "architecture/hypdfs-defect-feature-synthesis/README.md",
+      "primary_path": "architecture/hypdfs-defect-feature-synthesis/figure.pdf",
+      "preview_path": "architecture/hypdfs-defect-feature-synthesis/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "hypergaussians-avatar-offsets",
+      "title": "HyperGaussians · 在人脸渲染流程中定位表示变化",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "HyperGaussians"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "从人脸的规范空间位置与表情编码出发，沿用原有流程，在渲染前并列画出高维高斯和直接预测偏移的两种路径。",
+      "publication": {
+        "title": "HyperGaussians: High-Dimensional Gaussian Splatting for High-Fidelity Animatable Face Avatars",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "从人脸的规范空间位置与表情编码出发，沿用原有流程，在渲染前并列画出高维高斯和直接预测偏移的两种路径。",
+        "reading_order": "先沿共享的网络找到输出，再对照框内上下两条路径。最后顺着相机与渲染箭头读到人脸结果。原文图注注明版式改自 FlashAvatar。",
+        "what_to_borrow": [
+          "同一流程只改一处时，把共享步骤合并，仅在改动处做并列对照，读者能直接定位论文贡献。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2507.02803"
+        ],
+        "authors": [
+          "Serifi, Gent",
+          "Buehler, Marcel C."
+        ],
+        "page_number": 2,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "7b147fec501492659a6d66d0eaf62ccd7b3b192339434b156937c1cad5d02655",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          45.32,
+          65.75,
+          567.22,
+          210.37
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Serifi_HyperGaussians_High-Dimensional_Gaussian_Splatting_for_High-Fidelity_Animatable_Face_Avatars_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。 作者注明本图改自 FlashAvatar。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 124,
+        "pdf_text_words": 13,
+        "embedded_raster_images": 6,
+        "notes": [
+          "PDF 含矢量绘图对象和 6 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 985,
+          "sha256": "37360e8d52354a720e58f1e53d1d036e8a5819a5ddf650003291f7d1e03316a0"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 963388,
+          "sha256": "fbde5208975cf47afab56674d87fc314f964114169b595a6641dc7b3b1338eb1"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 171817,
+          "sha256": "76a17353d7132f174714aa8bb1c1c5bbf09a4a56104c6648afe1bbaebed7d3b6"
+        }
+      ],
+      "path": "architecture/hypergaussians-avatar-offsets",
+      "metadata_path": "architecture/hypergaussians-avatar-offsets/metadata.json",
+      "readme_path": "architecture/hypergaussians-avatar-offsets/README.md",
+      "primary_path": "architecture/hypergaussians-avatar-offsets/figure.pdf",
+      "preview_path": "architecture/hypergaussians-avatar-offsets/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "instant-ngp-hash-architecture",
       "title": "Instant NGP · 多分辨率哈希编码到 MLP",
       "category": "architecture",
@@ -20155,6 +21558,243 @@
       "readme_path": "architecture/instant-ngp-hash-architecture/README.md",
       "primary_path": "architecture/instant-ngp-hash-architecture/source.svg",
       "preview_path": "architecture/instant-ngp-hash-architecture/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "internvideo-next-two-stage-pretraining",
+      "title": "InternVideo-Next · 两阶段预训练的监督信号",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "InternVideo-Next"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "把以像素重建为目标的模型放在左侧，右侧并列展示新方法两个训练阶段的目标和监督来源。",
+      "publication": {
+        "title": "InternVideo-Next: Towards World-Understanding Video Models",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html",
+        "source_version": "2512.01342v2"
+      },
+      "curation": {
+        "why_selected": "把以像素重建为目标的模型放在左侧，右侧并列展示新方法两个训练阶段的目标和监督来源。",
+        "reading_order": "沿底部编码器向上看。第一阶段对齐可见信息，第二阶段用第一阶段编码器提供目标；跟随金色虚线可以找到监督信号的去向。",
+        "what_to_borrow": [
+          "不同阶段复用相同布局，让目标、教师和遮蔽位置的改变直接体现在对应模块上。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2512.01342v2",
+          "https://arxiv.org/src/2512.01342v2",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Wang, Chenting",
+          "Zhu, Yuhan",
+          "Xu, Yicheng",
+          "Yang, Jiange",
+          "Yan, Ziang",
+          "Wang, Yali",
+          "Wang, Yi",
+          "Wang, Limin"
+        ],
+        "page_number": 2,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "f93b2a83f922b5e6d9f90288f4444cdf07e324bd3a6b595a4a760f9cd84d9be0",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2512.01342v2",
+        "archive_url": "https://arxiv.org/src/2512.01342v2",
+        "archive_sha256": "fdef467b9ca11c1a21c643d03ffbb8693fcf7c38c4d413cc7f2e8079304d99a1",
+        "archive_members": [
+          {
+            "path": "original.pdf",
+            "archive_member": "imgs/teaser.pdf",
+            "sha256": "07364abd1fb930fe99e44467752618d83b6f0bb78c601225711166105ed84a08"
+          }
+        ],
+        "inclusion_member": "sec/1_intro.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "archive_member": "imgs/teaser.pdf",
+        "original_sha256": "07364abd1fb930fe99e44467752618d83b6f0bb78c601225711166105ed84a08"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2512.01342v2",
+        "file": "RIGHTS.source.txt",
+        "note": "本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 85,
+        "pdf_text_words": 61,
+        "embedded_raster_images": 53,
+        "notes": [
+          "PDF 含矢量绘图对象和 53 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+        "以白底等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 659,
+          "sha256": "b9a8936c12c2c4676b4c5f06b28d5d7cdac512fde46a2dce570b9b6b61ced7bc"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 52,
+          "sha256": "cca86bc141d8ed18e1f4b531196b15c463034f907ac061a02d6dbed5c5e068cf"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 121117,
+          "sha256": "07364abd1fb930fe99e44467752618d83b6f0bb78c601225711166105ed84a08"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 178793,
+          "sha256": "50eaac22ac57eafc4e7de11ffcd76d61f35198ffad75180b069f87e907fa6d45"
+        }
+      ],
+      "path": "architecture/internvideo-next-two-stage-pretraining",
+      "metadata_path": "architecture/internvideo-next-two-stage-pretraining/metadata.json",
+      "readme_path": "architecture/internvideo-next-two-stage-pretraining/README.md",
+      "primary_path": "architecture/internvideo-next-two-stage-pretraining/original.pdf",
+      "preview_path": "architecture/internvideo-next-two-stage-pretraining/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "ipro-identity-reward-video",
+      "title": "IPRO · 把人脸奖励接回视频生成过程",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "IPRO"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "上排把视频去噪、解码和人脸奖励连成回路，下排展开正则项与人脸评分的计算。",
+      "publication": {
+        "title": "Identity-Preserving Image-to-Video Generation via Reward-Guided Optimization",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "上排把视频去噪、解码和人脸奖励连成回路，下排展开正则项与人脸评分的计算。",
+        "reading_order": "沿实线读生成过程，沿红色虚线找回传的奖励信号。右下角把一帧生成结果与多张参考人脸比较，说明上方评分的来源。",
+        "what_to_borrow": [
+          "训练主线与评分细节分两层画，只在回传路径使用醒目的虚线。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2510.14255"
+        ],
+        "authors": [
+          "Shen, Liao",
+          "Jiang, Wentao",
+          "Zhu, Yiran",
+          "Li, Jiahe",
+          "Ge, Tiezheng",
+          "Cao, Zhiguo",
+          "Zheng, Bo"
+        ],
+        "page_number": 4,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "35a458640406f51961f236c955830de90b02621e091beac6eef4198ce913f7b5",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          46.42,
+          60.15,
+          564.08,
+          290.98
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 310,
+        "pdf_text_words": 62,
+        "embedded_raster_images": 15,
+        "notes": [
+          "PDF 含矢量绘图对象和 15 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 923,
+          "sha256": "b439a3cd80b95f108e1b523d5d8df9bb3f2da33b2a56b9bcaee0d8ef9a632cd5"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 246650,
+          "sha256": "a2712adf97b3594fa87c38b8410cca2c45e62ae08e6157f85ff10af750425376"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 483826,
+          "sha256": "eb5722f9ed2f9e3edb70b7c568755860fcc3136b78a617df68f26e41e3ab1ddc"
+        }
+      ],
+      "path": "architecture/ipro-identity-reward-video",
+      "metadata_path": "architecture/ipro-identity-reward-video/metadata.json",
+      "readme_path": "architecture/ipro-identity-reward-video/README.md",
+      "primary_path": "architecture/ipro-identity-reward-video/figure.pdf",
+      "preview_path": "architecture/ipro-identity-reward-video/preview.png"
     },
     {
       "schema_version": 1,
@@ -21071,6 +22711,116 @@
     },
     {
       "schema_version": 1,
+      "id": "lofa-response-map-to-weights",
+      "title": "LoFA · 从响应图预测到个性化低秩权重",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "LoFA"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "两阶段共享基础模型权重和提示条件。先预测响应图，再将响应信息用于预测完整的 LoRA 权重。",
+      "publication": {
+        "title": "LoFA: Learning to Predict Personalized Prior for Fast Adaptation of Visual Generative Models",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "两阶段共享基础模型权重和提示条件。先预测响应图，再将响应信息用于预测完整的 LoRA 权重。",
+        "reading_order": "先比较两个阶段左端共有的输入与编码器，再看各阶段右端的监督目标。第二阶段新增的支路说明响应图如何影响最终权重预测。",
+        "what_to_borrow": [
+          "将共享结构在两栏中对齐，并单独画出第二阶段增加的连线，训练目标的变化会更醒目。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2512.08785"
+        ],
+        "authors": [
+          "Hao, Yiming",
+          "Xu, Mutian",
+          "Ye, Chongjie",
+          "Qin, Jie",
+          "Lu, Shunlin",
+          "Qin, Yipeng",
+          "Han, Xiaoguang"
+        ],
+        "page_number": 4,
+        "figure_number": 3,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "48f3f6c0f5aa42e9b0273b0c72f918bd9b3ad81d0bbdca1f2ce00d74cc02c1f3",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          49.24,
+          63.48,
+          561.49,
+          204.99
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 115,
+        "pdf_text_words": 49,
+        "embedded_raster_images": 58,
+        "notes": [
+          "PDF 含矢量绘图对象和 58 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 909,
+          "sha256": "0d48383717ab0b47bafafbc524e49a08d4871b8d211c4a67115dfcc87e69f080"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 2206650,
+          "sha256": "eb76ec82635b67b4dba27be5c4cc28af88f7b200cc4ea2be25caafd9a34a250b"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 151797,
+          "sha256": "1413b6fa7ebf0d8d555740859faa9cde245533e93e907af39606d1aaf658bb93"
+        }
+      ],
+      "path": "architecture/lofa-response-map-to-weights",
+      "metadata_path": "architecture/lofa-response-map-to-weights/metadata.json",
+      "readme_path": "architecture/lofa-response-map-to-weights/README.md",
+      "primary_path": "architecture/lofa-response-map-to-weights/figure.pdf",
+      "preview_path": "architecture/lofa-response-map-to-weights/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "magnetic-bistable-origami-robot-design-actuation",
       "title": "双稳态折纸机器人 · 结构、磁驱动与运动模式",
       "category": "architecture",
@@ -21898,6 +23648,128 @@
     },
     {
       "schema_version": 1,
+      "id": "mv3dis-multiview-mask-matching",
+      "title": "MV3DIS · 用三维投影串起多视角掩码",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "MV3DIS"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "输入点云和逐帧图像后，先构造粗三维分段，再用跨视角一致的掩码细化实例。",
+      "publication": {
+        "title": "MV3DIS: Multi-View Mask Matching via 3D Guides for Zero-Shot 3D Instance Segmentation",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.html",
+        "source_version": "2604.08916v1"
+      },
+      "curation": {
+        "why_selected": "输入点云和逐帧图像后，先构造粗三维分段，再用跨视角一致的掩码细化实例。",
+        "reading_order": "从左侧同一场景的点云和图像开始。第一阶段把掩码信息合入三维分段，第二阶段把分段投回各视角，匹配掩码后再细化三维结果。",
+        "what_to_borrow": [
+          "同一个房间在二维图像和三维点云之间反复出现，读者可以跟着物体追踪每次投影的作用。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2604.08916v1",
+          "https://arxiv.org/src/2604.08916v1",
+          "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "authors": [
+          "Zhao, Yibo",
+          "Zhang, Yigong",
+          "Xie, Jin"
+        ],
+        "page_number": 4,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "f829cafddb843e439d314071b8b404b7156e956ec0abe882972525ec33ec5659",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2604.08916v1",
+        "archive_url": "https://arxiv.org/src/2604.08916v1",
+        "archive_sha256": "4fa11d28cc3dd3665496e3dd4d861861a8d90d717abbf8bd9aa69f1eea0e6f85",
+        "archive_members": [
+          {
+            "path": "original.pdf",
+            "archive_member": "method.pdf",
+            "sha256": "8ad4ef6d03993967e7d015b9032cb6a7b7edc1ea8d06c2634de04e042577908b"
+          }
+        ],
+        "inclusion_member": "main.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "archive_member": "method.pdf",
+        "original_sha256": "8ad4ef6d03993967e7d015b9032cb6a7b7edc1ea8d06c2634de04e042577908b"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "evidence_url": "https://arxiv.org/abs/2604.08916v1",
+        "file": "RIGHTS.source.txt",
+        "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 68,
+        "pdf_text_words": 131,
+        "embedded_raster_images": 54,
+        "notes": [
+          "PDF 含矢量绘图对象和 54 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+        "以白底等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 641,
+          "sha256": "ffdd9a272d5a6f39957e08eb38f3b79916fc54e27560a9180e08e12da8be4957"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 51,
+          "sha256": "6660f3b5b9581b468f374424347404de0cf2ba3de84ef9b2b5f2ac977bce5600"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 440811,
+          "sha256": "8ad4ef6d03993967e7d015b9032cb6a7b7edc1ea8d06c2634de04e042577908b"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 604091,
+          "sha256": "0c56f8a94c5bec8d5bf036a8bc824262e3a6b17f22760ca7448e3151f26eab5e"
+        }
+      ],
+      "path": "architecture/mv3dis-multiview-mask-matching",
+      "metadata_path": "architecture/mv3dis-multiview-mask-matching/metadata.json",
+      "readme_path": "architecture/mv3dis-multiview-mask-matching/README.md",
+      "primary_path": "architecture/mv3dis-multiview-mask-matching/original.pdf",
+      "preview_path": "architecture/mv3dis-multiview-mask-matching/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "mvsplat-architecture",
       "title": "MVSplat · 多视图匹配、代价体与三维高斯预测",
       "category": "architecture",
@@ -22318,6 +24190,114 @@
       "readme_path": "architecture/pixelsplat-probabilistic-architecture/README.md",
       "primary_path": "architecture/pixelsplat-probabilistic-architecture/source.svg",
       "preview_path": "architecture/pixelsplat-probabilistic-architecture/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "polar-radar-metric-depth",
+      "title": "POLAR · 两路输入如何决定深度标定系数",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "POLAR"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "上路提取图像的相对深度，下路聚合雷达信息。两路特征相遇后产生多项式系数，右侧得到有尺度的深度。",
+      "publication": {
+        "title": "Radar-Guided Polynomial Fitting for Metric Depth Estimation",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "上路提取图像的相对深度，下路聚合雷达信息。两路特征相遇后产生多项式系数，右侧得到有尺度的深度。",
+        "reading_order": "先沿上路读出相对深度及其各次幂，再沿下路追踪雷达特征和拟合系数，最后在右侧对齐相同的指数。",
+        "what_to_borrow": [
+          "将基函数和系数分别沿两路画出，用相同的序号说明最后一步如何组合。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2503.17182"
+        ],
+        "authors": [
+          "Rim, Patrick",
+          "Park, Hyoungseob",
+          "Ezhov, Vadim",
+          "Moon, Jeffrey",
+          "Wong, Alex"
+        ],
+        "page_number": 4,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "f0a131d74d53291695e67fa619ddad1610726615a19eac000d2a713b7cfea116",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          47.22,
+          66.85,
+          563.8,
+          256.14
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Radar-Guided_Polynomial_Fitting_for_Metric_Depth_Estimation_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 69,
+        "pdf_text_words": 29,
+        "embedded_raster_images": 3,
+        "notes": [
+          "PDF 含矢量绘图对象和 3 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 839,
+          "sha256": "538227febd32c60f316523a1b1cced9b109b3e9f9b702e04bd18ab0a1b8fb812"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 54190,
+          "sha256": "c98bb054c8062f9e625f4281154e471dfbf257566d60f14b68eda52129025791"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 83843,
+          "sha256": "094cfbba5905c86cc8d536e27cd5098bf94b5a4f47015f50f5cb3bdff78e686f"
+        }
+      ],
+      "path": "architecture/polar-radar-metric-depth",
+      "metadata_path": "architecture/polar-radar-metric-depth/metadata.json",
+      "readme_path": "architecture/polar-radar-metric-depth/README.md",
+      "primary_path": "architecture/polar-radar-metric-depth/figure.pdf",
+      "preview_path": "architecture/polar-radar-metric-depth/preview.png"
     },
     {
       "schema_version": 1,
@@ -22771,6 +24751,113 @@
     },
     {
       "schema_version": 1,
+      "id": "scaleedit-detail-transfer",
+      "title": "ScaleEdit · 将高分辨率细节注入编辑轨迹",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "ScaleEdit"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "左侧并列源图和编辑轨迹，标出传递函数的优化与使用位置。右侧展开它如何作用于模型的中间特征。",
+      "publication": {
+        "title": "Low-Resolution Editing is All You Need for High-Resolution Editing",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "左侧并列源图和编辑轨迹，标出传递函数的优化与使用位置。右侧展开它如何作用于模型的中间特征。",
+        "reading_order": "从红色虚线框找到学习细节的步骤，再对照蓝色虚线框找到注入步骤。右上示意 U-Net 与 Transformer 两种主干。",
+        "what_to_borrow": [
+          "用一套颜色分别标出“从哪学”和“在哪用”，把实现细节留在单独的局部图里。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2511.19945"
+        ],
+        "authors": [
+          "Lee, Junsung",
+          "Lee, Hyunsoo",
+          "Lee, Yong Jae",
+          "Han, Bohyung"
+        ],
+        "page_number": 4,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "9ef502c72920057ab3f39fe4199bee4f74ddbfa9ec612846b123f276b75697f5",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          48.1,
+          61.98,
+          563.35,
+          237.98
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Low-Resolution_Editing_is_All_You_Need_for_High-Resolution_Editing_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 132,
+        "pdf_text_words": 34,
+        "embedded_raster_images": 30,
+        "notes": [
+          "PDF 含矢量绘图对象和 30 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 852,
+          "sha256": "3b53150cb1c8e558ed5be500275f27ae4724889eb5605a2c1e48bfaf357ff4be"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 494807,
+          "sha256": "f0e0eb842ee9231853cbbfaafdcc3195d3c6943c36ef6534d8145d4196a0ff1f"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 212419,
+          "sha256": "cab8900657cd58d059ca14f82109f211ff4acdf602bd9ff064d5179a080db2cb"
+        }
+      ],
+      "path": "architecture/scaleedit-detail-transfer",
+      "metadata_path": "architecture/scaleedit-detail-transfer/metadata.json",
+      "readme_path": "architecture/scaleedit-detail-transfer/README.md",
+      "primary_path": "architecture/scaleedit-detail-transfer/figure.pdf",
+      "preview_path": "architecture/scaleedit-detail-transfer/preview.png"
+    },
+    {
+      "schema_version": 1,
       "id": "sd3-mmdit-architecture",
       "title": "SD3 · 双模态主干与 MM-DiT block 展开",
       "category": "architecture",
@@ -23076,6 +25163,129 @@
       "readme_path": "architecture/selfrag-retrieve-generate-critique/README.md",
       "primary_path": "architecture/selfrag-retrieve-generate-critique/original.pdf",
       "preview_path": "architecture/selfrag-retrieve-generate-critique/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "spectralmoe-dual-gated-fusion",
+      "title": "SpectralMoE · 在两条主干之间展开双门控融合",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "SpectralMoE"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "上方是视觉模型，下方是深度模型，插在两者之间的模块接收两路特征。",
+      "publication": {
+        "title": "Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.html",
+        "source_version": "2603.13352v3"
+      },
+      "curation": {
+        "why_selected": "上方是视觉模型，下方是深度模型，插在两者之间的模块接收两路特征。",
+        "reading_order": "沿红、绿两路分别看特征如何被分配给专家，再看右侧交叉注意力如何把深度信息送回视觉分支。",
+        "what_to_borrow": [
+          "把重复插入的模块放大一次，用相同颜色连接总图上的插入位置和放大图里的数据流。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2603.13352v3",
+          "https://arxiv.org/src/2603.13352v3",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Chen, Xi",
+          "Zhang, Maojun",
+          "Liu, Yu",
+          "Yan, Shen"
+        ],
+        "page_number": 4,
+        "figure_number": 3,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "857f700bf030ba9bc4b6c079bf03095a076039db92b760c119e7348e06c84d2d",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2603.13352v3",
+        "archive_url": "https://arxiv.org/src/2603.13352v3",
+        "archive_sha256": "465fd4d9cc8b64d4b8adf29cf45537720109ec7d75745a890e7e8a67c0e6ba0b",
+        "archive_members": [
+          {
+            "path": "original.pdf",
+            "archive_member": "Figure/Fig3.pdf",
+            "sha256": "e7cdc40e3d2b025f627ed1fd643869ba6167276b102281ad17c49dfe7293e0d4"
+          }
+        ],
+        "inclusion_member": "sec/1_intro.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "archive_member": "Figure/Fig3.pdf",
+        "original_sha256": "e7cdc40e3d2b025f627ed1fd643869ba6167276b102281ad17c49dfe7293e0d4"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2603.13352v3",
+        "file": "RIGHTS.source.txt",
+        "note": "本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 699,
+        "pdf_text_words": 127,
+        "embedded_raster_images": 30,
+        "notes": [
+          "PDF 含矢量绘图对象和 30 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+        "以白底等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 705,
+          "sha256": "4805455878bb10ad5a53b8cc8f660395faea8e366a81626feb166099c06e033d"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 56,
+          "sha256": "2360079ba6e05ac3a13427de79bafc6ab0eaccb150e1c0fe3c7d789a8e323502"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 515403,
+          "sha256": "e7cdc40e3d2b025f627ed1fd643869ba6167276b102281ad17c49dfe7293e0d4"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 818845,
+          "sha256": "87b54d2e0bfb08e363c0caf1ae4d7d0d3e90de0103d98381aab19b23e5d8f602"
+        }
+      ],
+      "path": "architecture/spectralmoe-dual-gated-fusion",
+      "metadata_path": "architecture/spectralmoe-dual-gated-fusion/metadata.json",
+      "readme_path": "architecture/spectralmoe-dual-gated-fusion/README.md",
+      "primary_path": "architecture/spectralmoe-dual-gated-fusion/original.pdf",
+      "preview_path": "architecture/spectralmoe-dual-gated-fusion/preview.png"
     },
     {
       "schema_version": 1,
@@ -24102,6 +26312,128 @@
       "readme_path": "architecture/survey-mllm-connector-framework/README.md",
       "primary_path": "architecture/survey-mllm-connector-framework/original.pdf",
       "preview_path": "architecture/survey-mllm-connector-framework/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "tas-lora-expert-router",
+      "title": "TAS-LoRA · 从专家混合展开子网路由器",
+      "category": "architecture",
+      "kind": "paper-example",
+      "origin": "downloaded",
+      "tags": [
+        "architecture",
+        "CVPR",
+        "2026",
+        "TAS-LoRA"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "original.pdf",
+      "preview": "preview.png",
+      "summary": "左边画出低秩适配专家与预训练权重的关系，右边把为各个 Transformer 块分配专家权重的路由器展开。",
+      "publication": {
+        "title": "TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.html",
+        "source_version": "2605.07256v1"
+      },
+      "curation": {
+        "why_selected": "左边画出低秩适配专家与预训练权重的关系，右边把为各个 Transformer 块分配专家权重的路由器展开。",
+        "reading_order": "由左侧 Router 定位右图。每个块的属性先编码，LSTM 汇集块之间的顺序信息，最后生成专家权重分布。",
+        "what_to_borrow": [
+          "将路由器的输入与输出分别贴在展开图两端，主图只保留它与模型的接口。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.pdf",
+          "https://arxiv.org/abs/2605.07256v1",
+          "https://arxiv.org/src/2605.07256v1",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        "authors": [
+          "Jeon, Jeimin",
+          "Lee, Hyunju",
+          "Ham, Bumsub"
+        ],
+        "page_number": 5,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "fc8b51a81cbe321d9cc8ba51fc3f5d873b725b2dfc3894522694e9a2f2e1813d",
+        "retrieved_date": "2026-12-07",
+        "arxiv_id": "2605.07256v1",
+        "archive_url": "https://arxiv.org/src/2605.07256v1",
+        "archive_sha256": "378b9856f47edaa88772c7af414730d2447e1b338a5d517815a83e68ecb5920d",
+        "archive_members": [
+          {
+            "path": "original.pdf",
+            "archive_member": "figures/overview_router.pdf",
+            "sha256": "e615777e67e09816c8eb9f3378477ac5bb99e4f08eb98e6977a3f84199277753"
+          }
+        ],
+        "inclusion_member": "main.tex",
+        "local_inclusion_definition": "figure-inclusion.tex",
+        "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "archive_member": "figures/overview_router.pdf",
+        "original_sha256": "e615777e67e09816c8eb9f3378477ac5bb99e4f08eb98e6977a3f84199277753"
+      },
+      "license": {
+        "status": "source-license",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2605.07256v1",
+        "file": "RIGHTS.source.txt",
+        "note": "本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 81,
+        "pdf_text_words": 49,
+        "embedded_raster_images": 5,
+        "notes": [
+          "PDF 含矢量绘图对象和 5 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+        "以白底等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 626,
+          "sha256": "0a5c211dd54a63201981efff636ba02a92a1abddcc08ac150b5a92756e80e417"
+        },
+        {
+          "path": "figure-inclusion.tex",
+          "bytes": 67,
+          "sha256": "d06f60b6e01079a5ec2303af347efea70c3451854d1a27b61d76e11861123b5e"
+        },
+        {
+          "path": "original.pdf",
+          "bytes": 70387,
+          "sha256": "e615777e67e09816c8eb9f3378477ac5bb99e4f08eb98e6977a3f84199277753"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 103144,
+          "sha256": "e85df0ad45d23273cbe6a1f8c36460246b0958b80c5483680a203fa5d22b65c0"
+        }
+      ],
+      "path": "architecture/tas-lora-expert-router",
+      "metadata_path": "architecture/tas-lora-expert-router/metadata.json",
+      "readme_path": "architecture/tas-lora-expert-router/README.md",
+      "primary_path": "architecture/tas-lora-expert-router/original.pdf",
+      "preview_path": "architecture/tas-lora-expert-router/preview.png"
     },
     {
       "schema_version": 1,
@@ -30159,6 +32491,117 @@
       "readme_path": "multipanel/microns-single-cell-structural-functional/README.md",
       "primary_path": "multipanel/microns-single-cell-structural-functional/figure.pdf",
       "preview_path": "multipanel/microns-single-cell-structural-functional/preview.png"
+    },
+    {
+      "schema_version": 1,
+      "id": "monospikestereo-window-and-artifacts",
+      "title": "单目脉冲立体视觉 · 从采样窗口追到重建伪影",
+      "category": "multipanel",
+      "kind": "paper-example",
+      "origin": "extracted-from-author-pdf",
+      "tags": [
+        "multipanel",
+        "CVPR",
+        "2026",
+        "240FPS Stereo"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "primary_file": "figure.pdf",
+      "preview": "preview.png",
+      "summary": "左侧解释混合脉冲的时间窗口和方程构造，右侧将左右视图的重建结果、局部放大和强度图并排。",
+      "publication": {
+        "title": "240FPS Stereo Vision from Monocular Mixed Spikes",
+        "venue": "CVPR",
+        "year": 2026,
+        "presentation": "conference-paper",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html"
+      },
+      "curation": {
+        "why_selected": "左侧解释混合脉冲的时间窗口和方程构造，右侧将左右视图的重建结果、局部放大和强度图并排。",
+        "reading_order": "按 a、b、c 阅读。先看采样时间窗和脉冲触发时刻，再对照两行相同位置的放大框。橙色和绿色标记分别指向跨视图伪影与纹理丢失。",
+        "what_to_borrow": [
+          "固定左右视图的放大区域，用不同形状标记两类缺陷，并在同一图例说明调制状态。"
+        ],
+        "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。",
+        "layout_family": "引线与局部展开",
+        "panel_count": 3,
+        "panel_labels": "a–c"
+      },
+      "source": {
+        "urls": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.pdf"
+        ],
+        "authors": [
+          "Xiaokaiti, Yeliduosi",
+          "Chang, Yakun",
+          "Bai, Yang",
+          "Huang, Zhaojun",
+          "Duan, Peiqi",
+          "Shi, Boxin"
+        ],
+        "page_number": 3,
+        "figure_number": 2,
+        "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.pdf",
+        "full_pdf_sha256": "b4caba3eb517e94d188cfcf256b3a684351813b0bb9d7a0126c8899b5e005ad1",
+        "retrieved_date": "2026-12-07",
+        "crop_bbox_pt": [
+          50.27,
+          68.75,
+          561.46,
+          249.8
+        ],
+        "crop_coordinate_system": "PDF page points, top-left origin"
+      },
+      "license": {
+        "status": "reference-only",
+        "name": "图版复用许可待核",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html",
+        "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html",
+        "file": "RIGHTS.source.txt",
+        "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+      },
+      "editability": {
+        "vector_shapes": true,
+        "editable_text": true,
+        "level": "vector-and-raster",
+        "pdf_drawing_objects": 106,
+        "pdf_text_words": 49,
+        "embedded_raster_images": 94,
+        "notes": [
+          "PDF 含矢量绘图对象和 94 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+        ]
+      },
+      "changes": [
+        "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+        "由单图 PDF 等比例生成 PNG 预览。"
+      ],
+      "added_date": "2026-12-07",
+      "visual_reviewed": true,
+      "files": [
+        {
+          "path": "RIGHTS.source.txt",
+          "bytes": 827,
+          "sha256": "bfafb1f7cb747e7293604ff571708eb747e3b3bf1356174153d475ea6cc132a4"
+        },
+        {
+          "path": "figure.pdf",
+          "bytes": 1207015,
+          "sha256": "22f3d6e039d03df0735157cf7d0c17ff4f016dcb64ace8edc93b2efcbf5e5ee8"
+        },
+        {
+          "path": "preview.png",
+          "bytes": 670059,
+          "sha256": "1b7db89d5c21da0262761c089ca2eaac8f009668ea372d7377fb6ddd37663fdc"
+        }
+      ],
+      "path": "multipanel/monospikestereo-window-and-artifacts",
+      "metadata_path": "multipanel/monospikestereo-window-and-artifacts/metadata.json",
+      "readme_path": "multipanel/monospikestereo-window-and-artifacts/README.md",
+      "primary_path": "multipanel/monospikestereo-window-and-artifacts/figure.pdf",
+      "preview_path": "multipanel/monospikestereo-window-and-artifacts/preview.png"
     },
     {
       "schema_version": 1,

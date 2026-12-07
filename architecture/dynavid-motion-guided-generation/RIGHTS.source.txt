@@ -1,0 +1,12 @@
+Learning to Generate Highly Dynamic Videos using Synthetic Motion Data
+Wonjoon Jin, Jiyun Won, Janghyeok Han, Qi Dai, Chong Luo, Seung-Hwan Baek, Sunghyun Cho
+CVPR 2026 · Fig. 3, PDF page 4
+https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Learning_to_Generate_Highly_Dynamic_Videos_using_Synthetic_Motion_Data_CVPR_2026_paper.html
+
+图版复用许可待核
+该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。
+https://arxiv.org/abs/2604.01666v1
+https://arxiv.org/licenses/nonexclusive-distrib/1.0/
+
+从作者固定版本的源包中原样提取独立图件，保留原文插图命令。
+以白底等比例生成 PNG 预览。

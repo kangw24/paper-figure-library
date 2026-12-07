@@ -1,0 +1,12 @@
+3D Gaussian Splatting at Arbitrary Resolutions with Compact Proxy Anchors
+Mingyun Jeong, Seongro Yoon, Francois Bremond, Donghyeon Cho
+CVPR 2026 · Fig. 2, PDF page 3
+https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html
+
+图版复用许可待核
+会议公开提供论文。单图的另行复用许可待核，按构图参考收录。
+https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html
+https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html
+
+按正式版中的整图范围提取 PDF，另由嵌入图像与其透明蒙版恢复完整分辨率 PNG。
+生成白底等比例 PNG 预览。

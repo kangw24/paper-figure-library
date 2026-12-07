@@ -6,8 +6,8 @@
 
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
-| 整体方法与训练流程 | 44 | [浏览](#framework) |
-| 网络主干与模块展开 | 23 | [浏览](#network) |
+| 整体方法与训练流程 | 58 | [浏览](#framework) |
+| 网络主干与模块展开 | 28 | [浏览](#network) |
 | 基础结构与教材范例 | 16 | [浏览](#tutorial) |
 
 <a id="framework"></a>
@@ -500,6 +500,150 @@ CVPR 2026 · 会议论文；未核实 Oral
 
 [说明与源文件](autogaze-patch-selection-training/README.md) · [关联元素](autogaze-patch-selection-training/README.md#关联范例与元素)
 
+### [SpectralMoE · 在两条主干之间展开双门控融合](spectralmoe-dual-gated-fusion/README.md)
+
+上方是视觉模型，下方是深度模型，插在两者之间的模块接收两路特征。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](spectralmoe-dual-gated-fusion/preview.png)](spectralmoe-dual-gated-fusion/README.md)
+
+[说明与源文件](spectralmoe-dual-gated-fusion/README.md) · [关联元素](spectralmoe-dual-gated-fusion/README.md#关联范例与元素)
+
+### [MV3DIS · 用三维投影串起多视角掩码](mv3dis-multiview-mask-matching/README.md)
+
+输入点云和逐帧图像后，先构造粗三维分段，再用跨视角一致的掩码细化实例。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](mv3dis-multiview-mask-matching/preview.png)](mv3dis-multiview-mask-matching/README.md)
+
+[说明与源文件](mv3dis-multiview-mask-matching/README.md) · [关联元素](mv3dis-multiview-mask-matching/README.md#关联范例与元素)
+
+### [CPS-Prompt · 对照提示参数与分类器的训练输入](cps-prompt-sampling-decoupled-training/README.md)
+
+左栏解释关键图像块的评分与抽样，右栏并列提示训练和分类器训练两个阶段。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](cps-prompt-sampling-decoupled-training/preview.png)](cps-prompt-sampling-decoupled-training/README.md)
+
+[说明与源文件](cps-prompt-sampling-decoupled-training/README.md) · [关联元素](cps-prompt-sampling-decoupled-training/README.md#关联范例与元素)
+
+### [FLARE · 从操作失败分流到重试与复位](flare-failure-recovery-loop/README.md)
+
+把机器人操作失败的记录、错误分类、数据补充和闭环推理放在同一条流程上。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](flare-failure-recovery-loop/preview.png)](flare-failure-recovery-loop/README.md)
+
+[说明与源文件](flare-failure-recovery-loop/README.md) · [关联元素](flare-failure-recovery-loop/README.md#关联范例与元素)
+
+### [IPRO · 把人脸奖励接回视频生成过程](ipro-identity-reward-video/README.md)
+
+上排把视频去噪、解码和人脸奖励连成回路，下排展开正则项与人脸评分的计算。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](ipro-identity-reward-video/preview.png)](ipro-identity-reward-video/README.md)
+
+[说明与源文件](ipro-identity-reward-video/README.md) · [关联元素](ipro-identity-reward-video/README.md#关联范例与元素)
+
+### [代理锚点 · 用两种输出分辨率解释高斯渲染](compact-proxy-anchors-resolution/README.md)
+
+左侧从代理锚点预测特征，右侧用同一台挖掘机对照低分辨率和高分辨率的渲染过程。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+**整图位图，仅构图参考。**
+
+[![预览](compact-proxy-anchors-resolution/preview.png)](compact-proxy-anchors-resolution/README.md)
+
+[说明与源文件](compact-proxy-anchors-resolution/README.md) · [关联元素](compact-proxy-anchors-resolution/README.md#关联范例与元素)
+
+### [InternVideo-Next · 两阶段预训练的监督信号](internvideo-next-two-stage-pretraining/README.md)
+
+把以像素重建为目标的模型放在左侧，右侧并列展示新方法两个训练阶段的目标和监督来源。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](internvideo-next-two-stage-pretraining/preview.png)](internvideo-next-two-stage-pretraining/README.md)
+
+[说明与源文件](internvideo-next-two-stage-pretraining/README.md) · [关联元素](internvideo-next-two-stage-pretraining/README.md#关联范例与元素)
+
+### [FPRL · 从内镜单帧的关注区域到跨帧预测](fprl-endoscopic-static-temporal-features/README.md)
+
+主图把当前帧与前后帧分成两路，外围三个色块解释自适应遮蔽、时间预测和跨视图特征补全。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+**整图位图，仅构图参考。**
+
+[![预览](fprl-endoscopic-static-temporal-features/preview.png)](fprl-endoscopic-static-temporal-features/README.md)
+
+[说明与源文件](fprl-endoscopic-static-temporal-features/README.md) · [关联元素](fprl-endoscopic-static-temporal-features/README.md#关联范例与元素)
+
+### [HypDFS · 对照缺陷特征合成的训练与评估](hypdfs-defect-feature-synthesis/README.md)
+
+上排从支持集提取缺陷特征，在双曲空间中建模并采样；下排列出处理查询图像时使用的模块。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](hypdfs-defect-feature-synthesis/preview.png)](hypdfs-defect-feature-synthesis/README.md)
+
+[说明与源文件](hypdfs-defect-feature-synthesis/README.md) · [关联元素](hypdfs-defect-feature-synthesis/README.md#关联范例与元素)
+
+### [DVAR · 用两条路径说明多尺度图像超分辨率](dvar-multiscale-super-resolution/README.md)
+
+从同一张低分辨率鹦鹉图像出发，编码器生成条件与起始 token，多尺度自回归分支逐步补全后续尺度。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](dvar-multiscale-super-resolution/preview.png)](dvar-multiscale-super-resolution/README.md)
+
+[说明与源文件](dvar-multiscale-super-resolution/README.md) · [关联元素](dvar-multiscale-super-resolution/README.md#关联范例与元素)
+
+### [GraviAlign · 用两组分布解释视频文本匹配评分](gravialign-video-text-distributions/README.md)
+
+平行的视、文编码器输出高斯分布。右侧放大分布的中心位置与覆盖范围，说明它们如何参与计算匹配分数。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](gravialign-video-text-distributions/preview.png)](gravialign-video-text-distributions/README.md)
+
+[说明与源文件](gravialign-video-text-distributions/README.md) · [关联元素](gravialign-video-text-distributions/README.md#关联范例与元素)
+
+### [LoFA · 从响应图预测到个性化低秩权重](lofa-response-map-to-weights/README.md)
+
+两阶段共享基础模型权重和提示条件。先预测响应图，再将响应信息用于预测完整的 LoRA 权重。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](lofa-response-map-to-weights/preview.png)](lofa-response-map-to-weights/README.md)
+
+[说明与源文件](lofa-response-map-to-weights/README.md) · [关联元素](lofa-response-map-to-weights/README.md#关联范例与元素)
+
+### [POLAR · 两路输入如何决定深度标定系数](polar-radar-metric-depth/README.md)
+
+上路提取图像的相对深度，下路聚合雷达信息。两路特征相遇后产生多项式系数，右侧得到有尺度的深度。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](polar-radar-metric-depth/preview.png)](polar-radar-metric-depth/README.md)
+
+[说明与源文件](polar-radar-metric-depth/README.md) · [关联元素](polar-radar-metric-depth/README.md#关联范例与元素)
+
+### [DynaVid · 先生成运动，再用运动引导视频生成](dynavid-motion-guided-generation/README.md)
+
+左栏把运动生成器和视频生成器串联，右栏放大控制信号如何进入扩散模型。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](dynavid-motion-guided-generation/preview.png)](dynavid-motion-guided-generation/README.md)
+
+[说明与源文件](dynavid-motion-guided-generation/README.md) · [关联元素](dynavid-motion-guided-generation/README.md#关联范例与元素)
+
 
 <a id="network"></a>
 
@@ -756,6 +900,56 @@ ICML 2025 · Poster
 [![预览](transolver-pp-eidetic-physics-attention/preview.png)](transolver-pp-eidetic-physics-attention/README.md)
 
 [说明与源文件](transolver-pp-eidetic-physics-attention/README.md) · [关联元素](transolver-pp-eidetic-physics-attention/README.md#关联范例与元素)
+
+### [GaussianVision · 从二维高斯图像表示到视觉语言模型](gaussianvision-splat-input-architecture/README.md)
+
+上排交代图像如何表示为二维高斯，以及这种输入如何接入模型；下排放大适配后的 CLIP 结构。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](gaussianvision-splat-input-architecture/preview.png)](gaussianvision-splat-input-architecture/README.md)
+
+[说明与源文件](gaussianvision-splat-input-architecture/README.md) · [关联元素](gaussianvision-splat-input-architecture/README.md#关联范例与元素)
+
+### [TAS-LoRA · 从专家混合展开子网路由器](tas-lora-expert-router/README.md)
+
+左边画出低秩适配专家与预训练权重的关系，右边把为各个 Transformer 块分配专家权重的路由器展开。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](tas-lora-expert-router/preview.png)](tas-lora-expert-router/README.md)
+
+[说明与源文件](tas-lora-expert-router/README.md) · [关联元素](tas-lora-expert-router/README.md#关联范例与元素)
+
+### [DepthSAM · 定位稀疏专家适配与几何语义融合](depthsam-geometric-semantic-fusion/README.md)
+
+从冻结的深度模型开始，左部展开放入编码器的稀疏专家适配器，中部画出多尺度融合，右部画出空间与频率细化模块。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](depthsam-geometric-semantic-fusion/preview.png)](depthsam-geometric-semantic-fusion/README.md)
+
+[说明与源文件](depthsam-geometric-semantic-fusion/README.md) · [关联元素](depthsam-geometric-semantic-fusion/README.md#关联范例与元素)
+
+### [ScaleEdit · 将高分辨率细节注入编辑轨迹](scaleedit-detail-transfer/README.md)
+
+左侧并列源图和编辑轨迹，标出传递函数的优化与使用位置。右侧展开它如何作用于模型的中间特征。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](scaleedit-detail-transfer/preview.png)](scaleedit-detail-transfer/README.md)
+
+[说明与源文件](scaleedit-detail-transfer/README.md) · [关联元素](scaleedit-detail-transfer/README.md#关联范例与元素)
+
+### [HyperGaussians · 在人脸渲染流程中定位表示变化](hypergaussians-avatar-offsets/README.md)
+
+从人脸的规范空间位置与表情编码出发，沿用原有流程，在渲染前并列画出高维高斯和直接预测偏移的两种路径。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](hypergaussians-avatar-offsets/preview.png)](hypergaussians-avatar-offsets/README.md)
+
+[说明与源文件](hypergaussians-avatar-offsets/README.md) · [关联元素](hypergaussians-avatar-offsets/README.md#关联范例与元素)
 
 
 <a id="tutorial"></a>

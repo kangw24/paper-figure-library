@@ -6,9 +6,9 @@
 
 | 类别 | 数量 | 入口 |
 |---|---:|---|
-| Teaser 范例 | 90 | [浏览](teaser/README.md) |
-| Architecture 范例 | 83 | [浏览](architecture/README.md) |
-| 多面板大图 | 63 | [浏览](multipanel/README.md) |
+| Teaser 范例 | 91 | [浏览](teaser/README.md) |
+| Architecture 范例 | 102 | [浏览](architecture/README.md) |
+| 多面板大图 | 64 | [浏览](multipanel/README.md) |
 | Element 最小可复用元素 | 392 | [按内容与来源浏览](element/README.md) |
 
 完整机制参考由 Element 页链接，版式母版由 Architecture 页链接，均单独计数。
@@ -164,6 +164,17 @@ NeurIPS 2024 · 会议论文，未核实 Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者保留权利 / 私有参考。
 [原文件](teaser/hipporag-human-memory-comparison/original.pdf) · [来源记录](teaser/hipporag-human-memory-comparison/metadata.json)
+
+### [InvAD · 对照重建误差与潜变量异常评分](teaser/invad-reconstruction-inversion/README.md)
+
+两幅图从相同的输入样例出发，分别展示以重建误差和以潜变量典型程度判断异常的思路。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="teaser/invad-reconstruction-inversion/preview.png" width="760" alt="InvAD · 对照重建误差与潜变量异常评分">](teaser/invad-reconstruction-inversion/figure.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](teaser/invad-reconstruction-inversion/figure.pdf) · [来源记录](teaser/invad-reconstruction-inversion/metadata.json)
 
 ### [K-LoRA：主体风格组合与训练范式比较](teaser/k-lora/README.md)
 
@@ -1112,6 +1123,28 @@ NeurIPS 2023 · 会议论文，未核实 Oral · 整图位图，仅构图参考
 来源类型：论文范例。许可：作者保留权利 / 私有参考。
 [原文件](architecture/cno-convolutional-neural-operator/original.png) · [来源记录](architecture/cno-convolutional-neural-operator/metadata.json)
 
+### [代理锚点 · 用两种输出分辨率解释高斯渲染](architecture/compact-proxy-anchors-resolution/README.md)
+
+左侧从代理锚点预测特征，右侧用同一台挖掘机对照低分辨率和高分辨率的渲染过程。
+
+CVPR 2026 · 会议论文，未核实 Oral · 整图位图，仅构图参考
+
+[<img src="architecture/compact-proxy-anchors-resolution/preview.png" width="760" alt="代理锚点 · 用两种输出分辨率解释高斯渲染">](architecture/compact-proxy-anchors-resolution/embedded.png)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/compact-proxy-anchors-resolution/embedded.png) · [来源记录](architecture/compact-proxy-anchors-resolution/metadata.json)
+
+### [CPS-Prompt · 对照提示参数与分类器的训练输入](architecture/cps-prompt-sampling-decoupled-training/README.md)
+
+左栏解释关键图像块的评分与抽样，右栏并列提示训练和分类器训练两个阶段。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/cps-prompt-sampling-decoupled-training/preview.png" width="760" alt="CPS-Prompt · 对照提示参数与分类器的训练输入">](architecture/cps-prompt-sampling-decoupled-training/original.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/cps-prompt-sampling-decoupled-training/original.pdf) · [来源记录](architecture/cps-prompt-sampling-decoupled-training/metadata.json)
+
 ### [CRAG · 评估分流、知识纠正与三路生成](architecture/crag-evaluate-correct-generate/README.md)
 
 检索质量分成正确、模糊和错误三路，分别触发知识精炼、网页搜索或两者结合；底部对照三类证据组合如何进入生成器。
@@ -1289,6 +1322,17 @@ Nature Machine Intelligence 2021 · 期刊论文 · 矢量结构
 来源类型：论文范例。许可：CC BY-NC-SA 4.0（非商业署名相同方式共享）。
 [原文件](architecture/deeponet-branch-trunk-architecture/original.pdf) · [来源记录](architecture/deeponet-branch-trunk-architecture/metadata.json)
 
+### [DepthSAM · 定位稀疏专家适配与几何语义融合](architecture/depthsam-geometric-semantic-fusion/README.md)
+
+从冻结的深度模型开始，左部展开放入编码器的稀疏专家适配器，中部画出多尺度融合，右部画出空间与频率细化模块。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/depthsam-geometric-semantic-fusion/preview.png" width="760" alt="DepthSAM · 定位稀疏专家适配与几何语义融合">](architecture/depthsam-geometric-semantic-fusion/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/depthsam-geometric-semantic-fusion/figure.pdf) · [来源记录](architecture/depthsam-geometric-semantic-fusion/metadata.json)
+
 ### [DiT · 整体主干与三种条件注入模块](architecture/dit-architecture/README.md)
 
 左侧给完整主干，右侧展开 block 变体；推荐模块使用更高视觉对比，完整展示论文的结构选择。
@@ -1310,6 +1354,28 @@ ICLR 2024 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者保留权利 / 参考收录。
 [原文件](architecture/dreamgaussian-architecture/source.svg) · [来源记录](architecture/dreamgaussian-architecture/metadata.json)
+
+### [DVAR · 用两条路径说明多尺度图像超分辨率](architecture/dvar-multiscale-super-resolution/README.md)
+
+从同一张低分辨率鹦鹉图像出发，编码器生成条件与起始 token，多尺度自回归分支逐步补全后续尺度。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/dvar-multiscale-super-resolution/preview.png" width="760" alt="DVAR · 用两条路径说明多尺度图像超分辨率">](architecture/dvar-multiscale-super-resolution/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/dvar-multiscale-super-resolution/figure.pdf) · [来源记录](architecture/dvar-multiscale-super-resolution/metadata.json)
+
+### [DynaVid · 先生成运动，再用运动引导视频生成](architecture/dynavid-motion-guided-generation/README.md)
+
+左栏把运动生成器和视频生成器串联，右栏放大控制信号如何进入扩散模型。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/dynavid-motion-guided-generation/preview.png" width="760" alt="DynaVid · 先生成运动，再用运动引导视频生成">](architecture/dynavid-motion-guided-generation/original.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/dynavid-motion-guided-generation/original.pdf) · [来源记录](architecture/dynavid-motion-guided-generation/metadata.json)
 
 ### [EAGLE · 图像子区搜索与模态归因](architecture/eagle-visual-language-attribution/README.md)
 
@@ -1333,6 +1399,17 @@ ICLR 2023 · Poster · 矢量 + 原有位图
 来源类型：论文范例。许可：CC BY 4.0（保留署名）。
 [原文件](architecture/ffno-factorized-fourier-layer/original.pdf) · [来源记录](architecture/ffno-factorized-fourier-layer/metadata.json)
 
+### [FLARE · 从操作失败分流到重试与复位](architecture/flare-failure-recovery-loop/README.md)
+
+把机器人操作失败的记录、错误分类、数据补充和闭环推理放在同一条流程上。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/flare-failure-recovery-loop/preview.png" width="760" alt="FLARE · 从操作失败分流到重试与复位">](architecture/flare-failure-recovery-loop/original.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/flare-failure-recovery-loop/original.pdf) · [来源记录](architecture/flare-failure-recovery-loop/metadata.json)
+
 ### [FlashTrace · 片段归因与多跳递归追踪](architecture/flashtrace-span-recursive-attribution/README.md)
 
 三栏并置归因计算、逐跳回溯的购物示例和逐行解说。每一跳复用同一段文本，用颜色区分目标与高分词元，末尾汇总输入词元的归因分数。
@@ -1355,6 +1432,17 @@ ICLR 2021 · Poster · 整图位图，仅构图参考
 来源类型：论文范例。许可：作者保留权利 / 私有参考。
 [原文件](architecture/fno-fourier-neural-operator/original.png) · [来源记录](architecture/fno-fourier-neural-operator/metadata.json)
 
+### [FPRL · 从内镜单帧的关注区域到跨帧预测](architecture/fprl-endoscopic-static-temporal-features/README.md)
+
+主图把当前帧与前后帧分成两路，外围三个色块解释自适应遮蔽、时间预测和跨视图特征补全。
+
+CVPR 2026 · 会议论文，未核实 Oral · 整图位图，仅构图参考
+
+[<img src="architecture/fprl-endoscopic-static-temporal-features/preview.png" width="760" alt="FPRL · 从内镜单帧的关注区域到跨帧预测">](architecture/fprl-endoscopic-static-temporal-features/original.png)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/fprl-endoscopic-static-temporal-features/original.png) · [来源记录](architecture/fprl-endoscopic-static-temporal-features/metadata.json)
+
 ### [G-Retriever · 图问答的索引、子图与生成](architecture/g-retriever-graph-question-walkthrough/README.md)
 
 围绕 Justin Bieber 的兄弟是谁，展示实体及边的索引、候选检索、连通子图的选择，以及子图和问题如何接入模型。
@@ -1376,6 +1464,17 @@ SIGGRAPH 2023 · 会议论文，未核实 Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：CC-BY-4.0。
 [原文件](architecture/gaussian-splatting-architecture/source.svg) · [来源记录](architecture/gaussian-splatting-architecture/metadata.json)
+
+### [GaussianVision · 从二维高斯图像表示到视觉语言模型](architecture/gaussianvision-splat-input-architecture/README.md)
+
+上排交代图像如何表示为二维高斯，以及这种输入如何接入模型；下排放大适配后的 CLIP 结构。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/gaussianvision-splat-input-architecture/preview.png" width="760" alt="GaussianVision · 从二维高斯图像表示到视觉语言模型">](architecture/gaussianvision-splat-input-architecture/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/gaussianvision-splat-input-architecture/figure.pdf) · [来源记录](architecture/gaussianvision-splat-input-architecture/metadata.json)
 
 ### [Genie · 视频 tokenizer、潜在动作与动力学模型](architecture/genie-architecture/README.md)
 
@@ -1432,6 +1531,17 @@ AAAI 2024 · 会议论文，未核实 Oral · 矢量 + 原有位图
 来源类型：论文范例。许可：arXiv 非独占分发许可（私有参考）。
 [原文件](architecture/graph-of-thoughts-sorting-walkthrough/original.pdf) · [来源记录](architecture/graph-of-thoughts-sorting-walkthrough/metadata.json)
 
+### [GraviAlign · 用两组分布解释视频文本匹配评分](architecture/gravialign-video-text-distributions/README.md)
+
+平行的视、文编码器输出高斯分布。右侧放大分布的中心位置与覆盖范围，说明它们如何参与计算匹配分数。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/gravialign-video-text-distributions/preview.png" width="760" alt="GraviAlign · 用两组分布解释视频文本匹配评分">](architecture/gravialign-video-text-distributions/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/gravialign-video-text-distributions/figure.pdf) · [来源记录](architecture/gravialign-video-text-distributions/metadata.json)
+
 ### [HippoRAG · 三脑区类比与索引检索框架](architecture/hipporag-brain-region-framework/README.md)
 
 上方三个脑区与下方 LLM、检索编码器、知识图谱及 PageRank 一一对应，再按离线索引和在线检索两行展开。
@@ -1454,6 +1564,28 @@ ICML 2025 · 会议论文，未核实 Oral · 矢量结构
 来源类型：论文范例。许可：作者保留权利 / 私有参考。
 [原文件](architecture/hipporag2-indexing-retrieval-framework/original.pdf) · [来源记录](architecture/hipporag2-indexing-retrieval-framework/metadata.json)
 
+### [HypDFS · 对照缺陷特征合成的训练与评估](architecture/hypdfs-defect-feature-synthesis/README.md)
+
+上排从支持集提取缺陷特征，在双曲空间中建模并采样；下排列出处理查询图像时使用的模块。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/hypdfs-defect-feature-synthesis/preview.png" width="760" alt="HypDFS · 对照缺陷特征合成的训练与评估">](architecture/hypdfs-defect-feature-synthesis/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/hypdfs-defect-feature-synthesis/figure.pdf) · [来源记录](architecture/hypdfs-defect-feature-synthesis/metadata.json)
+
+### [HyperGaussians · 在人脸渲染流程中定位表示变化](architecture/hypergaussians-avatar-offsets/README.md)
+
+从人脸的规范空间位置与表情编码出发，沿用原有流程，在渲染前并列画出高维高斯和直接预测偏移的两种路径。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/hypergaussians-avatar-offsets/preview.png" width="760" alt="HyperGaussians · 在人脸渲染流程中定位表示变化">](architecture/hypergaussians-avatar-offsets/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/hypergaussians-avatar-offsets/figure.pdf) · [来源记录](architecture/hypergaussians-avatar-offsets/metadata.json)
+
 ### [Instant NGP · 多分辨率哈希编码到 MLP](architecture/instant-ngp-hash-architecture/README.md)
 
 通过五个编号步骤，将空间采样、哈希查表、插值、拼接与网络连接起来；不同尺度的颜色可贯穿整张图。
@@ -1464,6 +1596,28 @@ SIGGRAPH 2022 · 会议论文，未核实 Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者保留权利 / 参考收录。
 [原文件](architecture/instant-ngp-hash-architecture/source.svg) · [来源记录](architecture/instant-ngp-hash-architecture/metadata.json)
+
+### [InternVideo-Next · 两阶段预训练的监督信号](architecture/internvideo-next-two-stage-pretraining/README.md)
+
+把以像素重建为目标的模型放在左侧，右侧并列展示新方法两个训练阶段的目标和监督来源。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/internvideo-next-two-stage-pretraining/preview.png" width="760" alt="InternVideo-Next · 两阶段预训练的监督信号">](architecture/internvideo-next-two-stage-pretraining/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](architecture/internvideo-next-two-stage-pretraining/original.pdf) · [来源记录](architecture/internvideo-next-two-stage-pretraining/metadata.json)
+
+### [IPRO · 把人脸奖励接回视频生成过程](architecture/ipro-identity-reward-video/README.md)
+
+上排把视频去噪、解码和人脸奖励连成回路，下排展开正则项与人脸评分的计算。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/ipro-identity-reward-video/preview.png" width="760" alt="IPRO · 把人脸奖励接回视频生成过程">](architecture/ipro-identity-reward-video/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/ipro-identity-reward-video/figure.pdf) · [来源记录](architecture/ipro-identity-reward-video/metadata.json)
 
 ### [IRCoT · 歌曲作者问答的多轮检索与推理](architecture/ircot-songwriting-multihop-retrieval/README.md)
 
@@ -1538,6 +1692,17 @@ NeurIPS 2023 · Oral · 矢量结构
 来源类型：论文范例。许可：CC-BY-4.0。
 [原文件](architecture/llava-original-architecture/source.svg) · [来源记录](architecture/llava-original-architecture/metadata.json)
 
+### [LoFA · 从响应图预测到个性化低秩权重](architecture/lofa-response-map-to-weights/README.md)
+
+两阶段共享基础模型权重和提示条件。先预测响应图，再将响应信息用于预测完整的 LoRA 权重。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/lofa-response-map-to-weights/preview.png" width="760" alt="LoFA · 从响应图预测到个性化低秩权重">](architecture/lofa-response-map-to-weights/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/lofa-response-map-to-weights/figure.pdf) · [来源记录](architecture/lofa-response-map-to-weights/metadata.json)
+
 ### [双稳态折纸机器人 · 结构、磁驱动与运动模式](architecture/magnetic-bistable-origami-robot-design-actuation/README.md)
 
 A–J 十个面板将折痕与铰链几何、原型和力学曲线、四线圈驱动装置与控制流程排在同一版。下方用一条示例路线和编号把八种形变与运动模式对应起来。
@@ -1602,6 +1767,17 @@ ACL 2025 · Oral · 矢量 + 原有位图
 来源类型：教材或教程范例。许可：未发现明确 LICENSE。
 [原文件](architecture/multiscale-network/source.ai) · [来源记录](architecture/multiscale-network/metadata.json)
 
+### [MV3DIS · 用三维投影串起多视角掩码](architecture/mv3dis-multiview-mask-matching/README.md)
+
+输入点云和逐帧图像后，先构造粗三维分段，再用跨视角一致的掩码细化实例。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/mv3dis-multiview-mask-matching/preview.png" width="760" alt="MV3DIS · 用三维投影串起多视角掩码">](architecture/mv3dis-multiview-mask-matching/original.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/mv3dis-multiview-mask-matching/original.pdf) · [来源记录](architecture/mv3dis-multiview-mask-matching/metadata.json)
+
 ### [MVSplat · 多视图匹配、代价体与三维高斯预测](architecture/mvsplat-architecture/README.md)
 
 输入视图、匹配特征、代价体、深度及三维表示沿一条阅读方向展开，两个视图始终保持上下对应关系。
@@ -1634,6 +1810,17 @@ CVPR 2024 · 会议论文，未核实 Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：作者保留权利 / 参考收录。
 [原文件](architecture/pixelsplat-probabilistic-architecture/source.svg) · [来源记录](architecture/pixelsplat-probabilistic-architecture/metadata.json)
+
+### [POLAR · 两路输入如何决定深度标定系数](architecture/polar-radar-metric-depth/README.md)
+
+上路提取图像的相对深度，下路聚合雷达信息。两路特征相遇后产生多项式系数，右侧得到有尺度的深度。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/polar-radar-metric-depth/preview.png" width="760" alt="POLAR · 两路输入如何决定深度标定系数">](architecture/polar-radar-metric-depth/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/polar-radar-metric-depth/figure.pdf) · [来源记录](architecture/polar-radar-metric-depth/metadata.json)
 
 ### [RayDer：统一 Transformer 的两个使用阶段](architecture/rayder/README.md)
 
@@ -1673,6 +1860,17 @@ ICLR 2025 · Oral · 矢量 + 原有位图
 来源类型：论文范例。许可：作者保留权利 / 参考收录。
 [原文件](architecture/sam2-memory-architecture/source.svg) · [来源记录](architecture/sam2-memory-architecture/metadata.json)
 
+### [ScaleEdit · 将高分辨率细节注入编辑轨迹](architecture/scaleedit-detail-transfer/README.md)
+
+左侧并列源图和编辑轨迹，标出传递函数的优化与使用位置。右侧展开它如何作用于模型的中间特征。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/scaleedit-detail-transfer/preview.png" width="760" alt="ScaleEdit · 将高分辨率细节注入编辑轨迹">](architecture/scaleedit-detail-transfer/figure.pdf)
+
+来源类型：论文范例。许可：图版复用许可待核。
+[原文件](architecture/scaleedit-detail-transfer/figure.pdf) · [来源记录](architecture/scaleedit-detail-transfer/metadata.json)
+
 ### [SD3 · 双模态主干与 MM-DiT block 展开](architecture/sd3-mmdit-architecture/README.md)
 
 左侧说明文本与图像条件如何进入主干，右侧以对称双路结构展开联合注意力，颜色和符号在两部分保持一致。
@@ -1694,6 +1892,17 @@ ICLR 2024 · Oral · 矢量 + 原有位图
 
 来源类型：论文范例。许可：CC BY 4.0（所收录论文版本）。
 [原文件](architecture/selfrag-retrieve-generate-critique/original.pdf) · [来源记录](architecture/selfrag-retrieve-generate-critique/metadata.json)
+
+### [SpectralMoE · 在两条主干之间展开双门控融合](architecture/spectralmoe-dual-gated-fusion/README.md)
+
+上方是视觉模型，下方是深度模型，插在两者之间的模块接收两路特征。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/spectralmoe-dual-gated-fusion/preview.png" width="760" alt="SpectralMoE · 在两条主干之间展开双门控融合">](architecture/spectralmoe-dual-gated-fusion/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](architecture/spectralmoe-dual-gated-fusion/original.pdf) · [来源记录](architecture/spectralmoe-dual-gated-fusion/metadata.json)
 
 ### [Speculative RAG · 并行起草与通用模型验证](architecture/speculative-rag-draft-verify/README.md)
 
@@ -1760,6 +1969,17 @@ National Science Review 2024 · 期刊论文 · 综述 · 矢量结构
 
 来源类型：论文范例。许可：CC-BY-4.0。
 [原文件](architecture/survey-mllm-connector-framework/original.pdf) · [来源记录](architecture/survey-mllm-connector-framework/metadata.json)
+
+### [TAS-LoRA · 从专家混合展开子网路由器](architecture/tas-lora-expert-router/README.md)
+
+左边画出低秩适配专家与预训练权重的关系，右边把为各个 Transformer 块分配专家权重的路由器展开。
+
+CVPR 2026 · 会议论文，未核实 Oral · 矢量 + 原有位图
+
+[<img src="architecture/tas-lora-expert-router/preview.png" width="760" alt="TAS-LoRA · 从专家混合展开子网路由器">](architecture/tas-lora-expert-router/original.pdf)
+
+来源类型：论文范例。许可：CC BY 4.0。
+[原文件](architecture/tas-lora-expert-router/original.pdf) · [来源记录](architecture/tas-lora-expert-router/metadata.json)
 
 ### [Tokengeist · 五轮退款对话的递归溯源](architecture/tokengeist-refund-provenance-trace/README.md)
 

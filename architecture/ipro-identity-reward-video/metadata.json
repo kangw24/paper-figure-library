@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "ipro-identity-reward-video",
+  "title": "IPRO · 把人脸奖励接回视频生成过程",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "IPRO"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "上排把视频去噪、解码和人脸奖励连成回路，下排展开正则项与人脸评分的计算。",
+  "publication": {
+    "title": "Identity-Preserving Image-to-Video Generation via Reward-Guided Optimization",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "上排把视频去噪、解码和人脸奖励连成回路，下排展开正则项与人脸评分的计算。",
+    "reading_order": "沿实线读生成过程，沿红色虚线找回传的奖励信号。右下角把一帧生成结果与多张参考人脸比较，说明上方评分的来源。",
+    "what_to_borrow": [
+      "训练主线与评分细节分两层画，只在回传路径使用醒目的虚线。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2510.14255"
+    ],
+    "authors": [
+      "Shen, Liao",
+      "Jiang, Wentao",
+      "Zhu, Yiran",
+      "Li, Jiahe",
+      "Ge, Tiezheng",
+      "Cao, Zhiguo",
+      "Zheng, Bo"
+    ],
+    "page_number": 4,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "35a458640406f51961f236c955830de90b02621e091beac6eef4198ce913f7b5",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      46.42,
+      60.15,
+      564.08,
+      290.98
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Identity-Preserving_Image-to-Video_Generation_via_Reward-Guided_Optimization_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 310,
+    "pdf_text_words": 62,
+    "embedded_raster_images": 15,
+    "notes": [
+      "PDF 含矢量绘图对象和 15 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 923,
+      "sha256": "b439a3cd80b95f108e1b523d5d8df9bb3f2da33b2a56b9bcaee0d8ef9a632cd5"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 246650,
+      "sha256": "a2712adf97b3594fa87c38b8410cca2c45e62ae08e6157f85ff10af750425376"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 483826,
+      "sha256": "eb5722f9ed2f9e3edb70b7c568755860fcc3136b78a617df68f26e41e3ab1ddc"
+    }
+  ]
+}

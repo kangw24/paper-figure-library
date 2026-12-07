@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "depthsam-geometric-semantic-fusion",
+  "title": "DepthSAM · 定位稀疏专家适配与几何语义融合",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "DepthSAM"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "从冻结的深度模型开始，左部展开放入编码器的稀疏专家适配器，中部画出多尺度融合，右部画出空间与频率细化模块。",
+  "publication": {
+    "title": "Beyond Appearance: Camouflaged Object Detection via Geometric Structure",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html"
+  },
+  "curation": {
+    "why_selected": "从冻结的深度模型开始，左部展开放入编码器的稀疏专家适配器，中部画出多尺度融合，右部画出空间与频率细化模块。",
+    "reading_order": "先跟随图像到预测掩码，再看虚线框 a、b、c。雪花与火焰区分冻结主干和可训练模块。",
+    "what_to_borrow": [
+      "在一条主干上标明改动位置，把每个新增模块的边界和可训练状态画清楚。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.pdf"
+    ],
+    "authors": [
+      "Han, Jinyu",
+      "Wu, Changguang",
+      "Sun, Fuming",
+      "Tang, Jinhui"
+    ],
+    "page_number": 3,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "90a0240aa8bea80306e0989cfc930706132905982bc1416a2cbde9c5d063331b",
+    "retrieved_date": "2026-12-07",
+    "crop_bbox_pt": [
+      84.78,
+      55.77,
+      527.63,
+      161.52
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Appearance_Camouflaged_Object_Detection_via_Geometric_Structure_CVPR_2026_paper.html",
+    "file": "RIGHTS.source.txt",
+    "note": "会议公开提供论文。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 107,
+    "pdf_text_words": 70,
+    "embedded_raster_images": 31,
+    "notes": [
+      "PDF 含矢量绘图对象和 31 处嵌入位图。 部分文字保留为 PDF 文字对象。 部分标签使用自定义字体编码，复制文字时可能出现乱码。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 867,
+      "sha256": "310b932fb639379b1c7461da699ce0b215cb33f608c7e22487748f5936634895"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 243340,
+      "sha256": "9da0edab56c7b5628a567bdc35bca92c0708602b23a4372d8cfbe537c33fe2ab"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 180654,
+      "sha256": "d159bfc79f902b9b782f6b09697c6961ac6ce4ceb84941dc6257830994f0c906"
+    }
+  ]
+}

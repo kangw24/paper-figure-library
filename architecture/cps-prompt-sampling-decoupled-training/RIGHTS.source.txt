@@ -1,0 +1,12 @@
+Critical Patch-Aware Sparse Prompting with Decoupled Training for Continual Learning on the Edge
+Wonseon Lim, Jaesung Lee, Dae-Won Kim
+CVPR 2026 · Fig. 2, PDF page 3
+https://openaccess.thecvf.com/content/CVPR2026/html/Lim_Critical_Patch-Aware_Sparse_Prompting_with_Decoupled_Training_for_Continual_Learning_CVPR_2026_paper.html
+
+图版复用许可待核
+该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。
+https://arxiv.org/abs/2604.07399v1
+https://arxiv.org/licenses/nonexclusive-distrib/1.0/
+
+从作者固定版本的源包中原样提取独立图件，保留原文插图命令。
+以白底等比例生成 PNG 预览。

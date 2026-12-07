@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "mv3dis-multiview-mask-matching",
+  "title": "MV3DIS · 用三维投影串起多视角掩码",
+  "category": "architecture",
+  "kind": "paper-example",
+  "origin": "downloaded",
+  "tags": [
+    "architecture",
+    "CVPR",
+    "2026",
+    "MV3DIS"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "original.pdf",
+  "preview": "preview.png",
+  "summary": "输入点云和逐帧图像后，先构造粗三维分段，再用跨视角一致的掩码细化实例。",
+  "publication": {
+    "title": "MV3DIS: Multi-View Mask Matching via 3D Guides for Zero-Shot 3D Instance Segmentation",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.html",
+    "source_version": "2604.08916v1"
+  },
+  "curation": {
+    "why_selected": "输入点云和逐帧图像后，先构造粗三维分段，再用跨视角一致的掩码细化实例。",
+    "reading_order": "从左侧同一场景的点云和图像开始。第一阶段把掩码信息合入三维分段，第二阶段把分段投回各视角，匹配掩码后再细化三维结果。",
+    "what_to_borrow": [
+      "同一个房间在二维图像和三维点云之间反复出现，读者可以跟着物体追踪每次投影的作用。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2604.08916v1",
+      "https://arxiv.org/src/2604.08916v1",
+      "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    ],
+    "authors": [
+      "Zhao, Yibo",
+      "Zhang, Yigong",
+      "Xie, Jin"
+    ],
+    "page_number": 4,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "f829cafddb843e439d314071b8b404b7156e956ec0abe882972525ec33ec5659",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2604.08916v1",
+    "archive_url": "https://arxiv.org/src/2604.08916v1",
+    "archive_sha256": "4fa11d28cc3dd3665496e3dd4d861861a8d90d717abbf8bd9aa69f1eea0e6f85",
+    "archive_members": [
+      {
+        "path": "original.pdf",
+        "archive_member": "method.pdf",
+        "sha256": "8ad4ef6d03993967e7d015b9032cb6a7b7edc1ea8d06c2634de04e042577908b"
+      }
+    ],
+    "inclusion_member": "main.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "archive_member": "method.pdf",
+    "original_sha256": "8ad4ef6d03993967e7d015b9032cb6a7b7edc1ea8d06c2634de04e042577908b"
+  },
+  "license": {
+    "status": "reference-only",
+    "name": "图版复用许可待核",
+    "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "evidence_url": "https://arxiv.org/abs/2604.08916v1",
+    "file": "RIGHTS.source.txt",
+    "note": "该 arXiv 版本声明非独占传播许可。单图的另行复用许可待核，按构图参考收录。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 68,
+    "pdf_text_words": 131,
+    "embedded_raster_images": 54,
+    "notes": [
+      "PDF 含矢量绘图对象和 54 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从作者固定版本的源包中原样提取独立图件，保留原文插图命令。",
+    "以白底等比例生成 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 641,
+      "sha256": "ffdd9a272d5a6f39957e08eb38f3b79916fc54e27560a9180e08e12da8be4957"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 51,
+      "sha256": "6660f3b5b9581b468f374424347404de0cf2ba3de84ef9b2b5f2ac977bce5600"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 440811,
+      "sha256": "8ad4ef6d03993967e7d015b9032cb6a7b7edc1ea8d06c2634de04e042577908b"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 604091,
+      "sha256": "0c56f8a94c5bec8d5bf036a8bc824262e3a6b17f22760ca7448e3151f26eab5e"
+    }
+  ]
+}

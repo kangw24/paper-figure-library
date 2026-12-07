@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "invad-reconstruction-inversion",
+  "title": "InvAD · 对照重建误差与潜变量异常评分",
+  "category": "teaser",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "teaser",
+    "CVPR",
+    "2026",
+    "InvAD"
+  ],
+  "formats": [
+    "pdf"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "两幅图从相同的输入样例出发，分别展示以重建误差和以潜变量典型程度判断异常的思路。",
+  "publication": {
+    "title": "InvAD: Inversion-based Reconstruction-Free Anomaly Detection with Diffusion Models",
+    "venue": "CVPR",
+    "year": 2026,
+    "presentation": "conference-paper",
+    "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.html",
+    "source_version": "2504.05662v5"
+  },
+  "curation": {
+    "why_selected": "两幅图从相同的输入样例出发，分别展示以重建误差和以潜变量典型程度判断异常的思路。",
+    "reading_order": "左幅沿加噪与去噪轨迹回到图像，读重建误差。右幅沿反演轨迹走到潜空间，在右侧分布中读终点的位置。",
+    "what_to_borrow": [
+      "在两幅图中固定起点、终点和样例的位置，把变化留给中间轨迹和评分位置。"
+    ],
+    "reviewed_from": "逐项对照视频画面、CVPR 会议版图版及本条 PNG 预览。"
+  },
+  "source": {
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/html/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.html",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2504.05662v5",
+      "https://arxiv.org/src/2504.05662v5",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "authors": [
+      "Sakai, Shunsuke",
+      "He, Xiangteng",
+      "Gu, Chunzhi",
+      "Sigal, Leonid",
+      "Hasegawa, Tatsuhito"
+    ],
+    "page_number": 3,
+    "figure_number": 2,
+    "full_pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sakai_InvAD_Inversion-based_Reconstruction-Free_Anomaly_Detection_with_Diffusion_Models_CVPR_2026_paper.pdf",
+    "full_pdf_sha256": "e35daf046c60f6c3bf255561aba74de6cff1cc366647781bdd2f199abad4529c",
+    "retrieved_date": "2026-12-07",
+    "arxiv_id": "2504.05662v5",
+    "archive_url": "https://arxiv.org/src/2504.05662v5",
+    "archive_sha256": "ad4b889b87641261da7888bb06729a167baab3c28886604232ae3a3220dd2aa6",
+    "archive_members": [
+      {
+        "path": "panel-1.pdf",
+        "archive_member": "figures/overview_1.pdf",
+        "sha256": "415c78f1f340e0b6182d2e4ceb0f7ac33608b6994d015c37fedb3db3dc7073ae"
+      },
+      {
+        "path": "panel-2.pdf",
+        "archive_member": "figures/overview_2.pdf",
+        "sha256": "fc60b26d73cfa05300abe5392562c2d73e055a03e6a39f62ffd58bec6b597b9e"
+      }
+    ],
+    "inclusion_member": "figures/reconstruction_vs_free.tex",
+    "local_inclusion_definition": "figure-inclusion.tex",
+    "declared_article_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "crop_bbox_pt": [
+      46.67,
+      59.75,
+      563.83,
+      232.06
+    ],
+    "crop_coordinate_system": "PDF page points, top-left origin"
+  },
+  "license": {
+    "status": "source-license",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://arxiv.org/abs/2504.05662v5",
+    "file": "RIGHTS.source.txt",
+    "note": "本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。"
+  },
+  "editability": {
+    "vector_shapes": true,
+    "editable_text": true,
+    "level": "vector-and-raster",
+    "pdf_drawing_objects": 398,
+    "pdf_text_words": 26,
+    "embedded_raster_images": 54,
+    "notes": [
+      "PDF 含矢量绘图对象和 54 处嵌入位图。 部分文字保留为 PDF 文字对象。"
+    ]
+  },
+  "changes": [
+    "从 CVF 会议论文按记录的页码和坐标提取完整图版，保留原 PDF 图形、文字和位图。",
+    "由单图 PDF 等比例生成 PNG 预览。",
+    "同时保留两个作者面板原件和原文插图命令。完整图版中的面板标题和间距取自会议版。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 835,
+      "sha256": "94fd34236578cd272da8e63c47e36786a0705a914f295b598ff0ae2d5b827e85"
+    },
+    {
+      "path": "figure-inclusion.tex",
+      "bytes": 118,
+      "sha256": "b800de49a754d6b773296bb8cd3b550c38ffa9ae5ba511aea057242b8b3f4da7"
+    },
+    {
+      "path": "figure.pdf",
+      "bytes": 2233848,
+      "sha256": "b825425fe65d5d47809717e94fd29816b7ee941d9b81ceafadd25b9c1200641c"
+    },
+    {
+      "path": "panel-1.pdf",
+      "bytes": 2137535,
+      "sha256": "415c78f1f340e0b6182d2e4ceb0f7ac33608b6994d015c37fedb3db3dc7073ae"
+    },
+    {
+      "path": "panel-2.pdf",
+      "bytes": 1070654,
+      "sha256": "fc60b26d73cfa05300abe5392562c2d73e055a03e6a39f62ffd58bec6b597b9e"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 288735,
+      "sha256": "70cbb6fd057c6b91a2dec3e11543b5d68dcfd7c156c9a0b34f8e97cb8ec55e67"
+    }
+  ]
+}

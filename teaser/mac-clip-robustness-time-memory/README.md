@@ -6,6 +6,8 @@
 
 [全文成果总览 · Highlights](../README.md#highlights) · CVPR 2026 · arXiv 2606.06938v1 第 1 页，图 1
 
+[视频 00:40 · 全部 25 幅图](../../sources/video-figures-2026-12-07/README.md)
+
 ![MAC · 在方法示意图下对齐鲁棒性、耗时和显存](preview.png)
 
 三个方法各占一列。上半幅并排展示 CLIP 的测试时处理流程，下半幅用相同的三行直接比较鲁棒准确率、单图耗时与显存。

@@ -1,0 +1,12 @@
+TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts
+Jeimin Jeon, Hyunju Lee, Bumsub Ham
+CVPR 2026 · Fig. 2, PDF page 5
+https://openaccess.thecvf.com/content/CVPR2026/html/Jeon_TAS-LoRA_Transformer_Architecture_Search_with_Mixture-of-LoRA_Experts_CVPR_2026_paper.html
+
+CC BY 4.0
+本条使用的作者源图在对应 arXiv 版本中声明 CC BY 4.0。复用时保留署名、出处和改动说明。
+https://arxiv.org/abs/2605.07256v1
+https://creativecommons.org/licenses/by/4.0/
+
+从作者固定版本的源包中原样提取独立图件，保留原文插图命令。
+以白底等比例生成 PNG 预览。

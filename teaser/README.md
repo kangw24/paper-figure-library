@@ -7,7 +7,7 @@
 | 表达用途 | 数量 | 入口 |
 |---|---:|---|
 | 全文成果总览 · Highlights | 12 | [浏览](#highlights) |
-| 方法与范式对照 | 19 | [浏览](#comparison) |
+| 方法与范式对照 | 20 | [浏览](#comparison) |
 | 多子图主题与应用总览 | 19 | [浏览](#multi-panel) |
 | 领域全景、演进与综述路线图 | 26 | [浏览](#landscape) |
 | 任务、动机与能力展示 | 9 | [浏览](#capabilities) |
@@ -364,6 +364,16 @@ CVPR 2026 · 会议论文；未核实 Oral
 [![预览](shape-of-you-geometric-correspondence/preview.png)](shape-of-you-geometric-correspondence/README.md)
 
 [说明与源文件](shape-of-you-geometric-correspondence/README.md) · [关联元素](shape-of-you-geometric-correspondence/README.md#关联范例与元素)
+
+### [InvAD · 对照重建误差与潜变量异常评分](invad-reconstruction-inversion/README.md)
+
+两幅图从相同的输入样例出发，分别展示以重建误差和以潜变量典型程度判断异常的思路。
+
+CVPR 2026 · 会议论文；未核实 Oral
+
+[![预览](invad-reconstruction-inversion/preview.png)](invad-reconstruction-inversion/README.md)
+
+[说明与源文件](invad-reconstruction-inversion/README.md) · [关联元素](invad-reconstruction-inversion/README.md#关联范例与元素)
 
 
 <a id="multi-panel"></a>

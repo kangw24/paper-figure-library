@@ -6,6 +6,8 @@
 
 [整体方法与训练流程](../README.md#framework) · CVPR 2026 · arXiv 2603.12254v1 第 4 页，图 3
 
+[视频 00:36 · 全部 25 幅图](../../sources/video-figures-2026-12-07/README.md)
+
 ![AutoGaze · 把图像块选择、停止条件和训练阶段画在一行](preview.png)
 
 左侧列出同一帧的四种图像块尺度，中间把连续选择画在逐帧时间线上，右侧注明下一 token 预测预训练与强化学习后训练两个阶段。

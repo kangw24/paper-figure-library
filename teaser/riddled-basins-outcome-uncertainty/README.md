@@ -36,7 +36,7 @@ Andrew Ly、Pulin Gong，*Fractal basin geometry and the limits to predictabilit
 
 [图 3　从蝴蝶形全图追踪两个局部](../../multipanel/riddled-basins-butterfly-map/README.md) · [图 4　从训练轨迹到局部归宿图](../../multipanel/riddled-basins-vgg-training-destinations/README.md) · [图 5　三组实验共用两列诊断图](../../multipanel/riddled-basins-parameter-function-comparison/README.md)
 
-图 2 以一幅相图和两幅统计图说明最小模型的混沌吸引子。它适合展示动力学机制，读者需要先了解有限时间横向 Lyapunov 指数。[期刊图 2](https://www.nature.com/articles/s42256-026-01336-3/figures/2)
+图 2 以一幅相图和两幅统计图说明最小模型的混沌吸引子。它适合展示动力学机制，读者需要先了解有限时间横向 Lyapunov 指数。[馆内图版与配色说明](../../design/chaotic-attractor-training-time/README.md) · [期刊图 2](https://www.nature.com/articles/s42256-026-01336-3/figures/2)
 
 
 扩展数据图 9 在同一参数切片上只改变学习率，四幅同尺度归宿图使形态转变很容易比较。若要在一页容纳大量指标，扩展数据图 3 把 32 种度量排成小图矩阵，适合逐项核查，缩成首图后轴标会过密。[扩展数据图 9](https://www.nature.com/articles/s42256-026-01336-3.pdf#page=21) · [扩展数据图 3](https://www.nature.com/articles/s42256-026-01336-3.pdf#page=15)

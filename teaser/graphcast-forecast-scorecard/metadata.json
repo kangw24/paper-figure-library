@@ -139,5 +139,9 @@
       "sha256": "8d23eeae67c689d721d576c875e2646eef60bf7da839614fc46b8bbcad6a482c"
     }
   ],
-  "visual_reviewed": true
+  "visual_reviewed": true,
+  "design": {
+    "theme": "数据的视觉编码",
+    "note": "上排曲线交代评分的读法，下排按预报时效与气压层排成色块。所有指标沿用同一套优劣配色，横向浏览就能定位例外。"
+  }
 }

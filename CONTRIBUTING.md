@@ -2,7 +2,7 @@
 
 只收集有真实外部来源的素材，不用 agent 自绘图元或生成的占位模板填充库。
 
-素材保存在根目录下的 `teaser/`、`architecture/`、`multipanel/` 和 `element/`。各类从 README 浏览，Teaser、Architecture 与元素的关联保存在 `relationships.json`。
+素材保存在根目录下的 `teaser/`、`architecture/`、`multipanel/`、`design/` 和 `element/`。各类从 README 浏览，Teaser、Architecture 与元素的关联保存在 `relationships.json`。
 
 1. 优先找论文作者项目页、作者仓库与作者提供的源文件。下载前先看图及其论文或项目语境。
 2. 按用途选择分类。多面板正文大图放在 `multipanel/<id>/`。在 metadata 的 `curation` 中记录图版编排（`layout_family`）、原图面板编号（`panel_labels`）、数量（`panel_count`）与读图说明（`reading_order`），更新目录即可生成分类页。
@@ -17,6 +17,10 @@
 
 原 AIT 可能只有提示文字的 PDF 层。遇到这种情况保留原生文件，改用原作者配套 PDF 或官方网页预览，并在元数据明确注明。预览文件变更后更新对应文件哈希。
 
+
+## 设计与映射
+
+以构图或映射手法为主要收录理由的新图放在 `design/<id>/`，沿用论文条目的原件、预览、出处和许可字段，`category` 填 `design`。在 `metadata.json` 中添加 `design.theme` 和 `design.note`。分组选用「构图与视觉层次」「对象与概念的对应」或「数据的视觉编码」，说明里具体写出读者能从图形、颜色、位置或连线读到什么。其他分类里已有的图，只需在原条目填写这两个字段。运行目录生成器即可在设计页展示，素材总数按主分类计数。
 
 ## 论文图的分类与来源
 

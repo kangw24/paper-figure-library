@@ -11,6 +11,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 
+from build_design import THEMES
+
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = {"schema_version", "id", "title", "category", "kind", "tags", "formats",
             "primary_file", "preview", "source", "license", "editability", "changes", "added_date"}
@@ -26,7 +28,7 @@ def valid_figure_number(value: object) -> bool:
 def validate(root: Path) -> tuple[list[str], dict[str, int]]:
     root = root.resolve()
     errors: list[str] = []
-    counts = {"teaser": 0, "architecture": 0, "multipanel": 0, "element": 0, "mechanism": 0, "layout-template": 0, "svg": 0}
+    counts = {"teaser": 0, "architecture": 0, "multipanel": 0, "design": 0, "element": 0, "mechanism": 0, "layout-template": 0, "svg": 0}
     ids: set[str] = set()
 
     def error(path: Path | str, message: str) -> None:
@@ -65,7 +67,7 @@ def validate(root: Path) -> tuple[list[str], dict[str, int]]:
         else:
             ids.add(value)
 
-    for category, directory in (("teaser", "teaser"), ("architecture", "architecture"), ("multipanel", "multipanel"), ("mechanism", "references/mechanisms"), ("layout-template", "templates/layouts")):
+    for category, directory in (("teaser", "teaser"), ("architecture", "architecture"), ("multipanel", "multipanel"), ("design", "design"), ("mechanism", "references/mechanisms"), ("layout-template", "templates/layouts")):
         folder = root / directory
         for entry in sorted(folder.iterdir()) if folder.is_dir() else []:
             if not entry.is_dir() or entry.name.startswith("."):
@@ -81,6 +83,12 @@ def validate(root: Path) -> tuple[list[str], dict[str, int]]:
             unique_id(item, metadata)
             if item.get("category") != category:
                 error(metadata, f"目录对应的 category 应为 {category}")
+            if category == "design" or "design" in item:
+                design = item.get("design")
+                if not isinstance(design, dict) or design.get("theme") not in tuple(THEMES):
+                    error(metadata, "design.theme 应为设计与映射页中的分组")
+                elif not isinstance(design.get("note"), str) or not design["note"].strip():
+                    error(metadata, "design.note 应说明可以借鉴的视觉设计")
             if category == "multipanel":
                 publication = item.get("publication", {})
                 if not publication.get("venue") or type(publication.get("year")) is not int:
@@ -254,7 +262,7 @@ def main() -> int:
             print("- " + message)
         return 1
     print(f"校验通过：{counts['teaser']} teaser，{counts['architecture']} architecture，"
-          f"{counts['multipanel']} 大图，{counts['element']} 元素；{counts['svg']} 个 SVG 已检查。")
+          f"{counts['multipanel']} 大图，{counts['design']} 幅设计专属图，{counts['element']} 元素；{counts['svg']} 个 SVG 已检查。")
     print(f"另含 {counts['mechanism']} 张机制参考图、{counts['layout-template']} 份原生版式模板；分别计数。")
     print("仅检查结构、引用、已记录校验和及 SVG 自包含性；不证明桌面 Illustrator 兼容性或素材授权。")
     return 0

@@ -1,14 +1,15 @@
 # 素材总目录
 
-[Teaser](teaser/README.md) · [Architecture](architecture/README.md) · [大图](multipanel/README.md) · [Element](element/README.md) · [仓库首页](README.md) · [JSON 来源索引](catalog.json)
+[Teaser](teaser/README.md) · [Architecture](architecture/README.md) · [大图](multipanel/README.md) · [设计与映射](design/README.md) · [Element](element/README.md) · [仓库首页](README.md) · [JSON 来源索引](catalog.json)
 
 按图的用途分类，会议、年份与 Oral 仅作为条目标签。完整范例与最小元素通过 [Markdown 对照表](element/with-examples.md) 互相连接。
 
-| 类别 | 数量 | 入口 |
+| 类别 | 主分类条目数 | 入口 |
 |---|---:|---|
 | Teaser 范例 | 91 | [浏览](teaser/README.md) |
 | Architecture 范例 | 104 | [浏览](architecture/README.md) |
 | 多面板大图 | 64 | [浏览](multipanel/README.md) |
+| 设计与映射 | 1 | [浏览全部 9 幅（含跨分类范例）](design/README.md) |
 | Element 最小可复用元素 | 392 | [按内容与来源浏览](element/README.md) |
 
 完整机制参考由 Element 页链接，版式母版由 Architecture 页链接，均单独计数。

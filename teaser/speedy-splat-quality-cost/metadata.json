@@ -127,5 +127,9 @@
       "sha256": "fea11d3710d113d24f88f5c9f914cbd21b0e859f5e3eb75fdf21952f78a89e1e"
     }
   ],
-  "visual_reviewed": true
+  "visual_reviewed": true,
+  "design": {
+    "theme": "构图与视觉层次",
+    "note": "三栏使用同一视角和相同的圆形取景位置。先横向比较两处局部的纹理细节，再向下读各方法的速度和质量指标。"
+  }
 }

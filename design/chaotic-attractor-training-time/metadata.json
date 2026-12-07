@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "chaotic-attractor-training-time",
+  "title": "混沌吸引子 · 用连续色标把训练时间放回参数平面",
+  "category": "design",
+  "kind": "paper-example",
+  "origin": "extracted-from-author-pdf",
+  "tags": [
+    "design",
+    "mapping",
+    "phase-portrait",
+    "colour-encoding"
+  ],
+  "formats": [
+    "pdf",
+    "png"
+  ],
+  "primary_file": "figure.pdf",
+  "preview": "preview.png",
+  "summary": "左侧相图用位置表示参数在两个基向量上的投影，用颜色表示训练轮次。右侧两幅统计图展示不同时间窗的横向稳定性。",
+  "publication": {
+    "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+    "venue": "Nature Machine Intelligence",
+    "year": 2026,
+    "published_date": "2026-11-05",
+    "presentation": "journal-article",
+    "evidence_url": "https://doi.org/10.1038/s42256-026-01336-3",
+    "source_version": "version of record"
+  },
+  "curation": {
+    "why_selected": "用颜色编码第三个变量，可以在二维相图上辨认早晚轮次。把离散的时间窗放进右侧独立图例，连续量和分组变量各有自己的读法。"
+  },
+  "source": {
+    "authors": [
+      "Andrew Ly",
+      "Pulin Gong"
+    ],
+    "urls": [
+      "https://doi.org/10.1038/s42256-026-01336-3",
+      "https://www.nature.com/articles/s42256-026-01336-3/figures/2",
+      "https://www.nature.com/articles/s42256-026-01336-3.pdf"
+    ],
+    "full_pdf_url": "https://www.nature.com/articles/s42256-026-01336-3.pdf",
+    "full_pdf_sha256": "0b75d7cea42e774a9986fe6a7f837e4b37e4fe0b2d7c3fee7a1cea4cf642dfec",
+    "page_number": 3,
+    "figure_number": 2,
+    "crop_bbox_pt": [
+      116,
+      44,
+      485,
+      229
+    ],
+    "coordinate_system": "PDF points from top left"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "status": "publication-license",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://www.nature.com/articles/s42256-026-01336-3#rightslink",
+    "file": "RIGHTS.source.txt"
+  },
+  "editability": {
+    "level": "vector-and-raster",
+    "vector_shapes": true,
+    "pdf_drawing_objects": 150,
+    "embedded_raster_images": 2,
+    "editable_text": true
+  },
+  "changes": [
+    "从期刊 PDF 裁出完整图 2，保留图中文字、坐标与色标，另渲染 PNG 预览。"
+  ],
+  "added_date": "2026-12-07",
+  "visual_reviewed": true,
+  "files": [
+    {
+      "path": "figure.pdf",
+      "bytes": 680760,
+      "sha256": "c40a6b68ae2c6e7c5239731f2388927158b66fcb1c10621a7e3e8af2a2c2eb07"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 297034,
+      "sha256": "fd58f3a701b3c8a7d5c4b5403f7c7685cac82af5dacdfb28e3b054bc9d724dad"
+    },
+    {
+      "path": "RIGHTS.source.txt",
+      "bytes": 344,
+      "sha256": "4b628bbe8b8b08eb813bb33d37dac0808c8dde1d41af12723aca1a1cfbe42fd9"
+    }
+  ],
+  "design": {
+    "theme": "数据的视觉编码",
+    "note": "两个坐标轴留给参数位置，用点的颜色表示训练轮次。读者可以在同一平面上同时追踪训练进程和轨迹形状。"
+  }
+}

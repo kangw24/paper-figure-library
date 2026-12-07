@@ -1,24 +1,26 @@
 # Paper Figure Library
 
-个人 CS / AI 论文配图素材库，按用途分为 **Teaser、Architecture、大图、Element**。收集作者和已有素材库的源文件，用 Markdown 串联完整范例、方法结构与可复用部件。
+个人 CS / AI 论文配图素材库，按用途分为 **Teaser、Architecture、大图、设计与映射、Element**。收集作者和已有素材库的源文件，用 Markdown 串联完整范例、方法结构与可复用部件。
 
 从读图目标、子图关系和黑白草图，到定稿与导出，见[通用论文绘图指南](docs/figure-design-guide.md)。
 
-**91 个 teaser · 104 个 architecture · 392 个独立 element · 64 幅大图**。
+**91 个 teaser · 104 个 architecture · 392 个独立 element · 64 幅大图 · 设计与映射可浏览 9 幅**。
 
 | 分类 | 用来找什么 | 入口 |
 |---|---|---|
 | **Teaser** | 问题动机、核心想法、能力展示、领域全景与演进 | [按表达目的浏览](teaser/README.md) · [全文成果总览（Highlights）](teaser/README.md#highlights) |
 | **Architecture** | 整体流程、网络主干、训练框架和模块展开 | [按结构用途浏览](architecture/README.md) |
 | **大图 · Multipanel** | 一张正文图内怎样安排多个子图，贯穿实验、分析与结果 | [看多面板原图](multipanel/README.md) · [引线与局部展开](multipanel/README.md#cross-panel-links) · [共用数据与坐标](multipanel/README.md#linked-data) |
+| **设计与映射 · Design & Mapping** | 构图层次、对象对应、概念关系和数据的视觉编码 | [按设计手法看原图](design/README.md) |
 | **Element** | 模块、张量、矩阵、运算、箭头和对象等独立 SVG | [按内容分类浏览](element/README.md) |
 
-根目录直接提供四个素材文件夹：
+根目录的五个素材分类如下。
 
 ```text
 teaser/        动机、概念、能力展示与领域全景
 architecture/  方法流程、网络与模块结构
 multipanel/    多面板正文图及图版编排
+design/        视觉设计与映射范例
 element/       独立可复用部件
 ```
 

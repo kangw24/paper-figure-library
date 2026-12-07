@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 4 页 · [视频原帧 · 00:26](video-frame.png)
+CVPR 2026 · 图 2 · PDF 第 4 页
 
 ![HypDFS · 对照缺陷特征合成的训练与评估](preview.png)
 

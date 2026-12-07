@@ -6,8 +6,6 @@
 
 [全文成果总览 · Highlights](../README.md#highlights) · CVPR 2026 · arXiv 2511.19995v2 第 2 页，图 2
 
-[视频原帧 · 00:18](video-frame.png)
-
 ![CREward · 将评测基准、奖励模型和应用放在一张图里](preview.png)
 
 从成对的图像选择出发，交代创造力评测基准 CREBench 的标注来源、奖励模型 CREward 的四种评分，以及怎样用这些评分评估、解释和筛选生成图像。

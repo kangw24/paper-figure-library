@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 3 页 · [视频原帧 · 00:16](video-frame.png)
+CVPR 2026 · 图 2 · PDF 第 3 页
 
 ![代理锚点 · 用两种输出分辨率解释高斯渲染](preview.png)
 

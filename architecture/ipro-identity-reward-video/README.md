@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 4 页 · [视频原帧 · 00:14](video-frame.png)
+CVPR 2026 · 图 2 · PDF 第 4 页
 
 ![IPRO · 把人脸奖励接回视频生成过程](preview.png)
 

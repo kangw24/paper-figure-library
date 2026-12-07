@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 1 · PDF 第 1 页 · [视频原帧 · 00:12](video-frame.png)
+CVPR 2026 · 图 1 · PDF 第 1 页
 
 ![GaussianVision · 从二维高斯图像表示到视觉语言模型](preview.png)
 

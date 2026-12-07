@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 2 页 · [视频原帧 · 00:48](video-frame.png)
+CVPR 2026 · 图 2 · PDF 第 2 页
 
 ![HyperGaussians · 在人脸渲染流程中定位表示变化](preview.png)
 

@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 4 页 · [视频原帧 · 00:04](video-frame.png)
+CVPR 2026 · 图 2 · PDF 第 4 页
 
 ![MV3DIS · 用三维投影串起多视角掩码](preview.png)
 

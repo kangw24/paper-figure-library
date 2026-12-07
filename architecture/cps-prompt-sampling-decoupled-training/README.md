@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 3 页 · [视频原帧 · 00:06](video-frame.png)
+CVPR 2026 · 图 2 · PDF 第 3 页
 
 ![CPS-Prompt · 对照提示参数与分类器的训练输入](preview.png)
 

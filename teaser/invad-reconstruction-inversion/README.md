@@ -4,7 +4,7 @@
 [Teaser](../README.md) · [Architecture](../../architecture/README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 2 · PDF 第 3 页 · [视频原帧 · 00:08](video-frame.png)
+CVPR 2026 · 图 2 · PDF 第 3 页
 
 ![InvAD · 对照重建误差与潜变量异常评分](preview.png)
 

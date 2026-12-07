@@ -4,7 +4,7 @@
 [Teaser](../../teaser/README.md) · [Architecture](../README.md) · [Element](../../element/README.md) · [总目录](../../CATALOG.md)
 <!-- END CATEGORY NAV -->
 
-CVPR 2026 · 图 3 · PDF 第 4 页 · [视频原帧 · 00:46](video-frame.png)
+CVPR 2026 · 图 3 · PDF 第 4 页
 
 ![DynaVid · 先生成运动，再用运动引导视频生成](preview.png)
 
